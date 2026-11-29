@@ -788,6 +788,21 @@
    }
   },
   {
+   "id": "401920862",
+   "start": "2026-12-12T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "276",
+    "name": "Marshall"
+   },
+   "away": {
+    "id": "3077",
+    "name": "Kentucky Christian"
+   }
+  },
+  {
    "id": "401921162",
    "start": "2026-12-12T21:00Z",
    "time_valid": true,
@@ -1253,21 +1268,6 @@
    "away": {
     "id": "2142",
     "name": "Colgate"
-   }
-  },
-  {
-   "id": "401920862",
-   "start": "2026-12-13T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "276",
-    "name": "Marshall"
-   },
-   "away": {
-    "id": "3077",
-    "name": "Kentucky Christian"
    }
   },
   {

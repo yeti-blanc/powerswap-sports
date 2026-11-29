@@ -17,21 +17,6 @@
    }
   },
   {
-   "id": "401921011",
-   "start": "2026-12-05T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "2184",
-    "name": "Duquesne"
-   },
-   "away": {
-    "id": "140",
-    "name": "Kansas City"
-   }
-  },
-  {
    "id": "401929278",
    "start": "2026-12-05T05:00Z",
    "time_valid": false,
@@ -168,6 +153,21 @@
    "away": {
     "id": "97",
     "name": "Louisville"
+   }
+  },
+  {
+   "id": "401911265",
+   "start": "2026-12-05T17:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "179",
+    "name": "St. Bonaventure"
+   },
+   "away": {
+    "id": "2226",
+    "name": "Florida Atlantic"
    }
   },
   {
@@ -321,21 +321,6 @@
    }
   },
   {
-   "id": "401922255",
-   "start": "2026-12-05T18:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": null,
-    "name": "Pensacola Christian"
-   }
-  },
-  {
    "id": "401923308",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
@@ -381,21 +366,6 @@
    }
   },
   {
-   "id": "401911039",
-   "start": "2026-12-05T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2649",
-    "name": "Toledo"
-   },
-   "away": {
-    "id": "2309",
-    "name": "Kent State"
-   }
-  },
-  {
    "id": "401911040",
    "start": "2026-12-05T19:00Z",
    "time_valid": true,
@@ -408,21 +378,6 @@
    "away": {
     "id": "2711",
     "name": "Western Michigan"
-   }
-  },
-  {
-   "id": "401911042",
-   "start": "2026-12-05T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2084",
-    "name": "Buffalo"
-   },
-   "away": {
-    "id": "193",
-    "name": "Miami (Ohio)"
    }
   },
   {
@@ -441,21 +396,6 @@
    }
   },
   {
-   "id": "401911265",
-   "start": "2026-12-05T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "179",
-    "name": "St. Bonaventure"
-   },
-   "away": {
-    "id": "2226",
-    "name": "Florida Atlantic"
-   }
-  },
-  {
    "id": "401911822",
    "start": "2026-12-05T19:00Z",
    "time_valid": true,
@@ -468,21 +408,6 @@
    "away": {
     "id": "231",
     "name": "Furman"
-   }
-  },
-  {
-   "id": "401911823",
-   "start": "2026-12-05T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2382",
-    "name": "Mercer"
-   },
-   "away": {
-    "id": "2747",
-    "name": "Wofford"
    }
   },
   {
@@ -513,6 +438,21 @@
    "away": {
     "id": "123410",
     "name": "Kansas Christian"
+   }
+  },
+  {
+   "id": "401918981",
+   "start": "2026-12-05T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "151",
+    "name": "East Carolina"
+   },
+   "away": {
+    "id": "2515",
+    "name": "Radford"
    }
   },
   {
@@ -801,6 +741,21 @@
    }
   },
   {
+   "id": "401922255",
+   "start": "2026-12-05T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": null,
+    "name": "Pensacola Christian"
+   }
+  },
+  {
    "id": "401922286",
    "start": "2026-12-05T19:00Z",
    "time_valid": true,
@@ -966,6 +921,21 @@
    }
   },
   {
+   "id": "401921760",
+   "start": "2026-12-05T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "254",
+    "name": "Utah"
+   },
+   "away": {
+    "id": "264",
+    "name": "Washington"
+   }
+  },
+  {
    "id": "401925712",
    "start": "2026-12-05T20:00Z",
    "time_valid": true,
@@ -978,21 +948,6 @@
    "away": {
     "id": "2737",
     "name": "Winthrop"
-   }
-  },
-  {
-   "id": "401926079",
-   "start": "2026-12-05T20:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2504",
-    "name": "Prairie View A&M"
-   },
-   "away": {
-    "id": "2299",
-    "name": "Jarvis Christian"
    }
   },
   {
@@ -1057,6 +1012,21 @@
    "note": "Cancun Challenge - Campus Game"
   },
   {
+   "id": "401911823",
+   "start": "2026-12-05T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2382",
+    "name": "Mercer"
+   },
+   "away": {
+    "id": "2747",
+    "name": "Wofford"
+   }
+  },
+  {
    "id": "401913421",
    "start": "2026-12-05T21:00Z",
    "time_valid": true,
@@ -1099,21 +1069,6 @@
    "away": {
     "id": "301",
     "name": "San Diego"
-   }
-  },
-  {
-   "id": "401918981",
-   "start": "2026-12-05T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "151",
-    "name": "East Carolina"
-   },
-   "away": {
-    "id": "2515",
-    "name": "Radford"
    }
   },
   {
@@ -1235,6 +1190,21 @@
    "away": {
     "id": "2439",
     "name": "Nevada-Las Vegas"
+   }
+  },
+  {
+   "id": "401911042",
+   "start": "2026-12-05T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2084",
+    "name": "Buffalo"
+   },
+   "away": {
+    "id": "193",
+    "name": "Miami (Ohio)"
    }
   },
   {
@@ -1403,6 +1373,21 @@
    }
   },
   {
+   "id": "401911039",
+   "start": "2026-12-05T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2649",
+    "name": "Toledo"
+   },
+   "away": {
+    "id": "2309",
+    "name": "Kent State"
+   }
+  },
+  {
    "id": "401911709",
    "start": "2026-12-05T23:00Z",
    "time_valid": true,
@@ -1539,6 +1524,21 @@
    }
   },
   {
+   "id": "401921011",
+   "start": "2026-12-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "2184",
+    "name": "Duquesne"
+   },
+   "away": {
+    "id": "140",
+    "name": "Kansas City"
+   }
+  },
+  {
    "id": "401921067",
    "start": "2026-12-06T00:00Z",
    "time_valid": true,
@@ -1551,21 +1551,6 @@
    "away": {
     "id": "233",
     "name": "South Dakota"
-   }
-  },
-  {
-   "id": "401921760",
-   "start": "2026-12-06T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "254",
-    "name": "Utah"
-   },
-   "away": {
-    "id": "264",
-    "name": "Washington"
    }
   },
   {

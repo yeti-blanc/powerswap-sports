@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-11-28T05:53:24-05:00",
+ "generated_at": "2026-11-28T19:00:48-05:00",
  "today": "2026-11-28",
  "current_week": "week4",
  "weeks": {
@@ -861,7 +861,7 @@
      "id": "401909496",
      "start": "2026-12-02T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "canceled",
      "home_away": "home",
      "opponent": "Oral Roberts",
      "opponent_id": "198"
@@ -1559,7 +1559,7 @@
      "home_away": "away",
      "opponent": "Notre Dame",
      "opponent_id": "87",
-     "note": "ACC/SEC Men's Challenge"
+     "note": "SEC/ACC Men's Challenge"
     },
     {
      "id": "401918059",
@@ -1846,7 +1846,7 @@
      "home_away": "home",
      "opponent": "Alabama",
      "opponent_id": "333",
-     "note": "ACC/SEC Men's Challenge"
+     "note": "SEC/ACC Men's Challenge"
     },
     {
      "id": "401921724",
@@ -2439,7 +2439,7 @@
      "home_away": "home",
      "opponent": "Kentucky",
      "opponent_id": "96",
-     "note": "ACC/SEC Men's Challenge"
+     "note": "SEC/ACC Men's Challenge"
     },
     {
      "id": "401920431",
@@ -3883,7 +3883,7 @@
      "home_away": "away",
      "opponent": "Miami",
      "opponent_id": "2390",
-     "note": "ACC/SEC Men's Challenge"
+     "note": "SEC/ACC Men's Challenge"
     },
     {
      "id": "401906764",
@@ -4449,7 +4449,7 @@
     },
     {
      "id": "401909779",
-     "start": "2026-12-13T23:00Z",
+     "start": "2026-12-13T18:00Z",
      "time_valid": true,
      "status": "scheduled",
      "home_away": "home",
@@ -4857,7 +4857,7 @@
      "home_away": "away",
      "opponent": "Virginia",
      "opponent_id": "258",
-     "note": "ACC/SEC Men's Challenge"
+     "note": "SEC/ACC Men's Challenge"
     },
     {
      "id": "401921805",

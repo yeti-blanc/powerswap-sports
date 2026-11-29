@@ -47,6 +47,21 @@
    }
   },
   {
+   "id": "401909779",
+   "start": "2026-12-13T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "66",
+    "name": "Iowa State"
+   },
+   "away": {
+    "id": "2428",
+    "name": "North Carolina Central"
+   }
+  },
+  {
    "id": "401918983",
    "start": "2026-12-13T18:00Z",
    "time_valid": true,
@@ -475,29 +490,14 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "326",
-    "name": "Texas State"
-   },
-   "away": {
     "id": "249",
     "name": "North Texas"
    },
-   "note": "Coast to Coast Challenge"
-  },
-  {
-   "id": "401909779",
-   "start": "2026-12-13T23:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "66",
-    "name": "Iowa State"
-   },
    "away": {
-    "id": "2428",
-    "name": "North Carolina Central"
-   }
+    "id": "326",
+    "name": "Texas State"
+   },
+   "note": "Coast to Coast Challenge"
   },
   {
    "id": "401920729",

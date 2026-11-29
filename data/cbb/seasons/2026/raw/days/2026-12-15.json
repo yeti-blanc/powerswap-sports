@@ -62,21 +62,6 @@
    }
   },
   {
-   "id": "401929622",
-   "start": "2026-12-15T18:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2636",
-    "name": "UT San Antonio"
-   },
-   "away": {
-    "id": "3158",
-    "name": "Our Lady Of The Lake"
-   }
-  },
-  {
    "id": "401926121",
    "start": "2026-12-15T21:00Z",
    "time_valid": true,
@@ -195,7 +180,7 @@
     "id": "153",
     "name": "North Carolina"
    },
-   "note": "Tobacco Road Classic"
+   "note": "Old Dominion Freight Line Tobacco Road Classic"
   },
   {
    "id": "401920206",
@@ -435,6 +420,21 @@
    "away": {
     "id": "2916",
     "name": "Incarnate Word"
+   }
+  },
+  {
+   "id": "401929622",
+   "start": "2026-12-16T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2636",
+    "name": "UT San Antonio"
+   },
+   "away": {
+    "id": "3158",
+    "name": "Our Lady Of The Lake"
    }
   },
   {

@@ -318,6 +318,21 @@
    }
   },
   {
+   "id": "401920767",
+   "start": "2026-12-10T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2634",
+    "name": "Tennessee State"
+   },
+   "away": {
+    "id": "3083",
+    "name": "Oakwood"
+   }
+  },
+  {
    "id": "401920872",
    "start": "2026-12-10T00:00Z",
    "time_valid": true,
@@ -555,21 +570,6 @@
    "away": {
     "id": "2810",
     "name": "Hardin-Simmons"
-   }
-  },
-  {
-   "id": "401920767",
-   "start": "2026-12-10T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2634",
-    "name": "Tennessee State"
-   },
-   "away": {
-    "id": "3083",
-    "name": "Oakwood"
    }
   },
   {

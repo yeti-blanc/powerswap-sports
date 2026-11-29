@@ -60,7 +60,7 @@
     "id": "154",
     "name": "Wake Forest"
    },
-   "note": "Basketball Hall of Fame Classic"
+   "note": "2026 MGM Springfield Basketball Hall of Fame Classic"
   },
   {
    "id": "401912217",
@@ -399,12 +399,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "225",
-    "name": "Brown"
-   },
-   "away": {
     "id": "2115",
     "name": "Central Connecticut"
+   },
+   "away": {
+    "id": "225",
+    "name": "Brown"
    },
    "note": "Basketball Hall of Fame Classic"
   },
