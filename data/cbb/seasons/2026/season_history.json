@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-11-28T05:53:24-05:00",
+ "generated_at": "2026-11-29T17:46:09-05:00",
  "current_week": "week4",
  "weeks": {
   "week1": {
@@ -1796,7 +1796,7 @@
     },
     {
      "rank": 11,
-     "team": "Memphis",
+     "team": "Dayton",
      "lineage": [
       {
        "team": "Louisville",
@@ -1807,11 +1807,17 @@
       {
        "team": "Memphis",
        "held_from": "week2",
-       "held_until": null,
+       "held_until": "week4",
        "team_id": "235"
+      },
+      {
+       "team": "Dayton",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2168"
       }
      ],
-     "team_id": "235"
+     "team_id": "2168"
     },
     {
      "rank": 12,
@@ -2010,7 +2016,7 @@
     },
     {
      "rank": 21,
-     "team": "Utah State",
+     "team": "New Mexico",
      "lineage": [
       {
        "team": "USC",
@@ -2021,11 +2027,17 @@
       {
        "team": "Utah State",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week4",
        "team_id": "328"
+      },
+      {
+       "team": "New Mexico",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "167"
       }
      ],
-     "team_id": "328"
+     "team_id": "167"
     },
     {
      "rank": 22,
@@ -2549,6 +2561,40 @@
    "winner_home_away": "neutral",
    "winner_id": "97",
    "loser_id": "2633"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week4",
+   "winner": "Dayton",
+   "loser": "Memphis",
+   "winner_old_rank": null,
+   "loser_old_rank": 11,
+   "winner_new_rank": 11,
+   "loser_new_rank": null,
+   "at": "2026-11-29T18:00Z",
+   "game_id": "401911189",
+   "winner_score": 78,
+   "loser_score": 70,
+   "winner_home_away": "neutral",
+   "winner_id": "2168",
+   "loser_id": "235"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week4",
+   "winner": "New Mexico",
+   "loser": "Utah State",
+   "winner_old_rank": null,
+   "loser_old_rank": 21,
+   "winner_new_rank": 21,
+   "loser_new_rank": null,
+   "at": "2026-11-29T19:00Z",
+   "game_id": "401924898",
+   "winner_score": 77,
+   "loser_score": 71,
+   "winner_home_away": "home",
+   "winner_id": "167",
+   "loser_id": "328"
   }
  ],
  "team_histories": {
@@ -2717,6 +2763,25 @@
     "winner_home_away": "neutral",
     "winner_id": "156",
     "loser_id": "2628"
+   }
+  ],
+  "Dayton": [
+   {
+    "kind": "dethrone",
+    "week": "week4",
+    "winner": "Dayton",
+    "loser": "Memphis",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-11-29T18:00Z",
+    "game_id": "401911189",
+    "winner_score": 78,
+    "loser_score": 70,
+    "winner_home_away": "neutral",
+    "winner_id": "2168",
+    "loser_id": "235"
    }
   ],
   "Duke": [
@@ -3064,6 +3129,23 @@
     "winner_home_away": "home",
     "winner_id": "235",
     "loser_id": "97"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week4",
+    "winner": "Dayton",
+    "loser": "Memphis",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-11-29T18:00Z",
+    "game_id": "401911189",
+    "winner_score": 78,
+    "loser_score": 70,
+    "winner_home_away": "neutral",
+    "winner_id": "2168",
+    "loser_id": "235"
    }
   ],
   "Miami": [
@@ -3157,6 +3239,25 @@
     "winner_home_away": "neutral",
     "winner_id": "145",
     "loser_id": "252"
+   }
+  ],
+  "New Mexico": [
+   {
+    "kind": "dethrone",
+    "week": "week4",
+    "winner": "New Mexico",
+    "loser": "Utah State",
+    "winner_old_rank": null,
+    "loser_old_rank": 21,
+    "winner_new_rank": 21,
+    "loser_new_rank": null,
+    "at": "2026-11-29T19:00Z",
+    "game_id": "401924898",
+    "winner_score": 77,
+    "loser_score": 71,
+    "winner_home_away": "home",
+    "winner_id": "167",
+    "loser_id": "328"
    }
   ],
   "Saint Mary's": [
@@ -3394,6 +3495,23 @@
     "winner_home_away": "neutral",
     "winner_id": "328",
     "loser_id": "30"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week4",
+    "winner": "New Mexico",
+    "loser": "Utah State",
+    "winner_old_rank": null,
+    "loser_old_rank": 21,
+    "winner_new_rank": 21,
+    "loser_new_rank": null,
+    "at": "2026-11-29T19:00Z",
+    "game_id": "401924898",
+    "winner_score": 77,
+    "loser_score": 71,
+    "winner_home_away": "home",
+    "winner_id": "167",
+    "loser_id": "328"
    }
   ],
   "Vanderbilt": [
@@ -3479,6 +3597,7 @@
   "Baylor": "239",
   "Connecticut": "41",
   "Creighton": "156",
+  "Dayton": "2168",
   "Duke": "150",
   "Florida": "57",
   "Gonzaga": "2250",
@@ -3495,6 +3614,7 @@
   "Michigan": "130",
   "Michigan State": "127",
   "Mississippi": "145",
+  "New Mexico": "167",
   "Saint Mary's": "2608",
   "St. John's": "2599",
   "TCU": "2628",

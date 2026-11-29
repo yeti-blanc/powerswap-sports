@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-11-29T02:17:12-05:00",
+ "generated_at": "2026-11-29T17:46:09-05:00",
  "today": "2026-11-29",
  "current_week": "week4",
  "weeks": {
@@ -32,7 +32,7 @@
   "127",
   "258",
   "57",
-  "235",
+  "2168",
   "84",
   "2599",
   "156",
@@ -42,7 +42,7 @@
   "238",
   "150",
   "2250",
-  "328",
+  "167",
   "41",
   "2724",
   "2641",
@@ -915,6 +915,292 @@
     }
    ]
   },
+  "167": {
+   "name": "New Mexico",
+   "games": [
+    {
+     "id": "401924894",
+     "start": "2026-11-03T02:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Utah Tech",
+     "opponent_id": "3101",
+     "score": 100,
+     "opponent_score": 60
+    },
+    {
+     "id": "401924895",
+     "start": "2026-11-07T23:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Northern Arizona",
+     "opponent_id": "2464",
+     "score": 94,
+     "opponent_score": 65
+    },
+    {
+     "id": "401924896",
+     "start": "2026-11-11T02:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Little Rock",
+     "opponent_id": "2031",
+     "score": 94,
+     "opponent_score": 69
+    },
+    {
+     "id": "401917530",
+     "start": "2026-11-15T03:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Santa Clara",
+     "opponent_id": "2541",
+     "score": 85,
+     "opponent_score": 90
+    },
+    {
+     "id": "401919031",
+     "start": "2026-11-21T19:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Wichita State",
+     "opponent_id": "2724",
+     "score": 60,
+     "opponent_score": 85
+    },
+    {
+     "id": "401924897",
+     "start": "2026-11-26T02:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Mississippi Valley State",
+     "opponent_id": "2400",
+     "score": 100,
+     "opponent_score": 77
+    },
+    {
+     "id": "401924898",
+     "start": "2026-11-29T19:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Utah State",
+     "opponent_id": "328",
+     "score": 77,
+     "opponent_score": 71
+    },
+    {
+     "id": "401924899",
+     "start": "2026-12-05T19:15Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "New Mexico State",
+     "opponent_id": "166"
+    },
+    {
+     "id": "401917568",
+     "start": "2026-12-12T23:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Saint Mary's",
+     "opponent_id": "2608"
+    },
+    {
+     "id": "401924900",
+     "start": "2026-12-16T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Mercer",
+     "opponent_id": "2382"
+    },
+    {
+     "id": "401929626",
+     "start": "2026-12-19T03:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "UC Irvine",
+     "opponent_id": "300"
+    },
+    {
+     "id": "401929194",
+     "start": "2026-12-21T05:00Z",
+     "time_valid": false,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "Oregon State",
+     "opponent_id": "204"
+    },
+    {
+     "id": "401929173",
+     "start": "2026-12-23T20:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "Boise State",
+     "opponent_id": "68"
+    }
+   ]
+  },
+  "2168": {
+   "name": "Dayton",
+   "games": [
+    {
+     "id": "401911185",
+     "start": "2026-11-03T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "NJIT",
+     "opponent_id": "2885",
+     "score": 89,
+     "opponent_score": 58
+    },
+    {
+     "id": "401911186",
+     "start": "2026-11-08T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Northern Illinois",
+     "opponent_id": "2459",
+     "score": 76,
+     "opponent_score": 81
+    },
+    {
+     "id": "401911187",
+     "start": "2026-11-11T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Siena",
+     "opponent_id": "2561",
+     "score": 89,
+     "opponent_score": 99
+    },
+    {
+     "id": "401911188",
+     "start": "2026-11-15T00:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Cincinnati",
+     "opponent_id": "2132",
+     "score": 72,
+     "opponent_score": 95
+    },
+    {
+     "id": "401911019",
+     "start": "2026-11-18T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Central Michigan",
+     "opponent_id": "2117",
+     "score": 88,
+     "opponent_score": 63
+    },
+    {
+     "id": "401921419",
+     "start": "2026-11-20T22:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Utah",
+     "opponent_id": "254",
+     "score": 63,
+     "opponent_score": 46,
+     "note": "Shriners Children's Charleston Classic"
+    },
+    {
+     "id": "401920736",
+     "start": "2026-11-22T18:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Northwestern",
+     "opponent_id": "77",
+     "score": 55,
+     "opponent_score": 79,
+     "note": "Shriners Children's Charleston Classic"
+    },
+    {
+     "id": "401911189",
+     "start": "2026-11-29T18:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Memphis",
+     "opponent_id": "235",
+     "score": 78,
+     "opponent_score": 70,
+     "note": "A10/American Showcase"
+    },
+    {
+     "id": "401921268",
+     "start": "2026-12-03T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Loyola Maryland",
+     "opponent_id": "2352"
+    },
+    {
+     "id": "401909700",
+     "start": "2026-12-05T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Florida State",
+     "opponent_id": "52"
+    },
+    {
+     "id": "401911191",
+     "start": "2026-12-13T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "South Florida",
+     "opponent_id": "58"
+    },
+    {
+     "id": "401911192",
+     "start": "2026-12-16T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "UT Rio Grande Valley",
+     "opponent_id": "292"
+    },
+    {
+     "id": "401911193",
+     "start": "2026-12-19T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Liberty",
+     "opponent_id": "2335"
+    },
+    {
+     "id": "401911194",
+     "start": "2026-12-24T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "SE Louisiana",
+     "opponent_id": "2545"
+    }
+   ]
+  },
   "222": {
    "name": "Villanova",
    "games": [
@@ -1409,10 +1695,12 @@
      "id": "401911189",
      "start": "2026-11-29T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Dayton",
      "opponent_id": "2168",
+     "score": 70,
+     "opponent_score": 78,
      "note": "A10/American Showcase"
     },
     {
@@ -1977,7 +2265,7 @@
      "id": "401922232",
      "start": "2026-11-29T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Queens University",
      "opponent_id": "2511"
@@ -3729,10 +4017,12 @@
      "id": "401924898",
      "start": "2026-11-29T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "New Mexico",
-     "opponent_id": "167"
+     "opponent_id": "167",
+     "score": 71,
+     "opponent_score": 77
     },
     {
      "id": "401922033",
