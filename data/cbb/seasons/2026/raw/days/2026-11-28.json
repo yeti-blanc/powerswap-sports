@@ -901,45 +901,51 @@
    "id": "401911459",
    "start": "2026-11-28T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2440",
-    "name": "Nevada"
+    "name": "Nevada",
+    "score": 87
    },
    "away": {
     "id": null,
-    "name": "Cal Poly Humboldt"
+    "name": "Cal Poly Humboldt",
+    "score": 51
    }
   },
   {
    "id": "401917548",
    "start": "2026-11-28T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2547",
-    "name": "Seattle U"
+    "name": "Seattle U",
+    "score": 80
    },
    "away": {
     "id": "300",
-    "name": "UC Irvine"
+    "name": "UC Irvine",
+    "score": 83
    }
   },
   {
    "id": "401920139",
    "start": "2026-11-28T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2934",
-    "name": "Cal State Bakersfield"
+    "name": "Cal State Bakersfield",
+    "score": 61
    },
    "away": {
     "id": "2464",
-    "name": "Northern Arizona"
+    "name": "Northern Arizona",
+    "score": 67
    }
   },
   {
@@ -980,45 +986,51 @@
    "id": "401911242",
    "start": "2026-11-28T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "257",
-    "name": "Richmond"
+    "name": "Richmond",
+    "score": 89
    },
    "away": {
     "id": "2678",
-    "name": "VMI"
+    "name": "VMI",
+    "score": 87
    }
   },
   {
    "id": "401920879",
    "start": "2026-11-28T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "294",
-    "name": "Jacksonville"
+    "name": "Jacksonville",
+    "score": 96
    },
    "away": {
     "id": null,
-    "name": "Trinity College of Jacksonville"
+    "name": "Trinity College of Jacksonville",
+    "score": 60
    }
   },
   {
    "id": "401921186",
    "start": "2026-11-28T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "219",
-    "name": "Pennsylvania"
+    "name": "Pennsylvania",
+    "score": 83
    },
    "away": {
     "id": "2083",
-    "name": "Bucknell"
+    "name": "Bucknell",
+    "score": 68
    },
    "note": "Cathedral Classic"
   },
@@ -1026,15 +1038,17 @@
    "id": "401927367",
    "start": "2026-11-28T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2449",
-    "name": "North Dakota State"
+    "name": "North Dakota State",
+    "score": 70
    },
    "away": {
     "id": "2181",
-    "name": "Drake"
+    "name": "Drake",
+    "score": 82
    },
    "note": "Snake River Invitational"
   },
@@ -1042,15 +1056,17 @@
    "id": "401929413",
    "start": "2026-11-28T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2571",
-    "name": "South Dakota State"
+    "name": "South Dakota State",
+    "score": 72
    },
    "away": {
     "id": "6",
-    "name": "South Alabama"
+    "name": "South Alabama",
+    "score": 82
    },
    "note": "Second Line Showcase"
   },
@@ -1058,30 +1074,34 @@
    "id": "401928620",
    "start": "2026-11-28T23:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2393",
-    "name": "Middle Tennessee"
+    "name": "Middle Tennessee",
+    "score": 91
    },
    "away": {
     "id": "2648",
-    "name": "Toccoa Falls"
+    "name": "Toccoa Falls",
+    "score": 56
    }
   },
   {
    "id": "401911381",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2127",
-    "name": "Charleston Southern"
+    "name": "Charleston Southern",
+    "score": 88
    },
    "away": {
     "id": "2413",
-    "name": "Morehead State"
+    "name": "Morehead State",
+    "score": 86
    },
    "note": "ETSU MTE"
   },
@@ -1089,180 +1109,204 @@
    "id": "401912232",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "349",
-    "name": "Army"
+    "name": "Army",
+    "score": 65
    },
    "away": {
     "id": "2520",
-    "name": "Rider"
+    "name": "Rider",
+    "score": 64
    }
   },
   {
    "id": "401917550",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2541",
-    "name": "Santa Clara"
+    "name": "Santa Clara",
+    "score": 79
    },
    "away": {
     "id": "3101",
-    "name": "Utah Tech"
+    "name": "Utah Tech",
+    "score": 52
    }
   },
   {
    "id": "401920197",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2405",
-    "name": "Monmouth"
+    "name": "Monmouth",
+    "score": 68
    },
    "away": {
     "id": "2603",
-    "name": "Saint Joseph's"
+    "name": "Saint Joseph's",
+    "score": 79
    }
   },
   {
    "id": "401920954",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "79",
-    "name": "Southern Illinois"
+    "name": "Southern Illinois",
+    "score": 80
    },
    "away": {
     "id": "2502",
-    "name": "Portland State"
+    "name": "Portland State",
+    "score": 85
    }
   },
   {
    "id": "401921065",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2539",
-    "name": "San Francisco"
+    "name": "San Francisco",
+    "score": 75
    },
    "away": {
     "id": "2065",
-    "name": "Bethune-Cookman"
+    "name": "Bethune-Cookman",
+    "score": 74
    }
   },
   {
    "id": "401924724",
    "start": "2026-11-29T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "172",
-    "name": "Cornell"
+    "name": "Cornell",
+    "score": 82
    },
    "away": {
     "id": "2779",
-    "name": "St. Lawrence"
+    "name": "St. Lawrence",
+    "score": 49
    }
   },
   {
    "id": "401925783",
    "start": "2026-11-29T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2184",
-    "name": "Duquesne"
+    "name": "Duquesne",
+    "score": 79
    },
    "away": {
     "id": "2569",
-    "name": "South Carolina State"
+    "name": "South Carolina State",
+    "score": 53
    }
   },
   {
    "id": "401916308",
    "start": "2026-11-29T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "135",
-    "name": "Minnesota"
+    "name": "Minnesota",
+    "score": 54
    },
    "away": {
     "id": "25",
-    "name": "California"
+    "name": "California",
+    "score": 66
    }
   },
   {
    "id": "401917968",
    "start": "2026-11-29T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2000",
-    "name": "Abilene Christian"
+    "name": "Abilene Christian",
+    "score": 106
    },
    "away": {
     "id": "2163",
-    "name": "Dallas"
+    "name": "Dallas",
+    "score": 62
    }
   },
   {
    "id": "401919851",
    "start": "2026-11-29T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "87",
-    "name": "Notre Dame"
+    "name": "Notre Dame",
+    "score": 70
    },
    "away": {
     "id": "284",
-    "name": "Stonehill"
+    "name": "Stonehill",
+    "score": 51
    }
   },
   {
    "id": "401917551",
    "start": "2026-11-29T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "28",
-    "name": "UC San Diego"
+    "name": "UC San Diego",
+    "score": 84
    },
    "away": {
     "id": "2351",
-    "name": "Loyola Marymount"
+    "name": "Loyola Marymount",
+    "score": 77
    }
   },
   {
    "id": "401920536",
    "start": "2026-11-29T03:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "156",
-    "name": "Creighton"
+    "name": "Creighton",
+    "score": 69
    },
    "away": {
     "id": "97",
-    "name": "Louisville"
+    "name": "Louisville",
+    "score": 96
    },
    "note": "Players Era 16 - Championship"
   }

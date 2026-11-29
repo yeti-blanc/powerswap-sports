@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-27",
+ "games": [
+  {
+   "id": "401925784",
+   "start": "2026-12-27T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2184",
+    "name": "Duquesne"
+   },
+   "away": {
+    "id": "128438",
+    "name": "Cleary University"
+   }
+  },
+  {
+   "id": "401911260",
+   "start": "2026-12-27T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "139",
+    "name": "Saint Louis"
+   },
+   "away": {
+    "id": "2880",
+    "name": "Missouri Baptist"
+   }
+  },
+  {
+   "id": "401928799",
+   "start": "2026-12-27T20:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2534",
+    "name": "Sam Houston State"
+   },
+   "away": {
+    "id": "3158",
+    "name": "Our Lady Of The Lake"
+   }
+  },
+  {
+   "id": "401920083",
+   "start": "2026-12-27T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2244",
+    "name": "George Mason"
+   },
+   "away": {
+    "id": "14632",
+    "name": "McDaniel"
+   }
+  }
+ ]
+}

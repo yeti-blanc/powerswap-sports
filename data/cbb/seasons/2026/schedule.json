@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-11-28T19:00:48-05:00",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T02:17:12-05:00",
+ "today": "2026-11-29",
  "current_week": "week4",
  "weeks": {
   "week1": {
@@ -851,10 +851,12 @@
      "id": "401920536",
      "start": "2026-11-29T03:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Louisville",
      "opponent_id": "97",
+     "score": 69,
+     "opponent_score": 96,
      "note": "Players Era 16 - Championship"
     },
     {
@@ -4994,10 +4996,12 @@
      "id": "401920536",
      "start": "2026-11-29T03:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Creighton",
      "opponent_id": "156",
+     "score": 96,
+     "opponent_score": 69,
      "note": "Players Era 16 - Championship"
     },
     {

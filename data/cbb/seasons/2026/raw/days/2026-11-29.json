@@ -644,22 +644,6 @@
    }
   },
   {
-   "id": "401925830",
-   "start": "2026-11-29T21:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "249",
-    "name": "North Texas"
-   },
-   "away": {
-    "id": "2181",
-    "name": "Drake"
-   },
-   "note": "Snake River Invitational"
-  },
-  {
    "id": "401922213",
    "start": "2026-11-29T22:00Z",
    "time_valid": true,
@@ -734,6 +718,22 @@
     "name": "South Dakota State"
    },
    "note": "Second Line Showcase"
+  },
+  {
+   "id": "401925830",
+   "start": "2026-11-29T23:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "249",
+    "name": "North Texas"
+   },
+   "away": {
+    "id": "2181",
+    "name": "Drake"
+   },
+   "note": "Snake River Invitational"
   },
   {
    "id": "401925898",
