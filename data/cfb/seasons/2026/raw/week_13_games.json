@@ -1,0 +1,624 @@
+{
+  "season": 2026,
+  "week": 13,
+  "games": [
+    {
+      "winner": "Eastern Michigan",
+      "loser": "Kent State",
+      "winner_id": "2199",
+      "loser_id": "2309"
+    },
+    {
+      "winner": "Miami (Ohio)",
+      "loser": "Western Michigan",
+      "winner_id": "193",
+      "loser_id": "2711"
+    },
+    {
+      "winner": "Alabama State",
+      "loser": "Tuskegee",
+      "winner_id": "2011",
+      "loser_id": "2657"
+    },
+    {
+      "winner": "Texas Tech",
+      "loser": "TCU",
+      "winner_id": "2641",
+      "loser_id": "2628"
+    },
+    {
+      "winner": "Mississippi",
+      "loser": "Mississippi State",
+      "winner_id": "145",
+      "loser_id": "344"
+    },
+    {
+      "winner": "Buffalo",
+      "loser": "Akron",
+      "winner_id": "2084",
+      "loser_id": "2006"
+    },
+    {
+      "winner": "UT San Antonio",
+      "loser": "Tulsa",
+      "winner_id": "2636",
+      "loser_id": "202"
+    },
+    {
+      "winner": "Toledo",
+      "loser": "Ohio",
+      "winner_id": "2649",
+      "loser_id": "195"
+    },
+    {
+      "winner": "Iowa",
+      "loser": "Nebraska",
+      "winner_id": "2294",
+      "loser_id": "158"
+    },
+    {
+      "winner": "South Alabama",
+      "loser": "Appalachian State",
+      "winner_id": "6",
+      "loser_id": "2026"
+    },
+    {
+      "winner": "Florida",
+      "loser": "Florida State",
+      "winner_id": "57",
+      "loser_id": "52"
+    },
+    {
+      "winner": "North Dakota State",
+      "loser": "San Jos\u00e9 State",
+      "winner_id": "2449",
+      "loser_id": "23"
+    },
+    {
+      "winner": "Temple",
+      "loser": "Memphis",
+      "winner_id": "218",
+      "loser_id": "235"
+    },
+    {
+      "winner": "New Mexico",
+      "loser": "Air Force",
+      "winner_id": "167",
+      "loser_id": "2005"
+    },
+    {
+      "winner": "Texas",
+      "loser": "Texas A&M",
+      "winner_id": "251",
+      "loser_id": "245"
+    },
+    {
+      "winner": "Wisconsin",
+      "loser": "Minnesota",
+      "winner_id": "275",
+      "loser_id": "135"
+    },
+    {
+      "winner": "Utah",
+      "loser": "West Virginia",
+      "winner_id": "254",
+      "loser_id": "277"
+    },
+    {
+      "winner": "Notre Dame",
+      "loser": "Syracuse",
+      "winner_id": "87",
+      "loser_id": "183"
+    },
+    {
+      "winner": "North Carolina",
+      "loser": "NC State",
+      "winner_id": "153",
+      "loser_id": "152"
+    },
+    {
+      "winner": "Kentucky",
+      "loser": "Louisville",
+      "winner_id": "96",
+      "loser_id": "97"
+    },
+    {
+      "winner": "Endicott",
+      "loser": "Trinity (CT)",
+      "winner_id": "452",
+      "loser_id": "2977"
+    },
+    {
+      "winner": "Lehigh",
+      "loser": "UAlbany",
+      "winner_id": "2329",
+      "loser_id": "399"
+    },
+    {
+      "winner": "Georgia Southern",
+      "loser": "Louisiana Tech",
+      "winner_id": "290",
+      "loser_id": "2348"
+    },
+    {
+      "winner": "Navy",
+      "loser": "Charlotte",
+      "winner_id": "2426",
+      "loser_id": "2429"
+    },
+    {
+      "winner": "Central Michigan",
+      "loser": "Ball State",
+      "winner_id": "2117",
+      "loser_id": "2050"
+    },
+    {
+      "winner": "Harvard",
+      "loser": "Monmouth",
+      "winner_id": "108",
+      "loser_id": "2405"
+    },
+    {
+      "winner": "Ohio State",
+      "loser": "Michigan",
+      "winner_id": "194",
+      "loser_id": "130"
+    },
+    {
+      "winner": "Miami",
+      "loser": "Boston College",
+      "winner_id": "2390",
+      "loser_id": "103"
+    },
+    {
+      "winner": "Connecticut",
+      "loser": "Wyoming",
+      "winner_id": "41",
+      "loser_id": "2751"
+    },
+    {
+      "winner": "Hardin Simmons",
+      "loser": "Calvin",
+      "winner_id": "2810",
+      "loser_id": "129738"
+    },
+    {
+      "winner": "SUNY Cortland",
+      "loser": "Amherst",
+      "winner_id": "2782",
+      "loser_id": "7"
+    },
+    {
+      "winner": "Kutztown",
+      "loser": "East Stroudsburg",
+      "winner_id": "2315",
+      "loser_id": "2188"
+    },
+    {
+      "winner": "Baldwin Wallace",
+      "loser": "Susquehanna",
+      "winner_id": "188",
+      "loser_id": "216"
+    },
+    {
+      "winner": "Springfield",
+      "loser": "Wesleyan (CT)",
+      "winner_id": "81",
+      "loser_id": "336"
+    },
+    {
+      "winner": "Christopher Newport",
+      "loser": "Washington & Jefferson",
+      "winner_id": "3112",
+      "loser_id": "2686"
+    },
+    {
+      "winner": "Utica",
+      "loser": "Dickinson",
+      "winner_id": "390",
+      "loser_id": "2175"
+    },
+    {
+      "winner": "Merchant Marine",
+      "loser": "Hampden Sydney",
+      "winner_id": "2383",
+      "loser_id": "297"
+    },
+    {
+      "winner": "Northwestern",
+      "loser": "Illinois",
+      "winner_id": "77",
+      "loser_id": "356"
+    },
+    {
+      "winner": "LSU",
+      "loser": "Arkansas",
+      "winner_id": "99",
+      "loser_id": "8"
+    },
+    {
+      "winner": "Carson Newman",
+      "loser": "Valdosta State",
+      "winner_id": "2105",
+      "loser_id": "2673"
+    },
+    {
+      "winner": "Slippery Rock",
+      "loser": "California (PA)",
+      "winner_id": "215",
+      "loser_id": "2858"
+    },
+    {
+      "winner": "Wisconsin Platteville",
+      "loser": "Hope",
+      "winner_id": "272",
+      "loser_id": "2812"
+    },
+    {
+      "winner": "Wheaton (IL)",
+      "loser": "Monmouth (IL)",
+      "winner_id": "396",
+      "loser_id": "2919"
+    },
+    {
+      "winner": "Mary Hardin Baylor",
+      "loser": "Trinity (TX)",
+      "winner_id": "2371",
+      "loser_id": "386"
+    },
+    {
+      "winner": "Wisconsin Whitewater",
+      "loser": "Claremont Mudd Scripps",
+      "winner_id": "2745",
+      "loser_id": "17"
+    },
+    {
+      "winner": "Saint John's (MN)",
+      "loser": "Hanover",
+      "winner_id": "2600",
+      "loser_id": "2262"
+    },
+    {
+      "winner": "DePauw",
+      "loser": "North Central College",
+      "winner_id": "83",
+      "loser_id": "3071"
+    },
+    {
+      "winner": "Marshall",
+      "loser": "UL Monroe",
+      "winner_id": "276",
+      "loser_id": "2433"
+    },
+    {
+      "winner": "Kennesaw State",
+      "loser": "Western Kentucky",
+      "winner_id": "338",
+      "loser_id": "98"
+    },
+    {
+      "winner": "Florida Atlantic",
+      "loser": "East Carolina",
+      "winner_id": "2226",
+      "loser_id": "151"
+    },
+    {
+      "winner": "North Dakota",
+      "loser": "Idaho State",
+      "winner_id": "155",
+      "loser_id": "304"
+    },
+    {
+      "winner": "Southern Miss",
+      "loser": "Old Dominion",
+      "winner_id": "2572",
+      "loser_id": "295"
+    },
+    {
+      "winner": "Ferris State",
+      "loser": "Findlay",
+      "winner_id": "2222",
+      "loser_id": "2224"
+    },
+    {
+      "winner": "Linfield",
+      "loser": "Concordia (WI)",
+      "winner_id": "203",
+      "loser_id": "409"
+    },
+    {
+      "winner": "Wartburg",
+      "loser": "Washington St. Louis",
+      "winner_id": "2685",
+      "loser_id": "143"
+    },
+    {
+      "winner": "UNC Pembroke",
+      "loser": "Newberry",
+      "winner_id": "2882",
+      "loser_id": "2444"
+    },
+    {
+      "winner": "Michigan Tech",
+      "loser": "Grand Valley State",
+      "winner_id": "2392",
+      "loser_id": "125"
+    },
+    {
+      "winner": "Louisiana",
+      "loser": "Georgia State",
+      "winner_id": "309",
+      "loser_id": "2247"
+    },
+    {
+      "winner": "James Madison",
+      "loser": "Coastal Carolina",
+      "winner_id": "256",
+      "loser_id": "324"
+    },
+    {
+      "winner": "Tennessee Tech",
+      "loser": "Dayton",
+      "winner_id": "2635",
+      "loser_id": "2168"
+    },
+    {
+      "winner": "Colorado",
+      "loser": "Central Florida",
+      "winner_id": "38",
+      "loser_id": "2116"
+    },
+    {
+      "winner": "Southern",
+      "loser": "Grambling",
+      "winner_id": "2582",
+      "loser_id": "2755"
+    },
+    {
+      "winner": "Middle Tennessee",
+      "loser": "New Mexico State",
+      "winner_id": "2393",
+      "loser_id": "166"
+    },
+    {
+      "winner": "Liberty",
+      "loser": "Missouri State",
+      "winner_id": "2335",
+      "loser_id": "2623"
+    },
+    {
+      "winner": "Army",
+      "loser": "Rice",
+      "winner_id": "349",
+      "loser_id": "242"
+    },
+    {
+      "winner": "Iowa State",
+      "loser": "Kansas State",
+      "winner_id": "66",
+      "loser_id": "2306"
+    },
+    {
+      "winner": "Harding",
+      "loser": "Northwest Missouri State",
+      "winner_id": "2264",
+      "loser_id": "138"
+    },
+    {
+      "winner": "Florida International",
+      "loser": "Sam Houston State",
+      "winner_id": "2229",
+      "loser_id": "2534"
+    },
+    {
+      "winner": "Virginia",
+      "loser": "Virginia Tech",
+      "winner_id": "258",
+      "loser_id": "259"
+    },
+    {
+      "winner": "CSU Pueblo",
+      "loser": "Central Washington",
+      "winner_id": "2570",
+      "loser_id": "2120"
+    },
+    {
+      "winner": "Weber State",
+      "loser": "Western Illinois",
+      "winner_id": "2692",
+      "loser_id": "2710"
+    },
+    {
+      "winner": "Arkansas State",
+      "loser": "Troy",
+      "winner_id": "2032",
+      "loser_id": "2653"
+    },
+    {
+      "winner": "Clemson",
+      "loser": "South Carolina",
+      "winner_id": "228",
+      "loser_id": "2579"
+    },
+    {
+      "winner": "Stanford",
+      "loser": "SMU",
+      "winner_id": "24",
+      "loser_id": "2567"
+    },
+    {
+      "winner": "Penn State",
+      "loser": "Maryland",
+      "winner_id": "213",
+      "loser_id": "120"
+    },
+    {
+      "winner": "Wake Forest",
+      "loser": "Duke",
+      "winner_id": "154",
+      "loser_id": "150"
+    },
+    {
+      "winner": "BYU",
+      "loser": "Cincinnati",
+      "winner_id": "252",
+      "loser_id": "2132"
+    },
+    {
+      "winner": "Jacksonville State",
+      "loser": "Delaware",
+      "winner_id": "55",
+      "loser_id": "48"
+    },
+    {
+      "winner": "Georgia",
+      "loser": "Georgia Tech",
+      "winner_id": "61",
+      "loser_id": "59"
+    },
+    {
+      "winner": "Northern Illinois",
+      "loser": "UTEP",
+      "winner_id": "2459",
+      "loser_id": "2638"
+    },
+    {
+      "winner": "South Florida",
+      "loser": "Tulane",
+      "winner_id": "58",
+      "loser_id": "2655"
+    },
+    {
+      "winner": "USC",
+      "loser": "UCLA",
+      "winner_id": "30",
+      "loser_id": "26"
+    },
+    {
+      "winner": "Massachusetts",
+      "loser": "Bowling Green",
+      "winner_id": "113",
+      "loser_id": "189"
+    },
+    {
+      "winner": "North Texas",
+      "loser": "UAB",
+      "winner_id": "249",
+      "loser_id": "5"
+    },
+    {
+      "winner": "Austin Peay",
+      "loser": "Illinois State",
+      "winner_id": "2046",
+      "loser_id": "2287"
+    },
+    {
+      "winner": "Northern Arizona",
+      "loser": "Long Island University",
+      "winner_id": "2464",
+      "loser_id": "2341"
+    },
+    {
+      "winner": "Oklahoma",
+      "loser": "Missouri",
+      "winner_id": "201",
+      "loser_id": "142"
+    },
+    {
+      "winner": "Michigan State",
+      "loser": "Rutgers",
+      "winner_id": "127",
+      "loser_id": "164"
+    },
+    {
+      "winner": "Boise State",
+      "loser": "Colorado State",
+      "winner_id": "68",
+      "loser_id": "36"
+    },
+    {
+      "winner": "Oklahoma State",
+      "loser": "Kansas",
+      "winner_id": "197",
+      "loser_id": "2305"
+    },
+    {
+      "winner": "Washington State",
+      "loser": "San Diego State",
+      "winner_id": "265",
+      "loser_id": "21"
+    },
+    {
+      "winner": "Tennessee",
+      "loser": "Vanderbilt",
+      "winner_id": "2633",
+      "loser_id": "238"
+    },
+    {
+      "winner": "Indiana",
+      "loser": "Purdue",
+      "winner_id": "84",
+      "loser_id": "2509"
+    },
+    {
+      "winner": "Washington",
+      "loser": "Oregon",
+      "winner_id": "264",
+      "loser_id": "2483"
+    },
+    {
+      "winner": "Auburn",
+      "loser": "Alabama",
+      "winner_id": "2",
+      "loser_id": "333"
+    },
+    {
+      "winner": "California",
+      "loser": "Pittsburgh",
+      "winner_id": "25",
+      "loser_id": "221"
+    },
+    {
+      "winner": "Montana",
+      "loser": "Incarnate Word",
+      "winner_id": "149",
+      "loser_id": "2916"
+    },
+    {
+      "winner": "Nevada-Las Vegas",
+      "loser": "Nevada",
+      "winner_id": "2439",
+      "loser_id": "2440"
+    },
+    {
+      "winner": "Arizona",
+      "loser": "Arizona State",
+      "winner_id": "12",
+      "loser_id": "9"
+    },
+    {
+      "winner": "Houston",
+      "loser": "Baylor",
+      "winner_id": "248",
+      "loser_id": "239"
+    },
+    {
+      "winner": "Utah State",
+      "loser": "Texas State",
+      "winner_id": "328",
+      "loser_id": "326"
+    },
+    {
+      "winner": "Oregon State",
+      "loser": "Fresno State",
+      "winner_id": "204",
+      "loser_id": "278"
+    },
+    {
+      "winner": "Hawaii",
+      "loser": "Sacramento State",
+      "winner_id": "62",
+      "loser_id": "16"
+    }
+  ]
+}
