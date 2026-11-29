@@ -2,21 +2,6 @@
  "date": "2026-12-02",
  "games": [
   {
-   "id": "401925711",
-   "start": "2026-12-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2569",
-    "name": "South Carolina State"
-   },
-   "away": {
-    "id": "2737",
-    "name": "Winthrop"
-   }
-  },
-  {
    "id": "401911396",
    "start": "2026-12-02T16:00Z",
    "time_valid": true,
@@ -599,6 +584,21 @@
    "away": {
     "id": "2612",
     "name": "Saint Peter's"
+   }
+  },
+  {
+   "id": "401925711",
+   "start": "2026-12-03T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2569",
+    "name": "South Carolina State"
+   },
+   "away": {
+    "id": "2737",
+    "name": "Winthrop"
    }
   },
   {
