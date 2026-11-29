@@ -69,17 +69,6 @@
       "team_score": 52,
       "opponent_score": 28
     },
-    "Michigan": {
-      "opponent": "Ohio State",
-      "team_id": "130",
-      "opponent_id": "194",
-      "home_away": "away",
-      "kickoff_utc": "2026-11-28T17:00:00.000Z",
-      "start_time_tbd": false,
-      "completed": true,
-      "team_score": 0,
-      "opponent_score": 45
-    },
     "Notre Dame": {
       "opponent": "Syracuse",
       "team_id": "87",
@@ -90,6 +79,17 @@
       "completed": true,
       "team_score": 52,
       "opponent_score": 17
+    },
+    "Michigan": {
+      "opponent": "Ohio State",
+      "team_id": "130",
+      "opponent_id": "194",
+      "home_away": "away",
+      "kickoff_utc": "2026-11-28T17:00:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 0,
+      "opponent_score": 45
     },
     "Miami": {
       "opponent": "Boston College",
@@ -109,9 +109,9 @@
       "home_away": "home",
       "kickoff_utc": "2026-11-28T17:45:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 10,
+      "opponent_score": 25
     },
     "LSU": {
       "opponent": "Arkansas",
@@ -120,9 +120,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-28T17:45:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 25,
+      "opponent_score": 10
     },
     "Colorado": {
       "opponent": "Central Florida",
@@ -131,9 +131,9 @@
       "home_away": "home",
       "kickoff_utc": "2026-11-28T19:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 47,
+      "opponent_score": 28
     },
     "Central Florida": {
       "opponent": "Colorado",
@@ -142,53 +142,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-28T19:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
-    },
-    "BYU": {
-      "opponent": "Cincinnati",
-      "team_id": "252",
-      "opponent_id": "2132",
-      "home_away": "home",
-      "kickoff_utc": "2026-11-28T20:30:00.000Z",
-      "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
-    },
-    "Cincinnati": {
-      "opponent": "BYU",
-      "team_id": "2132",
-      "opponent_id": "252",
-      "home_away": "away",
-      "kickoff_utc": "2026-11-28T20:30:00.000Z",
-      "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
-    },
-    "Georgia": {
-      "opponent": "Georgia Tech",
-      "team_id": "61",
-      "opponent_id": "59",
-      "home_away": "home",
-      "kickoff_utc": "2026-11-28T20:30:00.000Z",
-      "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
-    },
-    "Georgia Tech": {
-      "opponent": "Georgia",
-      "team_id": "59",
-      "opponent_id": "61",
-      "home_away": "away",
-      "kickoff_utc": "2026-11-28T20:30:00.000Z",
-      "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 28,
+      "opponent_score": 47
     },
     "Wake Forest": {
       "opponent": "Duke",
@@ -197,9 +153,53 @@
       "home_away": "home",
       "kickoff_utc": "2026-11-28T20:30:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 31,
+      "opponent_score": 7
+    },
+    "BYU": {
+      "opponent": "Cincinnati",
+      "team_id": "252",
+      "opponent_id": "2132",
+      "home_away": "home",
+      "kickoff_utc": "2026-11-28T20:30:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 42,
+      "opponent_score": 10
+    },
+    "Cincinnati": {
+      "opponent": "BYU",
+      "team_id": "2132",
+      "opponent_id": "252",
+      "home_away": "away",
+      "kickoff_utc": "2026-11-28T20:30:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 10,
+      "opponent_score": 42
+    },
+    "Georgia": {
+      "opponent": "Georgia Tech",
+      "team_id": "61",
+      "opponent_id": "59",
+      "home_away": "home",
+      "kickoff_utc": "2026-11-28T20:30:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 63,
+      "opponent_score": 0
+    },
+    "Georgia Tech": {
+      "opponent": "Georgia",
+      "team_id": "59",
+      "opponent_id": "61",
+      "home_away": "away",
+      "kickoff_utc": "2026-11-28T20:30:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 0,
+      "opponent_score": 63
     },
     "USC": {
       "opponent": "UCLA",
@@ -208,9 +208,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-28T20:30:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 45,
+      "opponent_score": 10
     },
     "Oklahoma": {
       "opponent": "Missouri",
@@ -219,9 +219,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-28T21:15:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 34,
+      "opponent_score": 31
     },
     "Rutgers": {
       "opponent": "Michigan State",
@@ -230,9 +230,9 @@
       "home_away": "home",
       "kickoff_utc": "2026-11-28T21:15:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 21,
+      "opponent_score": 25
     },
     "Tennessee": {
       "opponent": "Vanderbilt",
@@ -241,9 +241,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-29T00:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 26,
+      "opponent_score": 12
     },
     "Indiana": {
       "opponent": "Purdue",
@@ -252,20 +252,9 @@
       "home_away": "home",
       "kickoff_utc": "2026-11-29T00:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
-    },
-    "Alabama": {
-      "opponent": "Auburn",
-      "team_id": "333",
-      "opponent_id": "2",
-      "home_away": "home",
-      "kickoff_utc": "2026-11-29T00:30:00.000Z",
-      "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 41,
+      "opponent_score": 14
     },
     "Washington": {
       "opponent": "Oregon",
@@ -274,9 +263,20 @@
       "home_away": "away",
       "kickoff_utc": "2026-11-29T00:30:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 33,
+      "opponent_score": 27
+    },
+    "Alabama": {
+      "opponent": "Auburn",
+      "team_id": "333",
+      "opponent_id": "2",
+      "home_away": "home",
+      "kickoff_utc": "2026-11-29T00:30:00.000Z",
+      "start_time_tbd": false,
+      "completed": true,
+      "team_score": 23,
+      "opponent_score": 30
     }
   }
 }
