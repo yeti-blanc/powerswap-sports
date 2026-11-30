@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-28",
+ "games": [
+  {
+   "id": "401928393",
+   "start": "2026-12-28T05:00Z",
+   "time_valid": false,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2755",
+    "name": "Grambling"
+   },
+   "away": {
+    "id": "128256",
+    "name": "College Of Biblical Studies"
+   }
+  },
+  {
+   "id": "401919767",
+   "start": "2026-12-28T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "161",
+    "name": "Fairleigh Dickinson"
+   },
+   "away": {
+    "id": "2879",
+    "name": "Manhattanville"
+   }
+  },
+  {
+   "id": "401926823",
+   "start": "2026-12-28T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2182",
+    "name": "Drexel"
+   },
+   "away": {
+    "id": "3216",
+    "name": "Cairn University"
+   }
+  },
+  {
+   "id": "401923267",
+   "start": "2026-12-28T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2226",
+    "name": "Florida Atlantic"
+   },
+   "away": {
+    "id": "606",
+    "name": "St. Thomas (FL)"
+   }
+  },
+  {
+   "id": "401911269",
+   "start": "2026-12-28T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "179",
+    "name": "St. Bonaventure"
+   },
+   "away": {
+    "id": "128531",
+    "name": "Roberts Wesleyan"
+   }
+  },
+  {
+   "id": "401920884",
+   "start": "2026-12-28T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "294",
+    "name": "Jacksonville"
+   },
+   "away": {
+    "id": "123362",
+    "name": "Fort Lauderdale"
+   }
+  },
+  {
+   "id": "401922216",
+   "start": "2026-12-28T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "526",
+    "name": "Florida Gulf Coast"
+   },
+   "away": {
+    "id": "53",
+    "name": "Florida Tech"
+   }
+  },
+  {
+   "id": "401922289",
+   "start": "2026-12-28T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2908",
+    "name": "South Carolina Upstate"
+   },
+   "away": {
+    "id": "3229",
+    "name": "Virginia-Lynchburg"
+   }
+  },
+  {
+   "id": "401927356",
+   "start": "2026-12-28T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2428",
+    "name": "North Carolina Central"
+   },
+   "away": {
+    "id": "3245",
+    "name": "Truett-McConnell"
+   }
+  },
+  {
+   "id": "401925716",
+   "start": "2026-12-28T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2737",
+    "name": "Winthrop"
+   },
+   "away": {
+    "id": "571",
+    "name": "Morris College"
+   }
+  },
+  {
+   "id": "401928363",
+   "start": "2026-12-28T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2582",
+    "name": "Southern"
+   },
+   "away": {
+    "id": "2573",
+    "name": "Southern-New Orleans"
+   }
+  },
+  {
+   "id": "401911388",
+   "start": "2026-12-28T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "295",
+    "name": "Old Dominion"
+   },
+   "away": {
+    "id": "2127",
+    "name": "Charleston Southern"
+   }
+  },
+  {
+   "id": "401917590",
+   "start": "2026-12-28T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2501",
+    "name": "Portland"
+   },
+   "away": {
+    "id": "2866",
+    "name": "Evergreen State"
+   }
+  },
+  {
+   "id": "401922053",
+   "start": "2026-12-28T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2344",
+    "name": "Longwood"
+   },
+   "away": {
+    "id": "2355",
+    "name": "Lynchburg"
+   }
+  },
+  {
+   "id": "401926866",
+   "start": "2026-12-28T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "350",
+    "name": "UNC Wilmington"
+   },
+   "away": {
+    "id": "130401",
+    "name": "Columbia College (SC)"
+   }
+  },
+  {
+   "id": "401926861",
+   "start": "2026-12-28T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "119",
+    "name": "Towson"
+   },
+   "away": {
+    "id": "118",
+    "name": "Johns Hopkins University"
+   }
+  },
+  {
+   "id": "401911400",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "96",
+    "name": "Kentucky"
+   },
+   "away": {
+    "id": "2241",
+    "name": "Gardner-Webb"
+   }
+  },
+  {
+   "id": "401920421",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2272",
+    "name": "High Point"
+   },
+   "away": {
+    "id": "2945",
+    "name": "Pfeiffer"
+   }
+  },
+  {
+   "id": "401921041",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "145",
+    "name": "Mississippi"
+   },
+   "away": {
+    "id": "2296",
+    "name": "Jackson State"
+   }
+  },
+  {
+   "id": "401928350",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2506",
+    "name": "Presbyterian"
+   },
+   "away": {
+    "id": "3242",
+    "name": "Columbia International"
+   }
+  },
+  {
+   "id": "401929454",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "256",
+    "name": "James Madison"
+   },
+   "away": {
+    "id": "128342",
+    "name": "Notre Dame (Md)"
+   }
+  },
+  {
+   "id": "401906799",
+   "start": "2026-12-29T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "344",
+    "name": "Mississippi State"
+   },
+   "away": {
+    "id": "2097",
+    "name": "Campbell"
+   }
+  },
+  {
+   "id": "401917946",
+   "start": "2026-12-29T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2110",
+    "name": "Central Arkansas"
+   },
+   "away": {
+    "id": "56",
+    "name": "Stetson"
+   }
+  },
+  {
+   "id": "401921138",
+   "start": "2026-12-29T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2641",
+    "name": "Texas Tech"
+   },
+   "away": {
+    "id": "2400",
+    "name": "Mississippi Valley State"
+   }
+  },
+  {
+   "id": "401928803",
+   "start": "2026-12-29T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "98",
+    "name": "Western Kentucky"
+   },
+   "away": {
+    "id": "2064",
+    "name": "Bethel (TN)"
+   }
+  },
+  {
+   "id": "401906814",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "201",
+    "name": "Oklahoma"
+   },
+   "away": {
+    "id": "2433",
+    "name": "UL Monroe"
+   }
+  },
+  {
+   "id": "401917959",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2046",
+    "name": "Austin Peay"
+   },
+   "away": {
+    "id": "2370",
+    "name": "Tennessee Southern"
+   }
+  },
+  {
+   "id": "401921814",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "99",
+    "name": "LSU"
+   },
+   "away": {
+    "id": "265",
+    "name": "Washington State"
+   }
+  },
+  {
+   "id": "401922258",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2627",
+    "name": "Tarleton State"
+   },
+   "away": {
+    "id": "2697",
+    "name": "West Florida"
+   }
+  },
+  {
+   "id": "401923398",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "88",
+    "name": "Southern Indiana"
+   },
+   "away": {
+    "id": "2855",
+    "name": "Brescia"
+   }
+  },
+  {
+   "id": "401927870",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2464",
+    "name": "Northern Arizona"
+   },
+   "away": {
+    "id": null,
+    "name": "Benedictine Mesa"
+   }
+  },
+  {
+   "id": "401930569",
+   "start": "2026-12-29T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "6",
+    "name": "South Alabama"
+   },
+   "away": {
+    "id": "2920",
+    "name": "Mobile"
+   }
+  },
+  {
+   "id": "401909749",
+   "start": "2026-12-29T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "12",
+    "name": "Arizona"
+   },
+   "away": {
+    "id": "2916",
+    "name": "Incarnate Word"
+   }
+  },
+  {
+   "id": "401911530",
+   "start": "2026-12-29T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "302",
+    "name": "UC Davis"
+   },
+   "away": {
+    "id": "594",
+    "name": "Pacific Union"
+   }
+  },
+  {
+   "id": "401922027",
+   "start": "2026-12-29T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "304",
+    "name": "Idaho State"
+   },
+   "away": {
+    "id": "3218",
+    "name": "Northwest Indian"
+   }
+  },
+  {
+   "id": "401924726",
+   "start": "2026-12-29T03:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "264",
+    "name": "Washington"
+   },
+   "away": {
+    "id": "172",
+    "name": "Cornell"
+   }
+  }
+ ]
+}

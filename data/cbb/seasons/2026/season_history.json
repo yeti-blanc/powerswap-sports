@@ -2,8 +2,8 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-11-29T17:46:09-05:00",
- "current_week": "week4",
+ "generated_at": "2026-11-30T09:44:44-05:00",
+ "current_week": "week5",
  "weeks": {
   "week1": {
    "start": "2026-11-01",
@@ -20,6 +20,10 @@
   "week4": {
    "start": "2026-11-23",
    "end": "2026-11-29"
+  },
+  "week5": {
+   "start": "2026-11-30",
+   "end": "2026-12-06"
   }
  },
  "snapshots": [
@@ -1567,6 +1571,576 @@
   },
   {
    "week": "week4",
+   "rankings": [
+    {
+     "rank": 1,
+     "team": "Houston",
+     "lineage": [
+      {
+       "team": "Florida",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "57"
+      },
+      {
+       "team": "Houston",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "248"
+      }
+     ],
+     "team_id": "248"
+    },
+    {
+     "rank": 2,
+     "team": "Louisville",
+     "lineage": [
+      {
+       "team": "Duke",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "150"
+      },
+      {
+       "team": "Michigan State",
+       "held_from": "week2",
+       "held_until": "week3",
+       "team_id": "127"
+      },
+      {
+       "team": "Tennessee",
+       "held_from": "week3",
+       "held_until": "week4",
+       "team_id": "2633"
+      },
+      {
+       "team": "Louisville",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "97"
+      }
+     ],
+     "team_id": "97"
+    },
+    {
+     "rank": 3,
+     "team": "Tennessee",
+     "lineage": [
+      {
+       "team": "Illinois",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "356"
+      },
+      {
+       "team": "Texas Tech",
+       "held_from": "week2",
+       "held_until": "week4",
+       "team_id": "2641"
+      },
+      {
+       "team": "Louisville",
+       "held_from": "week4",
+       "held_until": "week4",
+       "team_id": "97"
+      },
+      {
+       "team": "Tennessee",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2633"
+      }
+     ],
+     "team_id": "2633"
+    },
+    {
+     "rank": 4,
+     "team": "Arizona",
+     "lineage": [
+      {
+       "team": "Connecticut",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "41"
+      },
+      {
+       "team": "Arizona",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "12"
+      }
+     ],
+     "team_id": "12"
+    },
+    {
+     "rank": 5,
+     "team": "Texas",
+     "lineage": [
+      {
+       "team": "Arizona",
+       "held_from": "preseason",
+       "held_until": "week1",
+       "team_id": "12"
+      },
+      {
+       "team": "UCLA",
+       "held_from": "week1",
+       "held_until": "week4",
+       "team_id": "26"
+      },
+      {
+       "team": "Saint Mary's",
+       "held_from": "week4",
+       "held_until": "week4",
+       "team_id": "2608"
+      },
+      {
+       "team": "Texas",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "251"
+      }
+     ],
+     "team_id": "251"
+    },
+    {
+     "rank": 6,
+     "team": "Illinois",
+     "lineage": [
+      {
+       "team": "Michigan State",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "127"
+      },
+      {
+       "team": "Duke",
+       "held_from": "week2",
+       "held_until": "week3",
+       "team_id": "150"
+      },
+      {
+       "team": "Illinois",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "356"
+      }
+     ],
+     "team_id": "356"
+    },
+    {
+     "rank": 7,
+     "team": "Saint Mary's",
+     "lineage": [
+      {
+       "team": "Texas",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "251"
+      },
+      {
+       "team": "Saint Mary's",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2608"
+      }
+     ],
+     "team_id": "2608"
+    },
+    {
+     "rank": 8,
+     "team": "Michigan State",
+     "lineage": [
+      {
+       "team": "Tennessee",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "2633"
+      },
+      {
+       "team": "Michigan State",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "127"
+      }
+     ],
+     "team_id": "127"
+    },
+    {
+     "rank": 9,
+     "team": "Virginia",
+     "lineage": [
+      {
+       "team": "Virginia",
+       "held_from": "preseason",
+       "held_until": null,
+       "team_id": "258"
+      }
+     ],
+     "team_id": "258"
+    },
+    {
+     "rank": 10,
+     "team": "Florida",
+     "lineage": [
+      {
+       "team": "Houston",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "248"
+      },
+      {
+       "team": "Florida",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "57"
+      }
+     ],
+     "team_id": "57"
+    },
+    {
+     "rank": 11,
+     "team": "Dayton",
+     "lineage": [
+      {
+       "team": "Louisville",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "97"
+      },
+      {
+       "team": "Memphis",
+       "held_from": "week2",
+       "held_until": "week4",
+       "team_id": "235"
+      },
+      {
+       "team": "Dayton",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2168"
+      }
+     ],
+     "team_id": "2168"
+    },
+    {
+     "rank": 12,
+     "team": "Indiana",
+     "lineage": [
+      {
+       "team": "Arkansas",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "8"
+      },
+      {
+       "team": "Indiana",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "84"
+      }
+     ],
+     "team_id": "84"
+    },
+    {
+     "rank": 13,
+     "team": "St. John's",
+     "lineage": [
+      {
+       "team": "St. John's",
+       "held_from": "preseason",
+       "held_until": null,
+       "team_id": "2599"
+      }
+     ],
+     "team_id": "2599"
+    },
+    {
+     "rank": 14,
+     "team": "Creighton",
+     "lineage": [
+      {
+       "team": "Miami",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "2390"
+      },
+      {
+       "team": "TCU",
+       "held_from": "week4",
+       "held_until": "week4",
+       "team_id": "2628"
+      },
+      {
+       "team": "Creighton",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "156"
+      }
+     ],
+     "team_id": "156"
+    },
+    {
+     "rank": 15,
+     "team": "LSU",
+     "lineage": [
+      {
+       "team": "Gonzaga",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "2250"
+      },
+      {
+       "team": "LSU",
+       "held_from": "week2",
+       "held_until": null,
+       "team_id": "99"
+      }
+     ],
+     "team_id": "99"
+    },
+    {
+     "rank": 16,
+     "team": "Kansas",
+     "lineage": [
+      {
+       "team": "Michigan",
+       "held_from": "preseason",
+       "held_until": "week3",
+       "team_id": "130"
+      },
+      {
+       "team": "Villanova",
+       "held_from": "week3",
+       "held_until": "week4",
+       "team_id": "222"
+      },
+      {
+       "team": "Kansas",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2305"
+      }
+     ],
+     "team_id": "2305"
+    },
+    {
+     "rank": 17,
+     "team": "Villanova",
+     "lineage": [
+      {
+       "team": "Kansas",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "2305"
+      },
+      {
+       "team": "Villanova",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "222"
+      }
+     ],
+     "team_id": "222"
+    },
+    {
+     "rank": 18,
+     "team": "Vanderbilt",
+     "lineage": [
+      {
+       "team": "Iowa State",
+       "held_from": "preseason",
+       "held_until": "week1",
+       "team_id": "66"
+      },
+      {
+       "team": "Memphis",
+       "held_from": "week1",
+       "held_until": "week2",
+       "team_id": "235"
+      },
+      {
+       "team": "Vanderbilt",
+       "held_from": "week2",
+       "held_until": null,
+       "team_id": "238"
+      }
+     ],
+     "team_id": "238"
+    },
+    {
+     "rank": 19,
+     "team": "Duke",
+     "lineage": [
+      {
+       "team": "Texas Tech",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "2641"
+      },
+      {
+       "team": "Illinois",
+       "held_from": "week2",
+       "held_until": "week3",
+       "team_id": "356"
+      },
+      {
+       "team": "Duke",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "150"
+      }
+     ],
+     "team_id": "150"
+    },
+    {
+     "rank": 20,
+     "team": "Gonzaga",
+     "lineage": [
+      {
+       "team": "Alabama",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "333"
+      },
+      {
+       "team": "Baylor",
+       "held_from": "week4",
+       "held_until": "week4",
+       "team_id": "239"
+      },
+      {
+       "team": "Gonzaga",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2250"
+      }
+     ],
+     "team_id": "2250"
+    },
+    {
+     "rank": 21,
+     "team": "New Mexico",
+     "lineage": [
+      {
+       "team": "USC",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "30"
+      },
+      {
+       "team": "Utah State",
+       "held_from": "week4",
+       "held_until": "week4",
+       "team_id": "328"
+      },
+      {
+       "team": "New Mexico",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "167"
+      }
+     ],
+     "team_id": "167"
+    },
+    {
+     "rank": 22,
+     "team": "Connecticut",
+     "lineage": [
+      {
+       "team": "UCLA",
+       "held_from": "preseason",
+       "held_until": "week1",
+       "team_id": "26"
+      },
+      {
+       "team": "Arizona",
+       "held_from": "week1",
+       "held_until": "week3",
+       "team_id": "12"
+      },
+      {
+       "team": "Connecticut",
+       "held_from": "week3",
+       "held_until": null,
+       "team_id": "41"
+      }
+     ],
+     "team_id": "41"
+    },
+    {
+     "rank": 23,
+     "team": "Wichita State",
+     "lineage": [
+      {
+       "team": "Kentucky",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "96"
+      },
+      {
+       "team": "Wichita State",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2724"
+      }
+     ],
+     "team_id": "2724"
+    },
+    {
+     "rank": 24,
+     "team": "Texas Tech",
+     "lineage": [
+      {
+       "team": "Vanderbilt",
+       "held_from": "preseason",
+       "held_until": "week2",
+       "team_id": "238"
+      },
+      {
+       "team": "Memphis",
+       "held_from": "week2",
+       "held_until": "week2",
+       "team_id": "235"
+      },
+      {
+       "team": "Louisville",
+       "held_from": "week2",
+       "held_until": "week4",
+       "team_id": "97"
+      },
+      {
+       "team": "Texas Tech",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "2641"
+      }
+     ],
+     "team_id": "2641"
+    },
+    {
+     "rank": 25,
+     "team": "Mississippi",
+     "lineage": [
+      {
+       "team": "BYU",
+       "held_from": "preseason",
+       "held_until": "week4",
+       "team_id": "252"
+      },
+      {
+       "team": "Mississippi",
+       "held_from": "week4",
+       "held_until": null,
+       "team_id": "145"
+      }
+     ],
+     "team_id": "145"
+    }
+   ]
+  },
+  {
+   "week": "week5",
    "rankings": [
     {
      "rank": 1,
