@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-11-29T17:46:09-05:00",
+ "generated_at": "2026-11-29T22:51:49-05:00",
  "today": "2026-11-29",
  "current_week": "week4",
  "weeks": {
@@ -2265,10 +2265,12 @@
      "id": "401922232",
      "start": "2026-11-29T21:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Queens University",
-     "opponent_id": "2511"
+     "opponent_id": "2511",
+     "score": 95,
+     "opponent_score": 60
     },
     {
      "id": "401917921",
