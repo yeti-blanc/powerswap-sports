@@ -5,52 +5,58 @@
    "id": "401917906",
    "start": "2026-12-01T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2698",
-    "name": "West Georgia"
+    "name": "West Georgia",
+    "score": 84
    },
    "away": {
     "id": "88",
-    "name": "Southern Indiana"
+    "name": "Southern Indiana",
+    "score": 68
    }
   },
   {
    "id": "401928361",
    "start": "2026-12-01T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2582",
-    "name": "Southern"
+    "name": "Southern",
+    "score": 109
    },
    "away": {
     "id": "3134",
-    "name": "Champion Christian"
+    "name": "Champion Christian",
+    "score": 57
    }
   },
   {
    "id": "401921159",
    "start": "2026-12-01T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2448",
-    "name": "North Carolina A&T"
+    "name": "North Carolina A&T",
+    "score": 90
    },
    "away": {
     "id": "50024",
-    "name": "Washington Adventist"
+    "name": "Washington Adventist",
+    "score": 67
    }
   },
   {
    "id": "401906785",
    "start": "2026-12-01T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "61",
@@ -66,7 +72,7 @@
    "id": "401911819",
    "start": "2026-12-01T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2678",
@@ -81,7 +87,7 @@
    "id": "401923307",
    "start": "2026-12-01T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "311",
@@ -96,7 +102,7 @@
    "id": "401929615",
    "start": "2026-12-01T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2803",
@@ -111,7 +117,7 @@
    "id": "401920683",
    "start": "2026-12-01T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2599",
@@ -126,7 +132,7 @@
    "id": "401921778",
    "start": "2026-12-01T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "218",
@@ -139,25 +145,10 @@
    "note": "Big 5 Classic - Campus Game"
   },
   {
-   "id": "401925081",
-   "start": "2026-12-01T23:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2466",
-    "name": "Northwestern State"
-   },
-   "away": {
-    "id": "3120",
-    "name": "Ecclesia"
-   }
-  },
-  {
    "id": "401929440",
    "start": "2026-12-01T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2026",
@@ -428,6 +419,21 @@
    }
   },
   {
+   "id": "401925734",
+   "start": "2026-12-02T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "130",
+    "name": "Michigan"
+   },
+   "away": {
+    "id": "2400",
+    "name": "Mississippi Valley State"
+   }
+  },
+  {
    "id": "401925814",
    "start": "2026-12-02T00:00Z",
    "time_valid": true,
@@ -561,6 +567,21 @@
    "away": {
     "id": "2057",
     "name": "Belmont"
+   }
+  },
+  {
+   "id": "401925081",
+   "start": "2026-12-02T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2466",
+    "name": "Northwestern State"
+   },
+   "away": {
+    "id": "3120",
+    "name": "Ecclesia"
    }
   },
   {
@@ -711,21 +732,6 @@
    "away": {
     "id": "2016",
     "name": "Alcorn State"
-   }
-  },
-  {
-   "id": "401925734",
-   "start": "2026-12-02T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "130",
-    "name": "Michigan"
-   },
-   "away": {
-    "id": "2400",
-    "name": "Mississippi Valley State"
    }
   },
   {
