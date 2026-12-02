@@ -5,45 +5,51 @@
    "id": "401911396",
    "start": "2026-12-02T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2241",
-    "name": "Gardner-Webb"
+    "name": "Gardner-Webb",
+    "score": 100
    },
    "away": {
     "id": "3243",
-    "name": "Bob Jones"
+    "name": "Bob Jones",
+    "score": 68
    }
   },
   {
    "id": "401912233",
    "start": "2026-12-02T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "349",
-    "name": "Army"
+    "name": "Army",
+    "score": 58
    },
    "away": {
     "id": "2378",
-    "name": "UMBC"
+    "name": "UMBC",
+    "score": 72
    }
   },
   {
    "id": "401918989",
    "start": "2026-12-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "235",
-    "name": "Memphis"
+    "name": "Memphis",
+    "score": 83
    },
    "away": {
     "id": "2296",
-    "name": "Jackson State"
+    "name": "Jackson State",
+    "score": 57
    }
   },
   {

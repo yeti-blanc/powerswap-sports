@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-01T18:49:38-05:00",
- "today": "2026-12-01",
+ "generated_at": "2026-12-02T14:22:30-05:00",
+ "today": "2026-12-02",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -27,15 +27,15 @@
  },
  "ranked_ids": [
   "248",
-  "97",
+  "251",
   "2633",
   "12",
-  "251",
+  "97",
   "356",
   "2608",
   "127",
   "258",
-  "57",
+  "150",
   "2168",
   "84",
   "2599",
@@ -44,7 +44,7 @@
   "2305",
   "222",
   "238",
-  "150",
+  "57",
   "2250",
   "167",
   "41",
@@ -152,10 +152,12 @@
      "id": "401909744",
      "start": "2026-12-02T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "LSU New Orleans",
-     "opponent_id": "2443"
+     "opponent_id": "2443",
+     "score": 97,
+     "opponent_score": 63
     },
     {
      "id": "401909745",
@@ -452,10 +454,12 @@
      "id": "401925734",
      "start": "2026-12-02T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Mississippi Valley State",
-     "opponent_id": "2400"
+     "opponent_id": "2400",
+     "score": 90,
+     "opponent_score": 67
     },
     {
      "id": "401918951",
@@ -492,6 +496,15 @@
      "home_away": "home",
      "opponent": "Detroit Mercy",
      "opponent_id": "2174"
+    },
+    {
+     "id": "401925736",
+     "start": "2026-12-30T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Toledo",
+     "opponent_id": "2649"
     }
    ]
   },
@@ -582,10 +595,12 @@
      "id": "401920383",
      "start": "2026-12-02T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Virginia Tech",
      "opponent_id": "259",
+     "score": 72,
+     "opponent_score": 66,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -730,10 +745,12 @@
      "id": "401906775",
      "start": "2026-12-02T02:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Florida",
      "opponent_id": "57",
+     "score": 74,
+     "opponent_score": 63,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -781,6 +798,15 @@
      "home_away": "neutral",
      "opponent": "Texas Tech",
      "opponent_id": "2641"
+    },
+    {
+     "id": "401918098",
+     "start": "2026-12-31T00:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Georgia Tech",
+     "opponent_id": "59"
     }
    ]
   },
@@ -1229,6 +1255,15 @@
      "home_away": "home",
      "opponent": "SE Louisiana",
      "opponent_id": "2545"
+    },
+    {
+     "id": "401927336",
+     "start": "2026-12-31T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "La Salle",
+     "opponent_id": "2325"
     }
    ]
   },
@@ -1329,11 +1364,23 @@
      "id": "401921778",
      "start": "2026-12-01T23:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "away",
      "opponent": "Temple",
      "opponent_id": "218",
+     "score": 82,
+     "opponent_score": 76,
      "note": "Big 5 Classic - Campus Game"
+    },
+    {
+     "id": "401929280",
+     "start": "2026-12-06T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "Saint Joseph's",
+     "opponent_id": "2603",
+     "note": "Big 5 Classic - Championship"
     },
     {
      "id": "401920897",
@@ -1605,10 +1652,12 @@
      "id": "401909790",
      "start": "2026-12-02T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Northern Iowa",
-     "opponent_id": "2460"
+     "opponent_id": "2460",
+     "score": 80,
+     "opponent_score": 57
     },
     {
      "id": "401909791",
@@ -1756,10 +1805,12 @@
      "id": "401918989",
      "start": "2026-12-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Jackson State",
-     "opponent_id": "2296"
+     "opponent_id": "2296",
+     "score": 83,
+     "opponent_score": 57
     },
     {
      "id": "401909754",
@@ -1796,6 +1847,15 @@
      "home_away": "home",
      "opponent": "Little Rock",
      "opponent_id": "2031"
+    },
+    {
+     "id": "401927749",
+     "start": "2026-12-31T02:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "East Carolina",
+     "opponent_id": "151"
     }
    ]
   },
@@ -2505,10 +2565,12 @@
      "id": "401906870",
      "start": "2026-12-02T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Louisville",
      "opponent_id": "97",
+     "score": 77,
+     "opponent_score": 64,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -2963,10 +3025,12 @@
      "id": "401920683",
      "start": "2026-12-01T23:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Columbia",
-     "opponent_id": "171"
+     "opponent_id": "171",
+     "score": 92,
+     "opponent_score": 57
     },
     {
      "id": "401909745",
@@ -3014,6 +3078,15 @@
      "home_away": "away",
      "opponent": "Seton Hall",
      "opponent_id": "2550"
+    },
+    {
+     "id": "401920581",
+     "start": "2026-12-30T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Providence",
+     "opponent_id": "2507"
     }
    ]
   },
@@ -3115,10 +3188,12 @@
      "id": "401921875",
      "start": "2026-12-02T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Oregon",
-     "opponent_id": "2483"
+     "opponent_id": "2483",
+     "score": 88,
+     "opponent_score": 73
     },
     {
      "id": "401926138",
@@ -3276,10 +3351,12 @@
      "id": "401917554",
      "start": "2026-12-02T02:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Hofstra",
-     "opponent_id": "2275"
+     "opponent_id": "2275",
+     "score": 81,
+     "opponent_score": 71
     },
     {
      "id": "401917558",
@@ -3585,10 +3662,12 @@
      "id": "401906854",
      "start": "2026-12-02T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Florida State",
      "opponent_id": "52",
+     "score": 87,
+     "opponent_score": 75,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -4080,6 +4159,15 @@
      "home_away": "home",
      "opponent": "Western Michigan",
      "opponent_id": "2711"
+    },
+    {
+     "id": "401921892",
+     "start": "2026-12-30T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Purdue",
+     "opponent_id": "2509"
     }
    ]
   },
@@ -4764,10 +4852,12 @@
      "id": "401906775",
      "start": "2026-12-02T02:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Duke",
      "opponent_id": "150",
+     "score": 63,
+     "opponent_score": 74,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -4906,10 +4996,12 @@
      "id": "401925689",
      "start": "2026-12-02T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Alcorn State",
-     "opponent_id": "2016"
+     "opponent_id": "2016",
+     "score": 96,
+     "opponent_score": 50
     },
     {
      "id": "401909777",
@@ -5054,10 +5146,12 @@
      "id": "401912712",
      "start": "2026-12-02T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "North Carolina",
      "opponent_id": "153",
+     "score": 83,
+     "opponent_score": 82,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -5214,10 +5308,12 @@
      "id": "401921873",
      "start": "2026-12-02T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Rutgers",
-     "opponent_id": "164"
+     "opponent_id": "164",
+     "score": 77,
+     "opponent_score": 61
     },
     {
      "id": "401916292",
@@ -5515,10 +5611,12 @@
      "id": "401906870",
      "start": "2026-12-02T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Texas",
      "opponent_id": "251",
+     "score": 64,
+     "opponent_score": 77,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -5556,6 +5654,15 @@
      "home_away": "home",
      "opponent": "Eastern Michigan",
      "opponent_id": "2199"
+    },
+    {
+     "id": "401918099",
+     "start": "2026-12-31T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Virginia Tech",
+     "opponent_id": "259"
     }
    ]
   },
@@ -5657,10 +5764,12 @@
      "id": "401909731",
      "start": "2026-12-02T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Wake Forest",
      "opponent_id": "154",
+     "score": 84,
+     "opponent_score": 80,
      "note": "SEC/ACC Men's Challenge"
     },
     {

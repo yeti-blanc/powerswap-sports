@@ -2,69 +2,6 @@
  "date": "2026-12-05",
  "games": [
   {
-   "id": "401911383",
-   "start": "2026-12-05T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2569",
-    "name": "South Carolina State"
-   },
-   "away": {
-    "id": "2127",
-    "name": "Charleston Southern"
-   }
-  },
-  {
-   "id": "401929278",
-   "start": "2026-12-05T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "away": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "note": "Big 5 Classic - Fifth Place Game"
-  },
-  {
-   "id": "401929279",
-   "start": "2026-12-05T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "away": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "note": "Big 5 Classic - Third Place Game"
-  },
-  {
-   "id": "401929280",
-   "start": "2026-12-05T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "away": {
-    "id": "cbbd-1543",
-    "name": "TBD"
-   },
-   "note": "Big 5 Classic - Championship"
-  },
-  {
    "id": "401906809",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
@@ -816,6 +753,22 @@
    }
   },
   {
+   "id": "401929278",
+   "start": "2026-12-05T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2182",
+    "name": "Drexel"
+   },
+   "away": {
+    "id": "2325",
+    "name": "La Salle"
+   },
+   "note": "Big 5 Classic - Fifth Place Game"
+  },
+  {
    "id": "401924899",
    "start": "2026-12-05T19:15Z",
    "time_valid": true,
@@ -1193,6 +1146,22 @@
    }
   },
   {
+   "id": "401929279",
+   "start": "2026-12-05T21:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "219",
+    "name": "Pennsylvania"
+   },
+   "away": {
+    "id": "218",
+    "name": "Temple"
+   },
+   "note": "Big 5 Classic - Third Place Game"
+  },
+  {
    "id": "401911042",
    "start": "2026-12-05T22:00Z",
    "time_valid": true,
@@ -1343,21 +1312,6 @@
    }
   },
   {
-   "id": "401920985",
-   "start": "2026-12-05T22:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2617",
-    "name": "Stephen F. Austin"
-   },
-   "away": {
-    "id": "2837",
-    "name": "East Texas A&M"
-   }
-  },
-  {
    "id": "401925704",
    "start": "2026-12-05T22:30Z",
    "time_valid": true,
@@ -1446,6 +1400,21 @@
    "away": {
     "id": "2349",
     "name": "UMass Lowell"
+   }
+  },
+  {
+   "id": "401911383",
+   "start": "2026-12-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2569",
+    "name": "South Carolina State"
+   },
+   "away": {
+    "id": "2127",
+    "name": "Charleston Southern"
    }
   },
   {
@@ -1584,6 +1553,22 @@
    }
   },
   {
+   "id": "401929280",
+   "start": "2026-12-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "222",
+    "name": "Villanova"
+   },
+   "away": {
+    "id": "2603",
+    "name": "Saint Joseph's"
+   },
+   "note": "Big 5 Classic - Championship"
+  },
+  {
    "id": "401909547",
    "start": "2026-12-06T01:00Z",
    "time_valid": true,
@@ -1672,6 +1657,21 @@
    "away": {
     "id": "2393",
     "name": "Middle Tennessee"
+   }
+  },
+  {
+   "id": "401920985",
+   "start": "2026-12-06T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2617",
+    "name": "Stephen F. Austin"
+   },
+   "away": {
+    "id": "2837",
+    "name": "East Texas A&M"
    }
   },
   {
