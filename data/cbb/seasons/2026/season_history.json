@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-02T14:22:30-05:00",
+ "generated_at": "2026-12-03T15:14:56-05:00",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -2350,16 +2350,22 @@
     },
     {
      "rank": 9,
-     "team": "Virginia",
+     "team": "Kentucky",
      "lineage": [
       {
        "team": "Virginia",
        "held_from": "preseason",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "258"
+      },
+      {
+       "team": "Kentucky",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "96"
       }
      ],
-     "team_id": "258"
+     "team_id": "96"
     },
     {
      "rank": 10,
@@ -3227,6 +3233,23 @@
    "winner_home_away": "away",
    "winner_id": "150",
    "loser_id": "57"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "Kentucky",
+   "loser": "Virginia",
+   "winner_old_rank": null,
+   "loser_old_rank": 9,
+   "winner_new_rank": 9,
+   "loser_new_rank": null,
+   "at": "2026-12-03T00:15Z",
+   "game_id": "401920430",
+   "winner_score": 76,
+   "loser_score": 73,
+   "winner_home_away": "away",
+   "winner_id": "96",
+   "loser_id": "258"
   }
  ],
  "team_histories": {
@@ -3670,6 +3693,23 @@
     "winner_home_away": "away",
     "winner_id": "2724",
     "loser_id": "96"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Kentucky",
+    "loser": "Virginia",
+    "winner_old_rank": null,
+    "loser_old_rank": 9,
+    "winner_new_rank": 9,
+    "loser_new_rank": null,
+    "at": "2026-12-03T00:15Z",
+    "game_id": "401920430",
+    "winner_score": 76,
+    "loser_score": 73,
+    "winner_home_away": "away",
+    "winner_id": "96",
+    "loser_id": "258"
    }
   ],
   "LSU": [
@@ -4267,6 +4307,25 @@
     "winner_home_away": "home",
     "winner_id": "2305",
     "loser_id": "222"
+   }
+  ],
+  "Virginia": [
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Kentucky",
+    "loser": "Virginia",
+    "winner_old_rank": null,
+    "loser_old_rank": 9,
+    "winner_new_rank": 9,
+    "loser_new_rank": null,
+    "at": "2026-12-03T00:15Z",
+    "game_id": "401920430",
+    "winner_score": 76,
+    "loser_score": 73,
+    "winner_home_away": "away",
+    "winner_id": "96",
+    "loser_id": "258"
    }
   ],
   "Wichita State": [

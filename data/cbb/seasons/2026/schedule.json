@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-02T14:22:30-05:00",
- "today": "2026-12-02",
+ "generated_at": "2026-12-03T15:14:56-05:00",
+ "today": "2026-12-03",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -34,7 +34,7 @@
   "356",
   "2608",
   "127",
-  "258",
+  "96",
   "150",
   "2168",
   "84",
@@ -293,10 +293,12 @@
      "id": "401921877",
      "start": "2026-12-02T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Minnesota",
-     "opponent_id": "135"
+     "opponent_id": "135",
+     "score": 81,
+     "opponent_score": 67
     },
     {
      "id": "401925758",
@@ -969,6 +971,15 @@
      "home_away": "away",
      "opponent": "Xavier",
      "opponent_id": "2752"
+    },
+    {
+     "id": "401920582",
+     "start": "2026-12-31T22:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Marquette",
+     "opponent_id": "269"
     }
    ]
   },
@@ -1206,10 +1217,12 @@
      "id": "401921268",
      "start": "2026-12-03T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Loyola Maryland",
-     "opponent_id": "2352"
+     "opponent_id": "2352",
+     "score": 87,
+     "opponent_score": 43
     },
     {
      "id": "401909700",
@@ -1509,10 +1522,12 @@
      "id": "401929187",
      "start": "2026-12-03T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Eastern Oregon",
-     "opponent_id": "2202"
+     "opponent_id": "2202",
+     "score": 113,
+     "opponent_score": 70
     },
     {
      "id": "401926138",
@@ -1550,6 +1565,15 @@
      "opponent": "Michigan State",
      "opponent_id": "127",
      "note": "Acrisure Series"
+    },
+    {
+     "id": "401924727",
+     "start": "2027-01-01T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Cornell",
+     "opponent_id": "172"
     }
    ]
   },
@@ -1954,10 +1978,12 @@
      "id": "401921647",
      "start": "2026-12-03T00:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Notre Dame",
      "opponent_id": "87",
+     "score": 82,
+     "opponent_score": 67,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -2259,10 +2285,12 @@
      "id": "401906763",
      "start": "2026-12-03T02:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Alabama",
      "opponent_id": "333",
+     "score": 101,
+     "opponent_score": 68,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -2412,10 +2440,12 @@
      "id": "401917921",
      "start": "2026-12-03T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Central Arkansas",
-     "opponent_id": "2110"
+     "opponent_id": "2110",
+     "score": 77,
+     "opponent_score": 38
     },
     {
      "id": "401925704",
@@ -2883,10 +2913,12 @@
      "id": "401920430",
      "start": "2026-12-03T00:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Kentucky",
      "opponent_id": "96",
+     "score": 73,
+     "opponent_score": 76,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -4008,6 +4040,15 @@
      "home_away": "home",
      "opponent": "Jacksonville State",
      "opponent_id": "55"
+    },
+    {
+     "id": "401927753",
+     "start": "2027-01-01T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "North Texas",
+     "opponent_id": "249"
     }
    ]
   },
@@ -4109,10 +4150,12 @@
      "id": "401921879",
      "start": "2026-12-03T03:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Washington",
-     "opponent_id": "264"
+     "opponent_id": "264",
+     "score": 77,
+     "opponent_score": 72
     },
     {
      "id": "401921880",
@@ -4420,10 +4463,12 @@
      "id": "401906763",
      "start": "2026-12-03T02:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Miami",
      "opponent_id": "2390",
+     "score": 68,
+     "opponent_score": 101,
      "note": "SEC/ACC Men's Challenge"
     },
     {
@@ -4750,6 +4795,15 @@
      "home_away": "home",
      "opponent": "Georgetown",
      "opponent_id": "46"
+    },
+    {
+     "id": "401920583",
+     "start": "2027-01-01T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Butler",
+     "opponent_id": "2086"
     }
    ]
   },
@@ -5449,10 +5503,12 @@
      "id": "401920430",
      "start": "2026-12-03T00:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Virginia",
      "opponent_id": "258",
+     "score": 76,
+     "opponent_score": 73,
      "note": "SEC/ACC Men's Challenge"
     },
     {
