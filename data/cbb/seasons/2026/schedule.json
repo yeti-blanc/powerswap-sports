@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-03T15:14:56-05:00",
- "today": "2026-12-03",
+ "generated_at": "2026-12-04T05:16:28-05:00",
+ "today": "2026-12-04",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -4362,6 +4362,15 @@
      "home_away": "home",
      "opponent": "Pacific",
      "opponent_id": "279"
+    },
+    {
+     "id": "401929294",
+     "start": "2027-01-01T21:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Westminster (UT)",
+     "opponent_id": "224"
     }
    ]
   },
@@ -5373,10 +5382,12 @@
      "id": "401916292",
      "start": "2026-12-03T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Western Illinois",
-     "opponent_id": "2710"
+     "opponent_id": "2710",
+     "score": 88,
+     "opponent_score": 57
     },
     {
      "id": "401921882",

@@ -17,22 +17,6 @@
    }
   },
   {
-   "id": "401911708",
-   "start": "2026-12-04T22:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "2634",
-    "name": "Tennessee State"
-   },
-   "away": {
-    "id": "2755",
-    "name": "Grambling"
-   },
-   "note": "Chris Paul HBCU Classic"
-  },
-  {
    "id": "401911314",
    "start": "2026-12-04T23:00Z",
    "time_valid": true,
@@ -46,6 +30,22 @@
     "id": "225",
     "name": "Brown"
    }
+  },
+  {
+   "id": "401911708",
+   "start": "2026-12-04T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "2634",
+    "name": "Tennessee State"
+   },
+   "away": {
+    "id": "2755",
+    "name": "Grambling"
+   },
+   "note": "Chris Paul HBCU Classic"
   },
   {
    "id": "401924706",
