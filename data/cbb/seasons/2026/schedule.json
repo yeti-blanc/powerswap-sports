@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-04T05:16:28-05:00",
+ "generated_at": "2026-12-04T14:18:29-05:00",
  "today": "2026-12-04",
  "current_week": "week5",
  "weeks": {
@@ -1387,10 +1387,10 @@
     },
     {
      "id": "401929280",
-     "start": "2026-12-06T00:00Z",
+     "start": "2026-12-06T00:30Z",
      "time_valid": true,
      "status": "scheduled",
-     "home_away": "neutral",
+     "home_away": "home",
      "opponent": "Saint Joseph's",
      "opponent_id": "2603",
      "note": "Big 5 Classic - Championship"
