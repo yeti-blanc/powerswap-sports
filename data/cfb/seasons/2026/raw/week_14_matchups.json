@@ -21,9 +21,9 @@
       "home_away": "home",
       "kickoff_utc": "2026-12-05T17:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 31,
+      "opponent_score": 34
     },
     "Wake Forest": {
       "opponent": "Miami",
@@ -32,9 +32,9 @@
       "home_away": "away",
       "kickoff_utc": "2026-12-05T17:00:00.000Z",
       "start_time_tbd": false,
-      "completed": false,
-      "team_score": null,
-      "opponent_score": null
+      "completed": true,
+      "team_score": 34,
+      "opponent_score": 31
     },
     "Georgia": {
       "opponent": "Texas",
