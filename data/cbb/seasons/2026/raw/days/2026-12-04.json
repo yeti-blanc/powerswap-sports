@@ -91,45 +91,51 @@
    "id": "401909569",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "150",
-    "name": "Duke"
+    "name": "Duke",
+    "score": 78
    },
    "away": {
     "id": "108",
-    "name": "Harvard"
+    "name": "Harvard",
+    "score": 46
    }
   },
   {
    "id": "401909801",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2550",
-    "name": "Seton Hall"
+    "name": "Seton Hall",
+    "score": 72
    },
    "away": {
     "id": "2306",
-    "name": "Kansas State"
+    "name": "Kansas State",
+    "score": 57
    }
   },
   {
    "id": "401913532",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "356",
-    "name": "Illinois"
+    "name": "Illinois",
+    "score": 90
    },
    "away": {
     "id": "41",
-    "name": "Connecticut"
+    "name": "Connecticut",
+    "score": 68
    },
    "note": "Bad Boy Mowers Series"
   },
@@ -137,30 +143,34 @@
    "id": "401919763",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "161",
-    "name": "Fairleigh Dickinson"
+    "name": "Fairleigh Dickinson",
+    "score": 78
    },
    "away": {
     "id": "322",
-    "name": "Lafayette"
+    "name": "Lafayette",
+    "score": 74
    }
   },
   {
    "id": "401920281",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2099",
-    "name": "Canisius"
+    "name": "Canisius",
+    "score": 59
    },
    "away": {
     "id": "2520",
-    "name": "Rider"
+    "name": "Rider",
+    "score": 70
    }
   },
   {
@@ -184,135 +194,153 @@
    "id": "401921193",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "314",
-    "name": "Iona"
+    "name": "Iona",
+    "score": 86
    },
    "away": {
     "id": "2514",
-    "name": "Quinnipiac"
+    "name": "Quinnipiac",
+    "score": 82
    }
   },
   {
    "id": "401924765",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2217",
-    "name": "Fairfield"
+    "name": "Fairfield",
+    "score": 81
    },
    "away": {
     "id": "2363",
-    "name": "Manhattan"
+    "name": "Manhattan",
+    "score": 70
    }
   },
   {
    "id": "401924797",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2368",
-    "name": "Marist"
+    "name": "Marist",
+    "score": 54
    },
    "away": {
     "id": "2529",
-    "name": "Sacred Heart"
+    "name": "Sacred Heart",
+    "score": 63
    }
   },
   {
    "id": "401924812",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2561",
-    "name": "Siena"
+    "name": "Siena",
+    "score": 78
    },
    "away": {
     "id": "2771",
-    "name": "Merrimack"
+    "name": "Merrimack",
+    "score": 75
    }
   },
   {
    "id": "401921099",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "242",
-    "name": "Rice"
+    "name": "Rice",
+    "score": 79
    },
    "away": {
     "id": "2534",
-    "name": "Sam Houston State"
+    "name": "Sam Houston State",
+    "score": 71
    }
   },
   {
    "id": "401925832",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "249",
-    "name": "North Texas"
+    "name": "North Texas",
+    "score": 76
    },
    "away": {
     "id": "71",
-    "name": "Bradley"
+    "name": "Bradley",
+    "score": 49
    }
   },
   {
    "id": "401927390",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2460",
-    "name": "Northern Iowa"
+    "name": "Northern Iowa",
+    "score": 82
    },
    "away": {
     "id": "2685",
-    "name": "Wartburg"
+    "name": "Wartburg",
+    "score": 62
    }
   },
   {
    "id": "401927393",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2350",
-    "name": "Loyola Chicago"
+    "name": "Loyola Chicago",
+    "score": 86
    },
    "away": {
     "id": "2042",
-    "name": "Augustana (IL)"
+    "name": "Augustana (IL)",
+    "score": 46
    }
   },
   {
    "id": "401925899",
    "start": "2026-12-05T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2450",
-    "name": "Norfolk State"
+    "name": "Norfolk State",
+    "score": 70
    },
    "away": {
     "id": "50",
-    "name": "Florida A&M"
+    "name": "Florida A&M",
+    "score": 59
    },
    "note": "Chris Paul HBCU Classic"
   },
@@ -320,15 +348,17 @@
    "id": "401917557",
    "start": "2026-12-05T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2351",
-    "name": "Loyola Marymount"
+    "name": "Loyola Marymount",
+    "score": 56
    },
    "away": {
     "id": "62",
-    "name": "Hawaii"
+    "name": "Hawaii",
+    "score": 61
    }
   }
  ]
