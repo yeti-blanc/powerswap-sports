@@ -5,45 +5,51 @@
    "id": "401926079",
    "start": "2026-12-04T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2504",
-    "name": "Prairie View A&M"
+    "name": "Prairie View A&M",
+    "score": 87
    },
    "away": {
     "id": "2299",
-    "name": "Jarvis Christian"
+    "name": "Jarvis Christian",
+    "score": 38
    }
   },
   {
    "id": "401911314",
    "start": "2026-12-04T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2803",
-    "name": "Bryant"
+    "name": "Bryant",
+    "score": 64
    },
    "away": {
     "id": "225",
-    "name": "Brown"
+    "name": "Brown",
+    "score": 67
    }
   },
   {
    "id": "401911708",
    "start": "2026-12-04T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2634",
-    "name": "Tennessee State"
+    "name": "Tennessee State",
+    "score": 64
    },
    "away": {
     "id": "2755",
-    "name": "Grambling"
+    "name": "Grambling",
+    "score": 56
    },
    "note": "Chris Paul HBCU Classic"
   },
@@ -51,37 +57,41 @@
    "id": "401924706",
    "start": "2026-12-04T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2441",
-    "name": "New Haven"
+    "name": "New Haven",
+    "score": 64
    },
    "away": {
     "id": "171",
-    "name": "Columbia"
+    "name": "Columbia",
+    "score": 79
    }
   },
   {
    "id": "401920925",
    "start": "2026-12-04T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "315",
-    "name": "Niagara"
+    "name": "Niagara",
+    "score": 71
    },
    "away": {
     "id": "116",
-    "name": "Mount St. Mary's"
+    "name": "Mount St. Mary's",
+    "score": 64
    }
   },
   {
    "id": "401909569",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "150",
@@ -96,7 +106,7 @@
    "id": "401909801",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2550",
@@ -111,7 +121,7 @@
    "id": "401913532",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "356",
@@ -127,7 +137,7 @@
    "id": "401919763",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "161",
@@ -142,7 +152,7 @@
    "id": "401920281",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2099",
@@ -157,22 +167,24 @@
    "id": "401920416",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2272",
-    "name": "High Point"
+    "name": "High Point",
+    "score": 79
    },
    "away": {
     "id": "2681",
-    "name": "Wagner"
+    "name": "Wagner",
+    "score": 46
    }
   },
   {
    "id": "401921193",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "314",
@@ -187,7 +199,7 @@
    "id": "401924765",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2217",
@@ -202,7 +214,7 @@
    "id": "401924797",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2368",
@@ -217,7 +229,7 @@
    "id": "401924812",
    "start": "2026-12-05T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2561",
@@ -232,7 +244,7 @@
    "id": "401921099",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "242",
@@ -247,7 +259,7 @@
    "id": "401925832",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "249",
@@ -262,7 +274,7 @@
    "id": "401927390",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2460",
@@ -277,7 +289,7 @@
    "id": "401927393",
    "start": "2026-12-05T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2350",
@@ -292,7 +304,7 @@
    "id": "401925899",
    "start": "2026-12-05T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "2450",

@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-04T14:18:29-05:00",
+ "generated_at": "2026-12-04T20:57:23-05:00",
  "today": "2026-12-04",
  "current_week": "week5",
  "weeks": {
@@ -759,7 +759,7 @@
      "id": "401909569",
      "start": "2026-12-05T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Harvard",
      "opponent_id": "108"
@@ -4625,7 +4625,7 @@
      "id": "401913532",
      "start": "2026-12-05T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Connecticut",
      "opponent_id": "41",
@@ -4754,7 +4754,7 @@
      "id": "401913532",
      "start": "2026-12-05T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Illinois",
      "opponent_id": "356",
