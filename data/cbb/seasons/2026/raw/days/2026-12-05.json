@@ -5,7 +5,7 @@
    "id": "401906809",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "201",
@@ -20,7 +20,7 @@
    "id": "401909538",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "227",
@@ -35,7 +35,7 @@
    "id": "401909700",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "52",
@@ -50,7 +50,7 @@
    "id": "401909745",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2599",
@@ -66,7 +66,7 @@
    "id": "401909754",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "239",
@@ -81,7 +81,7 @@
    "id": "401918951",
    "start": "2026-12-05T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "130",
@@ -96,7 +96,7 @@
    "id": "401911265",
    "start": "2026-12-05T17:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "179",
@@ -111,7 +111,7 @@
    "id": "401909497",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "156",
@@ -126,7 +126,7 @@
    "id": "401911041",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2050",
@@ -141,7 +141,7 @@
    "id": "401911397",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2241",
@@ -156,7 +156,7 @@
    "id": "401911820",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2717",
@@ -171,7 +171,7 @@
    "id": "401911821",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2678",
@@ -186,7 +186,7 @@
    "id": "401919210",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2174",
@@ -201,7 +201,7 @@
    "id": "401919213",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2523",
@@ -216,7 +216,7 @@
    "id": "401919852",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "284",
@@ -231,7 +231,7 @@
    "id": "401921033",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "290",
@@ -246,7 +246,7 @@
    "id": "401921805",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "96",
@@ -261,7 +261,7 @@
    "id": "401923308",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "311",
@@ -276,7 +276,7 @@
    "id": "401926797",
    "start": "2026-12-05T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2335",

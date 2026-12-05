@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-05T05:11:35-05:00",
+ "generated_at": "2026-12-05T13:46:16-05:00",
  "today": "2026-12-05",
  "current_week": "week5",
  "weeks": {
@@ -163,7 +163,7 @@
      "id": "401909745",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "St. John's",
      "opponent_id": "2599",
@@ -485,7 +485,7 @@
      "id": "401918951",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Louisville",
      "opponent_id": "97"
@@ -978,7 +978,7 @@
      "id": "401909497",
      "start": "2026-12-05T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Nebraska",
      "opponent_id": "158"
@@ -1284,7 +1284,7 @@
      "id": "401909700",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Florida State",
      "opponent_id": "52"
@@ -1914,7 +1914,7 @@
      "id": "401909754",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Baylor",
      "opponent_id": "239"
@@ -2215,7 +2215,7 @@
      "id": "401909754",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Memphis",
      "opponent_id": "235"
@@ -3205,7 +3205,7 @@
      "id": "401909745",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Arizona",
      "opponent_id": "12",
@@ -5775,7 +5775,7 @@
      "id": "401921805",
      "start": "2026-12-05T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Appalachian State",
      "opponent_id": "2026"
@@ -5948,7 +5948,7 @@
      "id": "401918951",
      "start": "2026-12-05T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Michigan",
      "opponent_id": "130"
