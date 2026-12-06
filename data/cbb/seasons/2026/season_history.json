@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-03T15:14:56-05:00",
+ "generated_at": "2026-12-05T19:42:09-05:00",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -2231,7 +2231,7 @@
     },
     {
      "rank": 4,
-     "team": "Arizona",
+     "team": "St. John's",
      "lineage": [
       {
        "team": "Connecticut",
@@ -2242,15 +2242,21 @@
       {
        "team": "Arizona",
        "held_from": "week3",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "12"
+      },
+      {
+       "team": "St. John's",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "2599"
       }
      ],
-     "team_id": "12"
+     "team_id": "2599"
     },
     {
      "rank": 5,
-     "team": "Louisville",
+     "team": "Michigan",
      "lineage": [
       {
        "team": "Arizona",
@@ -2279,11 +2285,17 @@
       {
        "team": "Louisville",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "97"
+      },
+      {
+       "team": "Michigan",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "130"
       }
      ],
-     "team_id": "97"
+     "team_id": "130"
     },
     {
      "rank": 6,
@@ -2312,7 +2324,7 @@
     },
     {
      "rank": 7,
-     "team": "Saint Mary's",
+     "team": "Oklahoma State",
      "lineage": [
       {
        "team": "Texas",
@@ -2323,11 +2335,17 @@
       {
        "team": "Saint Mary's",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "2608"
+      },
+      {
+       "team": "Oklahoma State",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "197"
       }
      ],
-     "team_id": "2608"
+     "team_id": "197"
     },
     {
      "rank": 8,
@@ -2394,7 +2412,7 @@
     },
     {
      "rank": 11,
-     "team": "Dayton",
+     "team": "Florida State",
      "lineage": [
       {
        "team": "Louisville",
@@ -2411,11 +2429,17 @@
       {
        "team": "Dayton",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "2168"
+      },
+      {
+       "team": "Florida State",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "52"
       }
      ],
-     "team_id": "2168"
+     "team_id": "52"
     },
     {
      "rank": 12,
@@ -2438,20 +2462,26 @@
     },
     {
      "rank": 13,
-     "team": "St. John's",
+     "team": "Arizona",
      "lineage": [
       {
        "team": "St. John's",
        "held_from": "preseason",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "2599"
+      },
+      {
+       "team": "Arizona",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "12"
       }
      ],
-     "team_id": "2599"
+     "team_id": "12"
     },
     {
      "rank": 14,
-     "team": "Creighton",
+     "team": "Nebraska",
      "lineage": [
       {
        "team": "Miami",
@@ -2468,11 +2498,17 @@
       {
        "team": "Creighton",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "156"
+      },
+      {
+       "team": "Nebraska",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "158"
       }
      ],
-     "team_id": "156"
+     "team_id": "158"
     },
     {
      "rank": 15,
@@ -3250,6 +3286,91 @@
    "winner_home_away": "away",
    "winner_id": "96",
    "loser_id": "258"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "Florida State",
+   "loser": "Dayton",
+   "winner_old_rank": null,
+   "loser_old_rank": 11,
+   "winner_new_rank": 11,
+   "loser_new_rank": null,
+   "at": "2026-12-05T17:00Z",
+   "game_id": "401909700",
+   "winner_score": 95,
+   "loser_score": 81,
+   "winner_home_away": "home",
+   "winner_id": "52",
+   "loser_id": "2168"
+  },
+  {
+   "kind": "swap",
+   "week": "week5",
+   "winner": "St. John's",
+   "loser": "Arizona",
+   "winner_old_rank": 13,
+   "loser_old_rank": 4,
+   "winner_new_rank": 4,
+   "loser_new_rank": 13,
+   "at": "2026-12-05T17:00Z",
+   "game_id": "401909745",
+   "winner_score": 64,
+   "loser_score": 62,
+   "winner_home_away": "home",
+   "winner_id": "2599",
+   "loser_id": "12"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "Michigan",
+   "loser": "Louisville",
+   "winner_old_rank": null,
+   "loser_old_rank": 5,
+   "winner_new_rank": 5,
+   "loser_new_rank": null,
+   "at": "2026-12-05T17:00Z",
+   "game_id": "401918951",
+   "winner_score": 91,
+   "loser_score": 74,
+   "winner_home_away": "neutral",
+   "winner_id": "130",
+   "loser_id": "97"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "Nebraska",
+   "loser": "Creighton",
+   "winner_old_rank": null,
+   "loser_old_rank": 14,
+   "winner_new_rank": 14,
+   "loser_new_rank": null,
+   "at": "2026-12-05T18:00Z",
+   "game_id": "401909497",
+   "winner_score": 78,
+   "loser_score": 73,
+   "winner_home_away": "away",
+   "winner_id": "158",
+   "loser_id": "156"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "Oklahoma State",
+   "loser": "Saint Mary's",
+   "winner_old_rank": null,
+   "loser_old_rank": 7,
+   "winner_new_rank": 7,
+   "loser_new_rank": null,
+   "at": "2026-12-05T20:15Z",
+   "game_id": "401917558",
+   "winner_score": 87,
+   "loser_score": 65,
+   "winner_home_away": "home",
+   "winner_id": "197",
+   "loser_id": "2608"
   }
  ],
  "team_histories": {
@@ -3306,6 +3427,23 @@
     "winner_home_away": "home",
     "winner_id": "12",
     "loser_id": "41"
+   },
+   {
+    "kind": "swap",
+    "week": "week5",
+    "winner": "St. John's",
+    "loser": "Arizona",
+    "winner_old_rank": 13,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": 13,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401909745",
+    "winner_score": 64,
+    "loser_score": 62,
+    "winner_home_away": "home",
+    "winner_id": "2599",
+    "loser_id": "12"
    }
   ],
   "Arkansas": [
@@ -3418,6 +3556,23 @@
     "winner_home_away": "neutral",
     "winner_id": "156",
     "loser_id": "2628"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Nebraska",
+    "loser": "Creighton",
+    "winner_old_rank": null,
+    "loser_old_rank": 14,
+    "winner_new_rank": 14,
+    "loser_new_rank": null,
+    "at": "2026-12-05T18:00Z",
+    "game_id": "401909497",
+    "winner_score": 78,
+    "loser_score": 73,
+    "winner_home_away": "away",
+    "winner_id": "158",
+    "loser_id": "156"
    }
   ],
   "Dayton": [
@@ -3437,6 +3592,23 @@
     "winner_home_away": "neutral",
     "winner_id": "2168",
     "loser_id": "235"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Florida State",
+    "loser": "Dayton",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401909700",
+    "winner_score": 95,
+    "loser_score": 81,
+    "winner_home_away": "home",
+    "winner_id": "52",
+    "loser_id": "2168"
    }
   ],
   "Duke": [
@@ -3526,6 +3698,25 @@
     "winner_home_away": "away",
     "winner_id": "150",
     "loser_id": "57"
+   }
+  ],
+  "Florida State": [
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Florida State",
+    "loser": "Dayton",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401909700",
+    "winner_score": 95,
+    "loser_score": 81,
+    "winner_home_away": "home",
+    "winner_id": "52",
+    "loser_id": "2168"
    }
   ],
   "Gonzaga": [
@@ -3799,6 +3990,23 @@
     "winner_home_away": "away",
     "winner_id": "251",
     "loser_id": "97"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Michigan",
+    "loser": "Louisville",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401918951",
+    "winner_score": 91,
+    "loser_score": 74,
+    "winner_home_away": "neutral",
+    "winner_id": "130",
+    "loser_id": "97"
    }
   ],
   "Memphis": [
@@ -3907,6 +4115,23 @@
     "winner_home_away": "home",
     "winner_id": "222",
     "loser_id": "130"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Michigan",
+    "loser": "Louisville",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401918951",
+    "winner_score": 91,
+    "loser_score": 74,
+    "winner_home_away": "neutral",
+    "winner_id": "130",
+    "loser_id": "97"
    }
   ],
   "Michigan State": [
@@ -3964,6 +4189,25 @@
     "loser_id": "252"
    }
   ],
+  "Nebraska": [
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Nebraska",
+    "loser": "Creighton",
+    "winner_old_rank": null,
+    "loser_old_rank": 14,
+    "winner_new_rank": 14,
+    "loser_new_rank": null,
+    "at": "2026-12-05T18:00Z",
+    "game_id": "401909497",
+    "winner_score": 78,
+    "loser_score": 73,
+    "winner_home_away": "away",
+    "winner_id": "158",
+    "loser_id": "156"
+   }
+  ],
   "New Mexico": [
    {
     "kind": "dethrone",
@@ -3981,6 +4225,25 @@
     "winner_home_away": "home",
     "winner_id": "167",
     "loser_id": "328"
+   }
+  ],
+  "Oklahoma State": [
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Oklahoma State",
+    "loser": "Saint Mary's",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-05T20:15Z",
+    "game_id": "401917558",
+    "winner_score": 87,
+    "loser_score": 65,
+    "winner_home_away": "home",
+    "winner_id": "197",
+    "loser_id": "2608"
    }
   ],
   "Saint Mary's": [
@@ -4017,6 +4280,42 @@
     "winner_home_away": "neutral",
     "winner_id": "251",
     "loser_id": "2608"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "Oklahoma State",
+    "loser": "Saint Mary's",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-05T20:15Z",
+    "game_id": "401917558",
+    "winner_score": 87,
+    "loser_score": 65,
+    "winner_home_away": "home",
+    "winner_id": "197",
+    "loser_id": "2608"
+   }
+  ],
+  "St. John's": [
+   {
+    "kind": "swap",
+    "week": "week5",
+    "winner": "St. John's",
+    "loser": "Arizona",
+    "winner_old_rank": 13,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": 13,
+    "at": "2026-12-05T17:00Z",
+    "game_id": "401909745",
+    "winner_score": 64,
+    "loser_score": 62,
+    "winner_home_away": "home",
+    "winner_id": "2599",
+    "loser_id": "12"
    }
   ],
   "TCU": [
@@ -4359,6 +4658,7 @@
   "Dayton": "2168",
   "Duke": "150",
   "Florida": "57",
+  "Florida State": "52",
   "Gonzaga": "2250",
   "Houston": "248",
   "Illinois": "356",
@@ -4373,7 +4673,9 @@
   "Michigan": "130",
   "Michigan State": "127",
   "Mississippi": "145",
+  "Nebraska": "158",
   "New Mexico": "167",
+  "Oklahoma State": "197",
   "Saint Mary's": "2608",
   "St. John's": "2599",
   "TCU": "2628",
