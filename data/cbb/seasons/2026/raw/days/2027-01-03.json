@@ -1,0 +1,380 @@
+{
+ "date": "2027-01-03",
+ "games": [
+  {
+   "id": "401920588",
+   "start": "2027-01-03T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "46",
+    "name": "Georgetown"
+   },
+   "away": {
+    "id": "222",
+    "name": "Villanova"
+   }
+  },
+  {
+   "id": "401919220",
+   "start": "2027-01-03T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2174",
+    "name": "Detroit Mercy"
+   },
+   "away": {
+    "id": "2739",
+    "name": "Green Bay"
+   }
+  },
+  {
+   "id": "401921198",
+   "start": "2027-01-03T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "314",
+    "name": "Iona"
+   },
+   "away": {
+    "id": "2217",
+    "name": "Fairfield"
+   }
+  },
+  {
+   "id": "401924814",
+   "start": "2027-01-03T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2771",
+    "name": "Merrimack"
+   },
+   "away": {
+    "id": "2514",
+    "name": "Quinnipiac"
+   }
+  },
+  {
+   "id": "401927641",
+   "start": "2027-01-03T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "58",
+    "name": "South Florida"
+   },
+   "away": {
+    "id": "235",
+    "name": "Memphis"
+   }
+  },
+  {
+   "id": "401919222",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2523",
+    "name": "Robert Morris"
+   },
+   "away": {
+    "id": "2459",
+    "name": "Northern Illinois"
+   }
+  },
+  {
+   "id": "401919223",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2750",
+    "name": "Wright State"
+   },
+   "away": {
+    "id": "2870",
+    "name": "Purdue Fort Wayne"
+   }
+  },
+  {
+   "id": "401919224",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "94",
+    "name": "Northern Kentucky"
+   },
+   "away": {
+    "id": "325",
+    "name": "Cleveland State"
+   }
+  },
+  {
+   "id": "401919225",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "85",
+    "name": "IU Indianapolis"
+   },
+   "away": {
+    "id": "2754",
+    "name": "Youngstown State"
+   }
+  },
+  {
+   "id": "401920285",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2529",
+    "name": "Sacred Heart"
+   },
+   "away": {
+    "id": "2099",
+    "name": "Canisius"
+   }
+  },
+  {
+   "id": "401920586",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "156",
+    "name": "Creighton"
+   },
+   "away": {
+    "id": "41",
+    "name": "Connecticut"
+   }
+  },
+  {
+   "id": "401920930",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "116",
+    "name": "Mount St. Mary's"
+   },
+   "away": {
+    "id": "2363",
+    "name": "Manhattan"
+   }
+  },
+  {
+   "id": "401924036",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2272",
+    "name": "High Point"
+   },
+   "away": {
+    "id": "2908",
+    "name": "South Carolina Upstate"
+   }
+  },
+  {
+   "id": "401924038",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2427",
+    "name": "UNC Asheville"
+   },
+   "away": {
+    "id": "2737",
+    "name": "Winthrop"
+   }
+  },
+  {
+   "id": "401924799",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2368",
+    "name": "Marist"
+   },
+   "away": {
+    "id": "315",
+    "name": "Niagara"
+   }
+  },
+  {
+   "id": "401924871",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2612",
+    "name": "Saint Peter's"
+   },
+   "away": {
+    "id": "2520",
+    "name": "Rider"
+   }
+  },
+  {
+   "id": "401927640",
+   "start": "2027-01-03T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "202",
+    "name": "Tulsa"
+   },
+   "away": {
+    "id": "2226",
+    "name": "Florida Atlantic"
+   }
+  },
+  {
+   "id": "401919221",
+   "start": "2027-01-03T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2473",
+    "name": "Oakland"
+   },
+   "away": {
+    "id": "270",
+    "name": "Milwaukee"
+   }
+  },
+  {
+   "id": "401924037",
+   "start": "2027-01-03T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2344",
+    "name": "Longwood"
+   },
+   "away": {
+    "id": "2506",
+    "name": "Presbyterian"
+   }
+  },
+  {
+   "id": "401927639",
+   "start": "2027-01-03T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2429",
+    "name": "Charlotte"
+   },
+   "away": {
+    "id": "2724",
+    "name": "Wichita State"
+   }
+  },
+  {
+   "id": "401924035",
+   "start": "2027-01-03T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2515",
+    "name": "Radford"
+   },
+   "away": {
+    "id": "2127",
+    "name": "Charleston Southern"
+   }
+  },
+  {
+   "id": "401927754",
+   "start": "2027-01-03T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "278",
+    "name": "Fresno State"
+   },
+   "away": {
+    "id": "265",
+    "name": "Washington State"
+   }
+  },
+  {
+   "id": "401920587",
+   "start": "2027-01-03T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2086",
+    "name": "Butler"
+   },
+   "away": {
+    "id": "2599",
+    "name": "St. John's"
+   }
+  },
+  {
+   "id": "401927642",
+   "start": "2027-01-03T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2655",
+    "name": "Tulane"
+   },
+   "away": {
+    "id": "242",
+    "name": "Rice"
+   }
+  },
+  {
+   "id": "401921899",
+   "start": "2027-01-04T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "77",
+    "name": "Northwestern"
+   },
+   "away": {
+    "id": "135",
+    "name": "Minnesota"
+   }
+  }
+ ]
+}

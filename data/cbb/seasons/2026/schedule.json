@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-05T19:42:09-05:00",
- "today": "2026-12-05",
+ "generated_at": "2026-12-06T03:13:14-05:00",
+ "today": "2026-12-06",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -45,7 +45,7 @@
   "222",
   "238",
   "57",
-  "2250",
+  "26",
   "167",
   "41",
   "2724",
@@ -1035,6 +1035,15 @@
      "home_away": "home",
      "opponent": "Marquette",
      "opponent_id": "269"
+    },
+    {
+     "id": "401920586",
+     "start": "2027-01-03T19:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Connecticut",
+     "opponent_id": "41"
     }
    ]
   },
@@ -1790,10 +1799,12 @@
      "id": "401929280",
      "start": "2026-12-06T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Saint Joseph's",
      "opponent_id": "2603",
+     "score": 74,
+     "opponent_score": 68,
      "note": "Big 5 Classic - Championship"
     },
     {
@@ -1831,6 +1842,15 @@
      "home_away": "home",
      "opponent": "Fairleigh Dickinson",
      "opponent_id": "161"
+    },
+    {
+     "id": "401920588",
+     "start": "2027-01-03T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Georgetown",
+     "opponent_id": "46"
     }
    ]
   },
@@ -1934,10 +1954,12 @@
      "id": "401926138",
      "start": "2026-12-06T04:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "UCLA",
-     "opponent_id": "26"
+     "opponent_id": "26",
+     "score": 81,
+     "opponent_score": 89
     },
     {
      "id": "401929188",
@@ -2292,6 +2314,15 @@
      "home_away": "home",
      "opponent": "East Carolina",
      "opponent_id": "151"
+    },
+    {
+     "id": "401927641",
+     "start": "2027-01-03T18:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "South Florida",
+     "opponent_id": "58"
     }
    ]
   },
@@ -2894,10 +2925,12 @@
      "id": "401925704",
      "start": "2026-12-05T22:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Texas State",
-     "opponent_id": "326"
+     "opponent_id": "326",
+     "score": 73,
+     "opponent_score": 51
     },
     {
      "id": "401906764",
@@ -3602,6 +3635,15 @@
      "home_away": "away",
      "opponent": "Providence",
      "opponent_id": "2507"
+    },
+    {
+     "id": "401920587",
+     "start": "2027-01-03T22:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Butler",
+     "opponent_id": "2086"
     }
    ]
   },
@@ -3714,10 +3756,12 @@
      "id": "401926138",
      "start": "2026-12-06T04:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Gonzaga",
-     "opponent_id": "2250"
+     "opponent_id": "2250",
+     "score": 89,
+     "opponent_score": 81
     },
     {
      "id": "401921890",
@@ -4531,10 +4575,12 @@
      "id": "401919035",
      "start": "2026-12-06T00:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Boise State",
-     "opponent_id": "68"
+     "opponent_id": "68",
+     "score": 93,
+     "opponent_score": 75
     },
     {
      "id": "401909803",
@@ -4581,6 +4627,15 @@
      "home_away": "home",
      "opponent": "North Texas",
      "opponent_id": "249"
+    },
+    {
+     "id": "401927639",
+     "start": "2027-01-03T20:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Charlotte",
+     "opponent_id": "2429"
     }
    ]
   },
@@ -4854,10 +4909,12 @@
      "id": "401922033",
      "start": "2026-12-05T23:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Montana",
-     "opponent_id": "149"
+     "opponent_id": "149",
+     "score": 97,
+     "opponent_score": 47
     },
     {
      "id": "401921743",
@@ -5378,6 +5435,15 @@
      "home_away": "away",
      "opponent": "Butler",
      "opponent_id": "2086"
+    },
+    {
+     "id": "401920586",
+     "start": "2027-01-03T19:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Creighton",
+     "opponent_id": "156"
     }
    ]
   },
@@ -5809,10 +5875,12 @@
      "id": "401909777",
      "start": "2026-12-06T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Purdue",
-     "opponent_id": "2509"
+     "opponent_id": "2509",
+     "score": 69,
+     "opponent_score": 43
     },
     {
      "id": "401909778",

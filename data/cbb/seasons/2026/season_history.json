@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-05T19:42:09-05:00",
+ "generated_at": "2026-12-06T03:13:14-05:00",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -2631,7 +2631,7 @@
     },
     {
      "rank": 20,
-     "team": "Gonzaga",
+     "team": "UCLA",
      "lineage": [
       {
        "team": "Alabama",
@@ -2648,11 +2648,17 @@
       {
        "team": "Gonzaga",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "2250"
+      },
+      {
+       "team": "UCLA",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "26"
       }
      ],
-     "team_id": "2250"
+     "team_id": "26"
     },
     {
      "rank": 21,
@@ -3371,6 +3377,23 @@
    "winner_home_away": "home",
    "winner_id": "197",
    "loser_id": "2608"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "UCLA",
+   "loser": "Gonzaga",
+   "winner_old_rank": null,
+   "loser_old_rank": 20,
+   "winner_new_rank": 20,
+   "loser_new_rank": null,
+   "at": "2026-12-06T04:30Z",
+   "game_id": "401926138",
+   "winner_score": 89,
+   "loser_score": 81,
+   "winner_home_away": "neutral",
+   "winner_id": "26",
+   "loser_id": "2250"
   }
  ],
  "team_histories": {
@@ -3753,6 +3776,23 @@
     "winner_home_away": "neutral",
     "winner_id": "2250",
     "loser_id": "239"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "UCLA",
+    "loser": "Gonzaga",
+    "winner_old_rank": null,
+    "loser_old_rank": 20,
+    "winner_new_rank": 20,
+    "loser_new_rank": null,
+    "at": "2026-12-06T04:30Z",
+    "game_id": "401926138",
+    "winner_score": 89,
+    "loser_score": 81,
+    "winner_home_away": "neutral",
+    "winner_id": "26",
+    "loser_id": "2250"
    }
   ],
   "Houston": [
@@ -4496,6 +4536,23 @@
     "winner_home_away": "neutral",
     "winner_id": "2608",
     "loser_id": "26"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "UCLA",
+    "loser": "Gonzaga",
+    "winner_old_rank": null,
+    "loser_old_rank": 20,
+    "winner_new_rank": 20,
+    "loser_new_rank": null,
+    "at": "2026-12-06T04:30Z",
+    "game_id": "401926138",
+    "winner_score": 89,
+    "loser_score": 81,
+    "winner_home_away": "neutral",
+    "winner_id": "26",
+    "loser_id": "2250"
    }
   ],
   "USC": [
