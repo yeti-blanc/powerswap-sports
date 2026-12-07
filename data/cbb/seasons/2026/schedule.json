@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-06T18:18:32-05:00",
+ "generated_at": "2026-12-06T23:23:44-05:00",
  "today": "2026-12-06",
  "current_week": "week5",
  "weeks": {
@@ -28,7 +28,7 @@
  "ranked_ids": [
   "248",
   "251",
-  "2633",
+  "152",
   "2599",
   "130",
   "356",
@@ -862,6 +862,180 @@
      "home_away": "home",
      "opponent": "California",
      "opponent_id": "25"
+    }
+   ]
+  },
+  "152": {
+   "name": "NC State",
+   "games": [
+    {
+     "id": "401918955",
+     "start": "2026-11-03T00:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Campbell",
+     "opponent_id": "2097",
+     "score": 83,
+     "opponent_score": 64
+    },
+    {
+     "id": "401918956",
+     "start": "2026-11-07T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "East Tennessee State",
+     "opponent_id": "2193",
+     "score": 77,
+     "opponent_score": 63
+    },
+    {
+     "id": "401918957",
+     "start": "2026-11-11T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Presbyterian",
+     "opponent_id": "2506",
+     "score": 94,
+     "opponent_score": 60
+    },
+    {
+     "id": "401918958",
+     "start": "2026-11-14T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Troy",
+     "opponent_id": "2653",
+     "score": 81,
+     "opponent_score": 62
+    },
+    {
+     "id": "401918959",
+     "start": "2026-11-19T23:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Murray State",
+     "opponent_id": "93",
+     "score": 93,
+     "opponent_score": 83,
+     "note": "Baha Mar Championship"
+    },
+    {
+     "id": "401921691",
+     "start": "2026-11-21T02:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Seton Hall",
+     "opponent_id": "2550",
+     "score": 81,
+     "opponent_score": 87,
+     "note": "Baha Mar Championship - Championship"
+    },
+    {
+     "id": "401918960",
+     "start": "2026-11-26T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Norfolk State",
+     "opponent_id": "2450",
+     "score": 80,
+     "opponent_score": 49
+    },
+    {
+     "id": "401918961",
+     "start": "2026-11-28T17:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Elon",
+     "opponent_id": "2210",
+     "score": 96,
+     "opponent_score": 72
+    },
+    {
+     "id": "401918962",
+     "start": "2026-12-02T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "South Carolina",
+     "opponent_id": "2579",
+     "score": 68,
+     "opponent_score": 72,
+     "note": "SEC/ACC Men's Challenge"
+    },
+    {
+     "id": "401906855",
+     "start": "2026-12-07T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Tennessee",
+     "opponent_id": "2633",
+     "score": 79,
+     "opponent_score": 78,
+     "note": "Bad Boy Mowers Series"
+    },
+    {
+     "id": "401918963",
+     "start": "2026-12-12T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "UNC Greensboro",
+     "opponent_id": "2430"
+    },
+    {
+     "id": "401912713",
+     "start": "2026-12-16T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "North Carolina",
+     "opponent_id": "153",
+     "note": "Old Dominion Freight Line Tobacco Road Classic"
+    },
+    {
+     "id": "401918964",
+     "start": "2026-12-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "Mississippi",
+     "opponent_id": "145"
+    },
+    {
+     "id": "401918965",
+     "start": "2026-12-22T18:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Alabama A&M",
+     "opponent_id": "2010"
+    },
+    {
+     "id": "401918094",
+     "start": "2026-12-30T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Miami",
+     "opponent_id": "2390"
+    },
+    {
+     "id": "401918104",
+     "start": "2027-01-02T18:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Clemson",
+     "opponent_id": "228"
     }
    ]
   },
@@ -2110,10 +2284,12 @@
      "id": "401909791",
      "start": "2026-12-06T22:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Missouri",
-     "opponent_id": "142"
+     "opponent_id": "142",
+     "score": 97,
+     "opponent_score": 64
     },
     {
      "id": "401909792",
@@ -2433,10 +2609,12 @@
      "id": "401918059",
      "start": "2026-12-07T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "California",
-     "opponent_id": "25"
+     "opponent_id": "25",
+     "score": 87,
+     "opponent_score": 70
     },
     {
      "id": "401917908",
@@ -4264,10 +4442,12 @@
      "id": "401906855",
      "start": "2026-12-07T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "NC State",
      "opponent_id": "152",
+     "score": 78,
+     "opponent_score": 79,
      "note": "Bad Boy Mowers Series"
     },
     {

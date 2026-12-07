@@ -483,15 +483,17 @@
    "id": "401920311",
    "start": "2026-12-06T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "59",
-    "name": "Georgia Tech"
+    "name": "Georgia Tech",
+    "score": 77
    },
    "away": {
     "id": "93",
-    "name": "Murray State"
+    "name": "Murray State",
+    "score": 88
    },
    "note": "Bad Boy Mowers Series"
   },
@@ -499,30 +501,35 @@
    "id": "401920800",
    "start": "2026-12-06T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2",
-    "name": "Auburn"
+    "name": "Auburn",
+    "score": 95
    },
    "away": {
     "id": "2198",
-    "name": "Eastern Kentucky"
-   }
+    "name": "Eastern Kentucky",
+    "score": 60
+   },
+   "note": "Game ended due to inclement weather with 4:05 on the clock in the 2nd half"
   },
   {
    "id": "401920812",
    "start": "2026-12-06T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "245",
-    "name": "Texas A&M"
+    "name": "Texas A&M",
+    "score": 120
    },
    "away": {
     "id": "2029",
-    "name": "Arkansas-Pine Bluff"
+    "name": "Arkansas-Pine Bluff",
+    "score": 42
    }
   },
   {
@@ -580,75 +587,85 @@
    "id": "401929364",
    "start": "2026-12-06T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "265",
-    "name": "Washington State"
+    "name": "Washington State",
+    "score": 86
    },
    "away": {
     "id": "2449",
-    "name": "North Dakota State"
+    "name": "North Dakota State",
+    "score": 95
    }
   },
   {
    "id": "401909791",
    "start": "2026-12-06T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "142",
-    "name": "Missouri"
+    "name": "Missouri",
+    "score": 64
    },
    "away": {
     "id": "2305",
-    "name": "Kansas"
+    "name": "Kansas",
+    "score": 97
    }
   },
   {
    "id": "401929037",
    "start": "2026-12-06T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2441",
-    "name": "New Haven"
+    "name": "New Haven",
+    "score": 88
    },
    "away": {
     "id": "2380",
-    "name": "Medgar Evers"
+    "name": "Medgar Evers",
+    "score": 45
    }
   },
   {
    "id": "401917907",
    "start": "2026-12-06T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2698",
-    "name": "West Georgia"
+    "name": "West Georgia",
+    "score": 92
    },
    "away": {
     "id": "124721",
-    "name": "Life University"
+    "name": "Life University",
+    "score": 56
    }
   },
   {
    "id": "401906855",
    "start": "2026-12-07T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2633",
-    "name": "Tennessee"
+    "name": "Tennessee",
+    "score": 78
    },
    "away": {
     "id": "152",
-    "name": "NC State"
+    "name": "NC State",
+    "score": 79
    },
    "note": "Bad Boy Mowers Series"
   },
@@ -656,30 +673,34 @@
    "id": "401925868",
    "start": "2026-12-07T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2623",
-    "name": "Missouri State"
+    "name": "Missouri State",
+    "score": 50
    },
    "away": {
     "id": "202",
-    "name": "Tulsa"
+    "name": "Tulsa",
+    "score": 75
    }
   },
   {
    "id": "401918059",
    "start": "2026-12-07T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "25",
-    "name": "California"
+    "name": "California",
+    "score": 70
    },
    "away": {
     "id": "238",
-    "name": "Vanderbilt"
+    "name": "Vanderbilt",
+    "score": 87
    }
   }
  ]

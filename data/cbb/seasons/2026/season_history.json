@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-06T03:13:14-05:00",
+ "generated_at": "2026-12-06T23:23:44-05:00",
  "current_week": "week5",
  "weeks": {
   "week1": {
@@ -2200,7 +2200,7 @@
     },
     {
      "rank": 3,
-     "team": "Tennessee",
+     "team": "NC State",
      "lineage": [
       {
        "team": "Illinois",
@@ -2223,11 +2223,17 @@
       {
        "team": "Tennessee",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week5",
        "team_id": "2633"
+      },
+      {
+       "team": "NC State",
+       "held_from": "week5",
+       "held_until": null,
+       "team_id": "152"
       }
      ],
-     "team_id": "2633"
+     "team_id": "152"
     },
     {
      "rank": 4,
@@ -3394,6 +3400,23 @@
    "winner_home_away": "neutral",
    "winner_id": "26",
    "loser_id": "2250"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week5",
+   "winner": "NC State",
+   "loser": "Tennessee",
+   "winner_old_rank": null,
+   "loser_old_rank": 3,
+   "winner_new_rank": 3,
+   "loser_new_rank": null,
+   "at": "2026-12-07T00:00Z",
+   "game_id": "401906855",
+   "winner_score": 79,
+   "loser_score": 78,
+   "winner_home_away": "neutral",
+   "winner_id": "152",
+   "loser_id": "2633"
   }
  ],
  "team_histories": {
@@ -4229,6 +4252,25 @@
     "loser_id": "252"
    }
   ],
+  "NC State": [
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "NC State",
+    "loser": "Tennessee",
+    "winner_old_rank": null,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": null,
+    "at": "2026-12-07T00:00Z",
+    "game_id": "401906855",
+    "winner_score": 79,
+    "loser_score": 78,
+    "winner_home_away": "neutral",
+    "winner_id": "152",
+    "loser_id": "2633"
+   }
+  ],
   "Nebraska": [
    {
     "kind": "dethrone",
@@ -4427,6 +4469,23 @@
     "loser_score": 64,
     "winner_home_away": "neutral",
     "winner_id": "97",
+    "loser_id": "2633"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week5",
+    "winner": "NC State",
+    "loser": "Tennessee",
+    "winner_old_rank": null,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": null,
+    "at": "2026-12-07T00:00Z",
+    "game_id": "401906855",
+    "winner_score": 79,
+    "loser_score": 78,
+    "winner_home_away": "neutral",
+    "winner_id": "152",
     "loser_id": "2633"
    }
   ],
@@ -4730,6 +4789,7 @@
   "Michigan": "130",
   "Michigan State": "127",
   "Mississippi": "145",
+  "NC State": "152",
   "Nebraska": "158",
   "New Mexico": "167",
   "Oklahoma State": "197",
