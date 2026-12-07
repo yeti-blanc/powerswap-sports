@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "generated_at": "2026-12-06T23:23:44-05:00",
- "today": "2026-12-06",
- "current_week": "week5",
+ "generated_at": "2026-12-07T10:54:53-05:00",
+ "today": "2026-12-07",
+ "current_week": "week6",
  "weeks": {
   "week1": {
    "start": "2026-11-01",
@@ -23,6 +23,10 @@
   "week5": {
    "start": "2026-11-30",
    "end": "2026-12-06"
+  },
+  "week6": {
+   "start": "2026-12-07",
+   "end": "2026-12-13"
   }
  },
  "ranked_ids": [
