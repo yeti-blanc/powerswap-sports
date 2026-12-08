@@ -1,0 +1,575 @@
+{
+ "date": "2027-01-05",
+ "games": [
+  {
+   "id": "401925930",
+   "start": "2027-01-05T05:00Z",
+   "time_valid": false,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2569",
+    "name": "South Carolina State"
+   },
+   "away": {
+    "id": "2077",
+    "name": "Brewton-Parker"
+   }
+  },
+  {
+   "id": "401921904",
+   "start": "2027-01-05T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "164",
+    "name": "Rutgers"
+   },
+   "away": {
+    "id": "26",
+    "name": "UCLA"
+   }
+  },
+  {
+   "id": "401922780",
+   "start": "2027-01-05T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "277",
+    "name": "West Virginia"
+   },
+   "away": {
+    "id": "197",
+    "name": "Oklahoma State"
+   }
+  },
+  {
+   "id": "401911076",
+   "start": "2027-01-05T23:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2084",
+    "name": "Buffalo"
+   },
+   "away": {
+    "id": "113",
+    "name": "Massachusetts"
+   }
+  },
+  {
+   "id": "401921902",
+   "start": "2027-01-05T23:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "127",
+    "name": "Michigan State"
+   },
+   "away": {
+    "id": "264",
+    "name": "Washington"
+   }
+  },
+  {
+   "id": "401927643",
+   "start": "2027-01-05T23:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "218",
+    "name": "Temple"
+   },
+   "away": {
+    "id": "5",
+    "name": "UAB"
+   }
+  },
+  {
+   "id": "401902311",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "333",
+    "name": "Alabama"
+   },
+   "away": {
+    "id": "99",
+    "name": "LSU"
+   }
+  },
+  {
+   "id": "401902314",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "96",
+    "name": "Kentucky"
+   },
+   "away": {
+    "id": "145",
+    "name": "Mississippi"
+   }
+  },
+  {
+   "id": "401911075",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "195",
+    "name": "Ohio"
+   },
+   "away": {
+    "id": "2006",
+    "name": "Akron"
+   }
+  },
+  {
+   "id": "401911077",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2050",
+    "name": "Ball State"
+   },
+   "away": {
+    "id": "2309",
+    "name": "Kent State"
+   }
+  },
+  {
+   "id": "401911078",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2649",
+    "name": "Toledo"
+   },
+   "away": {
+    "id": "193",
+    "name": "Miami (Ohio)"
+   }
+  },
+  {
+   "id": "401911079",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2711",
+    "name": "Western Michigan"
+   },
+   "away": {
+    "id": "2199",
+    "name": "Eastern Michigan"
+   }
+  },
+  {
+   "id": "401911080",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2117",
+    "name": "Central Michigan"
+   },
+   "away": {
+    "id": "189",
+    "name": "Bowling Green"
+   }
+  },
+  {
+   "id": "401918108",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2567",
+    "name": "SMU"
+   },
+   "away": {
+    "id": "154",
+    "name": "Wake Forest"
+   }
+  },
+  {
+   "id": "401918109",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "59",
+    "name": "Georgia Tech"
+   },
+   "away": {
+    "id": "2390",
+    "name": "Miami"
+   }
+  },
+  {
+   "id": "401918111",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "183",
+    "name": "Syracuse"
+   },
+   "away": {
+    "id": "150",
+    "name": "Duke"
+   }
+  },
+  {
+   "id": "401921903",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "158",
+    "name": "Nebraska"
+   },
+   "away": {
+    "id": "130",
+    "name": "Michigan"
+   }
+  },
+  {
+   "id": "401922218",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "526",
+    "name": "Florida Gulf Coast"
+   },
+   "away": {
+    "id": "250",
+    "name": "UT Arlington"
+   }
+  },
+  {
+   "id": "401922533",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "82",
+    "name": "UIC"
+   },
+   "away": {
+    "id": "79",
+    "name": "Southern Illinois"
+   }
+  },
+  {
+   "id": "401922534",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2460",
+    "name": "Northern Iowa"
+   },
+   "away": {
+    "id": "2674",
+    "name": "Valparaiso"
+   }
+  },
+  {
+   "id": "401924710",
+   "start": "2027-01-06T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "171",
+    "name": "Columbia"
+   },
+   "away": {
+    "id": "172",
+    "name": "Cornell"
+   }
+  },
+  {
+   "id": "401922532",
+   "start": "2027-01-06T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2181",
+    "name": "Drake"
+   },
+   "away": {
+    "id": "2057",
+    "name": "Belmont"
+   }
+  },
+  {
+   "id": "401920589",
+   "start": "2027-01-06T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "269",
+    "name": "Marquette"
+   },
+   "away": {
+    "id": "2507",
+    "name": "Providence"
+   }
+  },
+  {
+   "id": "401921901",
+   "start": "2027-01-06T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "120",
+    "name": "Maryland"
+   },
+   "away": {
+    "id": "30",
+    "name": "USC"
+   }
+  },
+  {
+   "id": "401922535",
+   "start": "2027-01-06T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "339",
+    "name": "Evansville"
+   },
+   "away": {
+    "id": "282",
+    "name": "Indiana State"
+   }
+  },
+  {
+   "id": "401922777",
+   "start": "2027-01-06T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2628",
+    "name": "TCU"
+   },
+   "away": {
+    "id": "9",
+    "name": "Arizona State"
+   }
+  },
+  {
+   "id": "401911480",
+   "start": "2027-01-06T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2005",
+    "name": "Air Force"
+   },
+   "away": {
+    "id": "23",
+    "name": "San José State"
+   }
+  },
+  {
+   "id": "401922778",
+   "start": "2027-01-06T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2306",
+    "name": "Kansas State"
+   },
+   "away": {
+    "id": "248",
+    "name": "Houston"
+   }
+  },
+  {
+   "id": "401902316",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "142",
+    "name": "Missouri"
+   },
+   "away": {
+    "id": "245",
+    "name": "Texas A&M"
+   }
+  },
+  {
+   "id": "401902317",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "61",
+    "name": "Georgia"
+   },
+   "away": {
+    "id": "251",
+    "name": "Texas"
+   }
+  },
+  {
+   "id": "401911423",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "302",
+    "name": "UC Davis"
+   },
+   "away": {
+    "id": "62",
+    "name": "Hawaii"
+   }
+  },
+  {
+   "id": "401911538",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2638",
+    "name": "UTEP"
+   },
+   "away": {
+    "id": "2751",
+    "name": "Wyoming"
+   }
+  },
+  {
+   "id": "401918110",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "103",
+    "name": "Boston College"
+   },
+   "away": {
+    "id": "228",
+    "name": "Clemson"
+   }
+  },
+  {
+   "id": "401918112",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "97",
+    "name": "Louisville"
+   },
+   "away": {
+    "id": "153",
+    "name": "North Carolina"
+   }
+  },
+  {
+   "id": "401921900",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "356",
+    "name": "Illinois"
+   },
+   "away": {
+    "id": "2509",
+    "name": "Purdue"
+   }
+  },
+  {
+   "id": "401911439",
+   "start": "2027-01-06T03:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "167",
+    "name": "New Mexico"
+   },
+   "away": {
+    "id": "2440",
+    "name": "Nevada"
+   }
+  },
+  {
+   "id": "401911357",
+   "start": "2027-01-06T03:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2253",
+    "name": "Grand Canyon"
+   },
+   "away": {
+    "id": "2439",
+    "name": "Nevada-Las Vegas"
+   }
+  },
+  {
+   "id": "401922779",
+   "start": "2027-01-06T04:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "38",
+    "name": "Colorado"
+   },
+   "away": {
+    "id": "66",
+    "name": "Iowa State"
+   }
+  }
+ ]
+}
