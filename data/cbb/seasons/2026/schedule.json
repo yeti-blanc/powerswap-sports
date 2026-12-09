@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-08T10:58:46-05:00",
+ "generated_at": "2026-12-08T20:43:03-05:00",
  "today": "2026-12-08",
  "current_week": "week6",
  "weeks": {
@@ -1369,9 +1369,9 @@
     },
     {
      "id": "401921884",
-     "start": "2026-12-09T01:00Z",
+     "start": "2026-12-09T01:09Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Penn State",
      "opponent_id": "213"
@@ -3192,7 +3192,7 @@
      "id": "401906764",
      "start": "2026-12-08T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Alabama",
      "opponent_id": "333",
@@ -3357,7 +3357,7 @@
      "id": "401906871",
      "start": "2026-12-09T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Jackson State",
      "opponent_id": "2296"
@@ -3704,7 +3704,7 @@
      "id": "401920431",
      "start": "2026-12-09T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Bethune-Cookman",
      "opponent_id": "2065"
@@ -3868,7 +3868,7 @@
      "id": "401920684",
      "start": "2026-12-08T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Wagner",
      "opponent_id": "2681"
@@ -4385,7 +4385,7 @@
      "id": "401919052",
      "start": "2026-12-09T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Alabama State",
      "opponent_id": "2011"
@@ -4709,7 +4709,7 @@
      "id": "401921135",
      "start": "2026-12-09T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Omaha",
      "opponent_id": "2437"
@@ -5387,7 +5387,7 @@
      "id": "401906764",
      "start": "2026-12-08T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Houston",
      "opponent_id": "248",
@@ -5558,7 +5558,7 @@
      "id": "401921883",
      "start": "2026-12-09T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Minnesota",
      "opponent_id": "135"
@@ -5707,7 +5707,7 @@
      "id": "401920688",
      "start": "2026-12-09T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Mississippi Valley State",
      "opponent_id": "2400"
@@ -6707,7 +6707,7 @@
      "id": "401921806",
      "start": "2026-12-09T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Bryant",
      "opponent_id": "2803"
