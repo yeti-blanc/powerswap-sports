@@ -2,36 +2,6 @@
  "date": "2026-12-12",
  "games": [
   {
-   "id": "401917569",
-   "start": "2026-12-12T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "279",
-    "name": "Pacific"
-   },
-   "away": {
-    "id": "3084",
-    "name": "Utah Valley"
-   }
-  },
-  {
-   "id": "401922266",
-   "start": "2026-12-12T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2571",
-    "name": "South Dakota State"
-   },
-   "away": {
-    "id": "70",
-    "name": "Idaho"
-   }
-  },
-  {
    "id": "401909520",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
@@ -226,6 +196,21 @@
    "away": {
     "id": "3229",
     "name": "Virginia-Lynchburg"
+   }
+  },
+  {
+   "id": "401928627",
+   "start": "2026-12-12T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2627",
+    "name": "Tarleton State"
+   },
+   "away": {
+    "id": "2623",
+    "name": "Missouri State"
    }
   },
   {
@@ -788,21 +773,6 @@
    }
   },
   {
-   "id": "401920862",
-   "start": "2026-12-12T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "276",
-    "name": "Marshall"
-   },
-   "away": {
-    "id": "3077",
-    "name": "Kentucky Christian"
-   }
-  },
-  {
    "id": "401921162",
    "start": "2026-12-12T21:00Z",
    "time_valid": true,
@@ -999,18 +969,18 @@
    }
   },
   {
-   "id": "401911476",
+   "id": "401917569",
    "start": "2026-12-12T22:00Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "23",
-    "name": "San José State"
+    "id": "279",
+    "name": "Pacific"
    },
    "away": {
-    "id": "253",
-    "name": "Southern Utah"
+    "id": "3084",
+    "name": "Utah Valley"
    }
   },
   {
@@ -1059,21 +1029,6 @@
    }
   },
   {
-   "id": "401928627",
-   "start": "2026-12-12T22:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2627",
-    "name": "Tarleton State"
-   },
-   "away": {
-    "id": "2623",
-    "name": "Missouri State"
-   }
-  },
-  {
    "id": "401906872",
    "start": "2026-12-12T22:30Z",
    "time_valid": true,
@@ -1102,6 +1057,21 @@
    "away": {
     "id": "149",
     "name": "Montana"
+   }
+  },
+  {
+   "id": "401922266",
+   "start": "2026-12-12T22:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2571",
+    "name": "South Dakota State"
+   },
+   "away": {
+    "id": "70",
+    "name": "Idaho"
    }
   },
   {
@@ -1271,18 +1241,33 @@
    }
   },
   {
+   "id": "401920862",
+   "start": "2026-12-13T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "276",
+    "name": "Marshall"
+   },
+   "away": {
+    "id": "3077",
+    "name": "Kentucky Christian"
+   }
+  },
+  {
    "id": "401921690",
    "start": "2026-12-13T00:00Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "158",
-    "name": "Nebraska"
-   },
-   "away": {
     "id": "142",
     "name": "Missouri"
+   },
+   "away": {
+    "id": "158",
+    "name": "Nebraska"
    },
    "note": "Bad Boy Mowers Series"
   },
@@ -1407,6 +1392,22 @@
    }
   },
   {
+   "id": "401924747",
+   "start": "2026-12-13T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "2540",
+    "name": "UC Santa Barbara"
+   },
+   "away": {
+    "id": "43",
+    "name": "Yale"
+   },
+   "note": "Jack Jones Classic"
+  },
+  {
    "id": "401909766",
    "start": "2026-12-13T02:00Z",
    "time_valid": true,
@@ -1419,6 +1420,21 @@
    "away": {
     "id": "2110",
     "name": "Central Arkansas"
+   }
+  },
+  {
+   "id": "401911476",
+   "start": "2026-12-13T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "23",
+    "name": "San José State"
+   },
+   "away": {
+    "id": "253",
+    "name": "Southern Utah"
    }
   },
   {
@@ -1495,22 +1511,6 @@
     "id": "155",
     "name": "North Dakota"
    }
-  },
-  {
-   "id": "401924747",
-   "start": "2026-12-13T03:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "2540",
-    "name": "UC Santa Barbara"
-   },
-   "away": {
-    "id": "43",
-    "name": "Yale"
-   },
-   "note": "Jack Jones Classic"
   },
   {
    "id": "401925714",
