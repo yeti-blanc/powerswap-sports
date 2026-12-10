@@ -840,75 +840,85 @@
    "id": "401911461",
    "start": "2026-12-10T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2440",
-    "name": "Nevada"
+    "name": "Nevada",
+    "score": 78
    },
    "away": {
     "id": "2351",
-    "name": "Loyola Marymount"
+    "name": "Loyola Marymount",
+    "score": 68
    }
   },
   {
    "id": "401917564",
    "start": "2026-12-10T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2608",
-    "name": "Saint Mary's"
+    "name": "Saint Mary's",
+    "score": 77
    },
    "away": {
     "id": "166",
-    "name": "New Mexico State"
+    "name": "New Mexico State",
+    "score": 73
    }
   },
   {
    "id": "401920351",
    "start": "2026-12-10T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "16",
-    "name": "Sacramento State"
+    "name": "Sacramento State",
+    "score": 116
    },
    "away": {
     "id": "3246",
-    "name": "Bethesda University"
+    "name": "Bethesda University",
+    "score": 55
    }
   },
   {
    "id": "401921743",
    "start": "2026-12-10T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "252",
-    "name": "BYU"
+    "name": "BYU",
+    "score": 82
    },
    "away": {
     "id": "328",
-    "name": "Utah State"
+    "name": "Utah State",
+    "score": 95
    }
   },
   {
    "id": "401929006",
    "start": "2026-12-10T04:59Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "62",
-    "name": "Hawaii"
+    "name": "Hawaii",
+    "score": 92
    },
    "away": {
     "id": "2267",
-    "name": "Hawai'i Hilo"
+    "name": "Hawai'i Hilo",
+    "score": 70
    }
   }
  ]

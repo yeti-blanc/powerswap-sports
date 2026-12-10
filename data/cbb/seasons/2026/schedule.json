@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-09T23:36:52-05:00",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10T15:13:01-05:00",
+ "today": "2026-12-10",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -3798,10 +3798,12 @@
      "id": "401921743",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Utah State",
-     "opponent_id": "328"
+     "opponent_id": "328",
+     "score": 82,
+     "opponent_score": 95
     },
     {
      "id": "401920162",
@@ -4523,10 +4525,12 @@
      "id": "401917564",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "New Mexico State",
-     "opponent_id": "166"
+     "opponent_id": "166",
+     "score": 77,
+     "opponent_score": 73
     },
     {
      "id": "401917568",
@@ -5043,7 +5047,7 @@
      "home_away": "neutral",
      "opponent": "USC",
      "opponent_id": "30",
-     "note": "Coast to Coast Challenge"
+     "note": "USLBM Coast to Coast Challenge"
     },
     {
      "id": "401921137",
@@ -5398,7 +5402,7 @@
      "home_away": "neutral",
      "opponent": "Texas Tech",
      "opponent_id": "2641",
-     "note": "Coast to Coast Challenge"
+     "note": "USLBM Coast to Coast Challenge"
     },
     {
      "id": "401920883",
@@ -5555,10 +5559,12 @@
      "id": "401921743",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "away",
      "opponent": "BYU",
-     "opponent_id": "252"
+     "opponent_id": "252",
+     "score": 95,
+     "opponent_score": 82
     },
     {
      "id": "401925714",
@@ -6590,7 +6596,7 @@
     },
     {
      "id": "401909779",
-     "start": "2026-12-13T18:00Z",
+     "start": "2026-12-13T23:00Z",
      "time_valid": true,
      "status": "scheduled",
      "home_away": "home",
