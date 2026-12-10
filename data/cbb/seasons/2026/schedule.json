@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-09T08:40:57-05:00",
+ "generated_at": "2026-12-09T23:36:52-05:00",
  "today": "2026-12-09",
  "current_week": "week6",
  "weeks": {
@@ -34,7 +34,7 @@
   "251",
   "152",
   "2599",
-  "130",
+  "164",
   "356",
   "197",
   "127",
@@ -337,12 +337,14 @@
     },
     {
      "id": "401921886",
-     "start": "2026-12-10T01:30Z",
+     "start": "2026-12-10T01:42Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Maryland",
-     "opponent_id": "120"
+     "opponent_id": "120",
+     "score": 76,
+     "opponent_score": 66
     },
     {
      "id": "401924813",
@@ -522,10 +524,12 @@
      "id": "401921887",
      "start": "2026-12-09T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Rutgers",
-     "opponent_id": "164"
+     "opponent_id": "164",
+     "score": 73,
+     "opponent_score": 83
     },
     {
      "id": "401921889",
@@ -1464,6 +1468,168 @@
     }
    ]
   },
+  "164": {
+   "name": "Rutgers",
+   "games": [
+    {
+     "id": "401926135",
+     "start": "2026-11-07T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "New Haven",
+     "opponent_id": "2441",
+     "score": 81,
+     "opponent_score": 54
+    },
+    {
+     "id": "401920866",
+     "start": "2026-11-10T23:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "NJIT",
+     "opponent_id": "2885",
+     "score": 101,
+     "opponent_score": 64
+    },
+    {
+     "id": "401923270",
+     "start": "2026-11-13T23:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Bryant",
+     "opponent_id": "2803",
+     "score": 72,
+     "opponent_score": 51
+    },
+    {
+     "id": "401920511",
+     "start": "2026-11-17T19:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Houston",
+     "opponent_id": "248",
+     "score": 73,
+     "opponent_score": 85,
+     "note": "Players Era 8"
+    },
+    {
+     "id": "401920513",
+     "start": "2026-11-18T19:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Notre Dame",
+     "opponent_id": "87",
+     "score": 100,
+     "opponent_score": 110,
+     "note": "Players Era 8"
+    },
+    {
+     "id": "401920520",
+     "start": "2026-11-20T01:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Nevada-Las Vegas",
+     "opponent_id": "2439",
+     "score": 89,
+     "opponent_score": 70,
+     "note": "Players Era 8 - Seventh Place"
+    },
+    {
+     "id": "401924877",
+     "start": "2026-11-24T23:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Sacred Heart",
+     "opponent_id": "2529",
+     "score": 106,
+     "opponent_score": 73
+    },
+    {
+     "id": "401921873",
+     "start": "2026-12-02T01:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Indiana",
+     "opponent_id": "84",
+     "score": 61,
+     "opponent_score": 77
+    },
+    {
+     "id": "401921887",
+     "start": "2026-12-09T23:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Michigan",
+     "opponent_id": "130",
+     "score": 83,
+     "opponent_score": 73
+    },
+    {
+     "id": "401920891",
+     "start": "2026-12-12T21:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Seton Hall",
+     "opponent_id": "2550",
+     "note": "Garden State Hardwood Classic"
+    },
+    {
+     "id": "401926136",
+     "start": "2026-12-16T23:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Saint Peter's",
+     "opponent_id": "2612"
+    },
+    {
+     "id": "401912237",
+     "start": "2026-12-20T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Army",
+     "opponent_id": "349"
+    },
+    {
+     "id": "401926137",
+     "start": "2026-12-29T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Delaware State",
+     "opponent_id": "2169"
+    },
+    {
+     "id": "401921898",
+     "start": "2027-01-02T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Purdue",
+     "opponent_id": "2509"
+    },
+    {
+     "id": "401921904",
+     "start": "2027-01-05T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "UCLA",
+     "opponent_id": "26"
+    }
+   ]
+  },
   "167": {
    "name": "New Mexico",
    "games": [
@@ -2257,10 +2423,12 @@
      "id": "401929188",
      "start": "2026-12-10T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Incarnate Word",
-     "opponent_id": "2916"
+     "opponent_id": "2916",
+     "score": 88,
+     "opponent_score": 55
     },
     {
      "id": "401909498",
@@ -2927,10 +3095,12 @@
      "id": "401909755",
      "start": "2026-12-10T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Queens University",
-     "opponent_id": "2511"
+     "opponent_id": "2511",
+     "score": 85,
+     "opponent_score": 60
     },
     {
      "id": "401909756",
@@ -3628,7 +3798,7 @@
      "id": "401921743",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Utah State",
      "opponent_id": "328"
@@ -4353,7 +4523,7 @@
      "id": "401917564",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "New Mexico State",
      "opponent_id": "166"
@@ -5385,7 +5555,7 @@
      "id": "401921743",
      "start": "2026-12-10T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "BYU",
      "opponent_id": "252"

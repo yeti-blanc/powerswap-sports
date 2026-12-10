@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-07T10:54:53-05:00",
+ "generated_at": "2026-12-09T23:36:52-05:00",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -2914,7 +2914,7 @@
     },
     {
      "rank": 5,
-     "team": "Michigan",
+     "team": "Rutgers",
      "lineage": [
       {
        "team": "Arizona",
@@ -2949,11 +2949,17 @@
       {
        "team": "Michigan",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "130"
+      },
+      {
+       "team": "Rutgers",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "164"
       }
      ],
-     "team_id": "130"
+     "team_id": "164"
     },
     {
      "rank": 6,
@@ -4069,6 +4075,23 @@
    "winner_home_away": "neutral",
    "winner_id": "152",
    "loser_id": "2633"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Rutgers",
+   "loser": "Michigan",
+   "winner_old_rank": null,
+   "loser_old_rank": 5,
+   "winner_new_rank": 5,
+   "loser_new_rank": null,
+   "at": "2026-12-09T23:30Z",
+   "game_id": "401921887",
+   "winner_score": 83,
+   "loser_score": 73,
+   "winner_home_away": "home",
+   "winner_id": "164",
+   "loser_id": "130"
   }
  ],
  "team_histories": {
@@ -4847,6 +4870,23 @@
     "winner_home_away": "neutral",
     "winner_id": "130",
     "loser_id": "97"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Rutgers",
+    "loser": "Michigan",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-09T23:30Z",
+    "game_id": "401921887",
+    "winner_score": 83,
+    "loser_score": 73,
+    "winner_home_away": "home",
+    "winner_id": "164",
+    "loser_id": "130"
    }
   ],
   "Michigan State": [
@@ -4978,6 +5018,25 @@
     "winner_home_away": "home",
     "winner_id": "197",
     "loser_id": "2608"
+   }
+  ],
+  "Rutgers": [
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Rutgers",
+    "loser": "Michigan",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-09T23:30Z",
+    "game_id": "401921887",
+    "winner_score": 83,
+    "loser_score": 73,
+    "winner_home_away": "home",
+    "winner_id": "164",
+    "loser_id": "130"
    }
   ],
   "Saint Mary's": [
@@ -5445,6 +5504,7 @@
   "Nebraska": "158",
   "New Mexico": "167",
   "Oklahoma State": "197",
+  "Rutgers": "164",
   "Saint Mary's": "2608",
   "St. John's": "2599",
   "TCU": "2628",

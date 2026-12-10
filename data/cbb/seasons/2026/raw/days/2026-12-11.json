@@ -2,21 +2,6 @@
  "date": "2026-12-11",
  "games": [
   {
-   "id": "401927372",
-   "start": "2026-12-11T16:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "339",
-    "name": "Evansville"
-   },
-   "away": {
-    "id": "2855",
-    "name": "Brescia"
-   }
-  },
-  {
    "id": "401926231",
    "start": "2026-12-11T17:00Z",
    "time_valid": true,
@@ -29,6 +14,21 @@
    "away": {
     "id": "2172",
     "name": "Denver"
+   }
+  },
+  {
+   "id": "401927372",
+   "start": "2026-12-11T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "339",
+    "name": "Evansville"
+   },
+   "away": {
+    "id": "2855",
+    "name": "Brescia"
    }
   },
   {
