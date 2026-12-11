@@ -2,21 +2,6 @@
  "date": "2026-12-14",
  "games": [
   {
-   "id": "401926860",
-   "start": "2026-12-14T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "47",
-    "name": "Howard"
-   },
-   "away": {
-    "id": "119",
-    "name": "Towson"
-   }
-  },
-  {
    "id": "401922235",
    "start": "2026-12-14T16:00Z",
    "time_valid": true,
@@ -48,7 +33,7 @@
   },
   {
    "id": "401927869",
-   "start": "2026-12-14T18:00Z",
+   "start": "2026-12-14T17:00Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
@@ -89,6 +74,21 @@
    "away": {
     "id": "2466",
     "name": "Northwestern State"
+   }
+  },
+  {
+   "id": "401926860",
+   "start": "2026-12-15T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "47",
+    "name": "Howard"
+   },
+   "away": {
+    "id": "119",
+    "name": "Towson"
    }
   },
   {

@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-10T15:13:01-05:00",
- "today": "2026-12-10",
+ "generated_at": "2026-12-11T05:15:02-05:00",
+ "today": "2026-12-11",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -575,6 +575,15 @@
      "home_away": "away",
      "opponent": "Nebraska",
      "opponent_id": "158"
+    },
+    {
+     "id": "401921907",
+     "start": "2027-01-09T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Purdue",
+     "opponent_id": "2509"
     }
    ]
   },
@@ -1627,6 +1636,15 @@
      "home_away": "home",
      "opponent": "UCLA",
      "opponent_id": "26"
+    },
+    {
+     "id": "401921908",
+     "start": "2027-01-09T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "USC",
+     "opponent_id": "30"
     }
    ]
   },
@@ -5264,6 +5282,15 @@
      "home_away": "away",
      "opponent": "Charlotte",
      "opponent_id": "2429"
+    },
+    {
+     "id": "401927649",
+     "start": "2027-01-09T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "UAB",
+     "opponent_id": "5"
     }
    ]
   },
@@ -5448,6 +5475,15 @@
      "home_away": "away",
      "opponent": "Maryland",
      "opponent_id": "120"
+    },
+    {
+     "id": "401921908",
+     "start": "2027-01-09T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Rutgers",
+     "opponent_id": "164"
     }
    ]
   },
@@ -6589,10 +6625,12 @@
      "id": "401909778",
      "start": "2026-12-11T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Iowa",
-     "opponent_id": "2294"
+     "opponent_id": "2294",
+     "score": 73,
+     "opponent_score": 61
     },
     {
      "id": "401909779",

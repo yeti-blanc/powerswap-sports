@@ -5,285 +5,323 @@
    "id": "401917565",
    "start": "2026-12-10T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2501",
-    "name": "Portland"
+    "name": "Portland",
+    "score": 88
    },
    "away": {
     "id": "2320",
-    "name": "Lamar"
+    "name": "Lamar",
+    "score": 79
    }
   },
   {
    "id": "401926205",
    "start": "2026-12-10T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2678",
-    "name": "VMI"
+    "name": "VMI",
+    "score": 89
    },
    "away": {
     "id": null,
-    "name": "Bluefield"
+    "name": "Bluefield",
+    "score": 46
    }
   },
   {
    "id": "401909778",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2294",
-    "name": "Iowa"
+    "name": "Iowa",
+    "score": 61
    },
    "away": {
     "id": "66",
-    "name": "Iowa State"
+    "name": "Iowa State",
+    "score": 73
    }
   },
   {
    "id": "401911206",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2230",
-    "name": "Fordham"
+    "name": "Fordham",
+    "score": 77
    },
    "away": {
     "id": "2803",
-    "name": "Bryant"
+    "name": "Bryant",
+    "score": 60
    }
   },
   {
    "id": "401918459",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "48",
-    "name": "Delaware"
+    "name": "Delaware",
+    "score": 84
    },
    "away": {
     "id": "2729",
-    "name": "William & Mary"
+    "name": "William & Mary",
+    "score": 69
    }
   },
   {
    "id": "401920385",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "259",
-    "name": "Virginia Tech"
+    "name": "Virginia Tech",
+    "score": 83
    },
    "away": {
     "id": "2379",
-    "name": "Maryland Eastern Shore"
+    "name": "Maryland Eastern Shore",
+    "score": 51
    }
   },
   {
    "id": "401920697",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2771",
-    "name": "Merrimack"
+    "name": "Merrimack",
+    "score": 74
    },
    "away": {
     "id": "261",
-    "name": "Vermont"
+    "name": "Vermont",
+    "score": 84
    }
   },
   {
    "id": "401920926",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2154",
-    "name": "Coppin State"
+    "name": "Coppin State",
+    "score": 63
    },
    "away": {
     "id": "116",
-    "name": "Mount St. Mary's"
+    "name": "Mount St. Mary's",
+    "score": 60
    }
   },
   {
    "id": "401921110",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "91",
-    "name": "Bellarmine"
+    "name": "Bellarmine",
+    "score": 80
    },
    "away": {
     "id": "2589",
-    "name": "Spalding"
+    "name": "Spalding",
+    "score": 44
    }
   },
   {
    "id": "401924269",
    "start": "2026-12-11T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2287",
-    "name": "Illinois State"
+    "name": "Illinois State",
+    "score": 78
    },
    "away": {
     "id": "299",
-    "name": "Long Beach State"
+    "name": "Long Beach State",
+    "score": 54
    }
   },
   {
    "id": "401925034",
    "start": "2026-12-11T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2377",
-    "name": "McNeese"
+    "name": "McNeese",
+    "score": 83
    },
    "away": {
     "id": "2572",
-    "name": "Southern Miss"
+    "name": "Southern Miss",
+    "score": 68
    }
   },
   {
    "id": "401911341",
    "start": "2026-12-11T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2046",
-    "name": "Austin Peay"
+    "name": "Austin Peay",
+    "score": 76
    },
    "away": {
     "id": "2005",
-    "name": "Air Force"
+    "name": "Air Force",
+    "score": 68
    }
   },
   {
    "id": "401920852",
    "start": "2026-12-11T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2900",
-    "name": "St. Thomas"
+    "name": "St. Thomas",
+    "score": 82
    },
    "away": {
     "id": "2427",
-    "name": "UNC Asheville"
+    "name": "UNC Asheville",
+    "score": 75
    }
   },
   {
    "id": "401921100",
    "start": "2026-12-11T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "242",
-    "name": "Rice"
+    "name": "Rice",
+    "score": 88
    },
    "away": {
     "id": "2447",
-    "name": "Nicholls"
+    "name": "Nicholls",
+    "score": 59
    }
   },
   {
    "id": "401927394",
    "start": "2026-12-11T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "47",
-    "name": "Howard"
+    "name": "Howard",
+    "score": 61
    },
    "away": {
     "id": "2350",
-    "name": "Loyola Chicago"
+    "name": "Loyola Chicago",
+    "score": 71
    }
   },
   {
    "id": "401927868",
    "start": "2026-12-11T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2464",
-    "name": "Northern Arizona"
+    "name": "Northern Arizona",
+    "score": 82
    },
    "away": {
     "id": "131646",
-    "name": "Nelson American Indian"
+    "name": "Nelson American Indian",
+    "score": 68
    }
   },
   {
    "id": "401920161",
    "start": "2026-12-11T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "304",
-    "name": "Idaho State"
+    "name": "Idaho State",
+    "score": 51
    },
    "away": {
     "id": "2239",
-    "name": "Cal State Fullerton"
+    "name": "Cal State Fullerton",
+    "score": 81
    }
   },
   {
    "id": "401925944",
    "start": "2026-12-11T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "3101",
-    "name": "Utah Tech"
+    "name": "Utah Tech",
+    "score": 110
    },
    "away": {
     "id": "130183",
-    "name": "Justice College"
+    "name": "Justice College",
+    "score": 79
    }
   },
   {
    "id": "401918060",
    "start": "2026-12-11T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "25",
-    "name": "California"
+    "name": "California",
+    "score": 77
    },
    "away": {
     "id": "2545",
-    "name": "SE Louisiana"
+    "name": "SE Louisiana",
+    "score": 62
    }
   }
  ]
