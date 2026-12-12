@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-09T23:36:52-05:00",
+ "generated_at": "2026-12-12T13:41:57-05:00",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -3376,7 +3376,7 @@
     },
     {
      "rank": 23,
-     "team": "Wichita State",
+     "team": "Kansas State",
      "lineage": [
       {
        "team": "Kentucky",
@@ -3387,11 +3387,17 @@
       {
        "team": "Wichita State",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "2724"
+      },
+      {
+       "team": "Kansas State",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "2306"
       }
      ],
-     "team_id": "2724"
+     "team_id": "2306"
     },
     {
      "rank": 24,
@@ -4092,6 +4098,23 @@
    "winner_home_away": "home",
    "winner_id": "164",
    "loser_id": "130"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Kansas State",
+   "loser": "Wichita State",
+   "winner_old_rank": null,
+   "loser_old_rank": 23,
+   "winner_new_rank": 23,
+   "loser_new_rank": null,
+   "at": "2026-12-12T01:30Z",
+   "game_id": "401909803",
+   "winner_score": 75,
+   "loser_score": 69,
+   "winner_home_away": "neutral",
+   "winner_id": "2306",
+   "loser_id": "2724"
   }
  ],
  "team_histories": {
@@ -4603,6 +4626,25 @@
     "winner_home_away": "home",
     "winner_id": "2305",
     "loser_id": "222"
+   }
+  ],
+  "Kansas State": [
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Kansas State",
+    "loser": "Wichita State",
+    "winner_old_rank": null,
+    "loser_old_rank": 23,
+    "winner_new_rank": 23,
+    "loser_new_rank": null,
+    "at": "2026-12-12T01:30Z",
+    "game_id": "401909803",
+    "winner_score": 75,
+    "loser_score": 69,
+    "winner_home_away": "neutral",
+    "winner_id": "2306",
+    "loser_id": "2724"
    }
   ],
   "Kentucky": [
@@ -5471,6 +5513,23 @@
     "winner_home_away": "away",
     "winner_id": "2724",
     "loser_id": "96"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Kansas State",
+    "loser": "Wichita State",
+    "winner_old_rank": null,
+    "loser_old_rank": 23,
+    "winner_new_rank": 23,
+    "loser_new_rank": null,
+    "at": "2026-12-12T01:30Z",
+    "game_id": "401909803",
+    "winner_score": 75,
+    "loser_score": 69,
+    "winner_home_away": "neutral",
+    "winner_id": "2306",
+    "loser_id": "2724"
    }
   ]
  },
@@ -5492,6 +5551,7 @@
   "Indiana": "84",
   "Iowa State": "66",
   "Kansas": "2305",
+  "Kansas State": "2306",
   "Kentucky": "96",
   "LSU": "99",
   "Louisville": "97",

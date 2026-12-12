@@ -62,21 +62,6 @@
    }
   },
   {
-   "id": "401926121",
-   "start": "2026-12-15T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2504",
-    "name": "Prairie View A&M"
-   },
-   "away": {
-    "id": "2637",
-    "name": "Texas College"
-   }
-  },
-  {
    "id": "401920968",
    "start": "2026-12-15T22:00Z",
    "time_valid": true,
@@ -104,6 +89,21 @@
    "away": {
     "id": "2561",
     "name": "Siena"
+   }
+  },
+  {
+   "id": "401926121",
+   "start": "2026-12-15T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2504",
+    "name": "Prairie View A&M"
+   },
+   "away": {
+    "id": "2637",
+    "name": "Texas College"
    }
   },
   {
@@ -333,21 +333,6 @@
    }
   },
   {
-   "id": "401925643",
-   "start": "2026-12-16T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2010",
-    "name": "Alabama A&M"
-   },
-   "away": {
-    "id": "2917",
-    "name": "LeMoyne-Owen"
-   }
-  },
-  {
    "id": "401926110",
    "start": "2026-12-16T00:00Z",
    "time_valid": true,
@@ -541,6 +526,21 @@
    "away": {
     "id": "2181",
     "name": "Drake"
+   }
+  },
+  {
+   "id": "401925643",
+   "start": "2026-12-16T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2010",
+    "name": "Alabama A&M"
+   },
+   "away": {
+    "id": "2917",
+    "name": "LeMoyne-Owen"
    }
   },
   {

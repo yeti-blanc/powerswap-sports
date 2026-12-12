@@ -5,7 +5,7 @@
    "id": "401909520",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "46",
@@ -20,7 +20,7 @@
    "id": "401909559",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "103",
@@ -35,7 +35,7 @@
    "id": "401916293",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "84",
@@ -51,7 +51,7 @@
    "id": "401920313",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "57",
@@ -67,22 +67,22 @@
    "id": "401920897",
    "start": "2026-12-12T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
-    "id": "275",
-    "name": "Wisconsin"
-   },
-   "away": {
     "id": "222",
     "name": "Villanova"
+   },
+   "away": {
+    "id": "275",
+    "name": "Wisconsin"
    }
   },
   {
    "id": "401920080",
    "start": "2026-12-12T17:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2244",
@@ -97,7 +97,7 @@
    "id": "401911052",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "2272",
@@ -112,7 +112,7 @@
    "id": "401911398",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2241",
@@ -127,7 +127,7 @@
    "id": "401919813",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "112358",
@@ -142,7 +142,7 @@
    "id": "401920241",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "160",
@@ -157,7 +157,7 @@
    "id": "401921091",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2681",
@@ -172,7 +172,7 @@
    "id": "401923309",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "311",
@@ -187,7 +187,7 @@
    "id": "401926213",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2747",
@@ -202,7 +202,7 @@
    "id": "401928627",
    "start": "2026-12-12T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2627",
@@ -217,7 +217,7 @@
    "id": "401916309",
    "start": "2026-12-12T18:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "2567",
@@ -535,12 +535,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "2226",
-    "name": "Florida Atlantic"
-   },
-   "away": {
     "id": "2670",
     "name": "VCU"
+   },
+   "away": {
+    "id": "2226",
+    "name": "Florida Atlantic"
    },
    "note": "Hall of Fame Series - Orlando"
   },

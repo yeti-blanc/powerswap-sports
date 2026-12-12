@@ -175,45 +175,51 @@
    "id": "401911402",
    "start": "2026-12-12T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "235",
-    "name": "Memphis"
+    "name": "Memphis",
+    "score": 78
    },
    "away": {
     "id": "2253",
-    "name": "Grand Canyon"
+    "name": "Grand Canyon",
+    "score": 84
    }
   },
   {
    "id": "401924923",
    "start": "2026-12-12T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "36",
-    "name": "Colorado State"
+    "name": "Colorado State",
+    "score": 88
    },
    "away": {
     "id": "2751",
-    "name": "Wyoming"
+    "name": "Wyoming",
+    "score": 84
    }
   },
   {
    "id": "401909803",
    "start": "2026-12-12T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2306",
-    "name": "Kansas State"
+    "name": "Kansas State",
+    "score": 75
    },
    "away": {
     "id": "2724",
-    "name": "Wichita State"
+    "name": "Wichita State",
+    "score": 69
    },
    "note": "Wildcat Classic"
   },
@@ -221,60 +227,68 @@
    "id": "401917566",
    "start": "2026-12-12T02:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "301",
-    "name": "San Diego"
+    "name": "San Diego",
+    "score": 87
    },
    "away": {
     "id": "2504",
-    "name": "Prairie View A&M"
+    "name": "Prairie View A&M",
+    "score": 66
    }
   },
   {
    "id": "401925016",
    "start": "2026-12-12T02:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "204",
-    "name": "Oregon State"
+    "name": "Oregon State",
+    "score": 117
    },
    "away": {
     "id": "2320",
-    "name": "Lamar"
+    "name": "Lamar",
+    "score": 90
    }
   },
   {
    "id": "401925883",
    "start": "2026-12-12T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "21",
-    "name": "San Diego State"
+    "name": "San Diego State",
+    "score": 81
    },
    "away": {
     "id": "147",
-    "name": "Montana State"
+    "name": "Montana State",
+    "score": 60
    }
   },
   {
    "id": "401927391",
    "start": "2026-12-12T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "300",
-    "name": "UC Irvine"
+    "name": "UC Irvine",
+    "score": 89
    },
    "away": {
     "id": "2460",
-    "name": "Northern Iowa"
+    "name": "Northern Iowa",
+    "score": 79
    }
   }
  ]
