@@ -1195,22 +1195,6 @@
    }
   },
   {
-   "id": "401917570",
-   "start": "2026-12-13T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "93",
-    "name": "Murray State"
-   },
-   "away": {
-    "id": "2541",
-    "name": "Santa Clara"
-   },
-   "note": "Jack Jones Classic"
-  },
-  {
    "id": "401919025",
    "start": "2026-12-13T00:00Z",
    "time_valid": true,
@@ -1262,12 +1246,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "142",
-    "name": "Missouri"
-   },
-   "away": {
     "id": "158",
     "name": "Nebraska"
+   },
+   "away": {
+    "id": "142",
+    "name": "Missouri"
    },
    "note": "Bad Boy Mowers Series"
   },
@@ -1526,6 +1510,22 @@
     "id": "2737",
     "name": "Winthrop"
    }
+  },
+  {
+   "id": "401917570",
+   "start": "2026-12-13T04:59Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "93",
+    "name": "Murray State"
+   },
+   "away": {
+    "id": "2541",
+    "name": "Santa Clara"
+   },
+   "note": "Jack Jones Classic"
   },
   {
    "id": "401929007",
