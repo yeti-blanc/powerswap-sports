@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-12T13:41:57-05:00",
+ "generated_at": "2026-12-13T02:44:42-05:00",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -2889,7 +2889,7 @@
     },
     {
      "rank": 4,
-     "team": "St. John's",
+     "team": "Alabama",
      "lineage": [
       {
        "team": "Connecticut",
@@ -2906,15 +2906,21 @@
       {
        "team": "St. John's",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "2599"
+      },
+      {
+       "team": "Alabama",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "333"
       }
      ],
-     "team_id": "2599"
+     "team_id": "333"
     },
     {
      "rank": 5,
-     "team": "Rutgers",
+     "team": "Seton Hall",
      "lineage": [
       {
        "team": "Arizona",
@@ -2955,11 +2961,17 @@
       {
        "team": "Rutgers",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "164"
+      },
+      {
+       "team": "Seton Hall",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "2550"
       }
      ],
-     "team_id": "164"
+     "team_id": "2550"
     },
     {
      "rank": 6,
@@ -2988,7 +3000,7 @@
     },
     {
      "rank": 7,
-     "team": "Oklahoma State",
+     "team": "Oklahoma",
      "lineage": [
       {
        "team": "Texas",
@@ -3005,11 +3017,17 @@
       {
        "team": "Oklahoma State",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "197"
+      },
+      {
+       "team": "Oklahoma",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "201"
       }
      ],
-     "team_id": "197"
+     "team_id": "201"
     },
     {
      "rank": 8,
@@ -3076,7 +3094,7 @@
     },
     {
      "rank": 11,
-     "team": "Florida State",
+     "team": "Texas A&M",
      "lineage": [
       {
        "team": "Louisville",
@@ -3099,11 +3117,17 @@
       {
        "team": "Florida State",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "52"
+      },
+      {
+       "team": "Texas A&M",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "245"
       }
      ],
-     "team_id": "52"
+     "team_id": "245"
     },
     {
      "rank": 12,
@@ -3195,7 +3219,7 @@
     },
     {
      "rank": 16,
-     "team": "Kansas",
+     "team": "Connecticut",
      "lineage": [
       {
        "team": "Michigan",
@@ -3212,11 +3236,17 @@
       {
        "team": "Kansas",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "2305"
+      },
+      {
+       "team": "Connecticut",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "41"
       }
      ],
-     "team_id": "2305"
+     "team_id": "41"
     },
     {
      "rank": 17,
@@ -3351,7 +3381,7 @@
     },
     {
      "rank": 22,
-     "team": "Connecticut",
+     "team": "Kansas",
      "lineage": [
       {
        "team": "UCLA",
@@ -3368,11 +3398,17 @@
       {
        "team": "Connecticut",
        "held_from": "week3",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "41"
+      },
+      {
+       "team": "Kansas",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "2305"
       }
      ],
-     "team_id": "41"
+     "team_id": "2305"
     },
     {
      "rank": 23,
@@ -4115,6 +4151,91 @@
    "winner_home_away": "neutral",
    "winner_id": "2306",
    "loser_id": "2724"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Oklahoma",
+   "loser": "Oklahoma State",
+   "winner_old_rank": null,
+   "loser_old_rank": 7,
+   "winner_new_rank": 7,
+   "loser_new_rank": null,
+   "at": "2026-12-12T19:30Z",
+   "game_id": "401906811",
+   "winner_score": 79,
+   "loser_score": 75,
+   "winner_home_away": "neutral",
+   "winner_id": "201",
+   "loser_id": "197"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Texas A&M",
+   "loser": "Florida State",
+   "winner_old_rank": null,
+   "loser_old_rank": 11,
+   "winner_new_rank": 11,
+   "loser_new_rank": null,
+   "at": "2026-12-12T20:00Z",
+   "game_id": "401909701",
+   "winner_score": 95,
+   "loser_score": 90,
+   "winner_home_away": "neutral",
+   "winner_id": "245",
+   "loser_id": "52"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Alabama",
+   "loser": "St. John's",
+   "winner_old_rank": null,
+   "loser_old_rank": 4,
+   "winner_new_rank": 4,
+   "loser_new_rank": null,
+   "at": "2026-12-12T20:30Z",
+   "game_id": "401906765",
+   "winner_score": 90,
+   "loser_score": 83,
+   "winner_home_away": "neutral",
+   "winner_id": "333",
+   "loser_id": "2599"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "Seton Hall",
+   "loser": "Rutgers",
+   "winner_old_rank": null,
+   "loser_old_rank": 5,
+   "winner_new_rank": 5,
+   "loser_new_rank": null,
+   "at": "2026-12-12T21:30Z",
+   "game_id": "401920891",
+   "winner_score": 67,
+   "loser_score": 64,
+   "winner_home_away": "away",
+   "winner_id": "2550",
+   "loser_id": "164"
+  },
+  {
+   "kind": "swap",
+   "week": "week6",
+   "winner": "Connecticut",
+   "loser": "Kansas",
+   "winner_old_rank": 22,
+   "loser_old_rank": 16,
+   "winner_new_rank": 16,
+   "loser_new_rank": 22,
+   "at": "2026-12-13T01:00Z",
+   "game_id": "401909792",
+   "winner_score": 84,
+   "loser_score": 77,
+   "winner_home_away": "home",
+   "winner_id": "41",
+   "loser_id": "2305"
   }
  ],
  "team_histories": {
@@ -4135,6 +4256,23 @@
     "winner_home_away": "neutral",
     "winner_id": "239",
     "loser_id": "333"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Alabama",
+    "loser": "St. John's",
+    "winner_old_rank": null,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": null,
+    "at": "2026-12-12T20:30Z",
+    "game_id": "401906765",
+    "winner_score": 90,
+    "loser_score": 83,
+    "winner_home_away": "neutral",
+    "winner_id": "333",
+    "loser_id": "2599"
    }
   ],
   "Arizona": [
@@ -4281,6 +4419,23 @@
     "winner_home_away": "home",
     "winner_id": "12",
     "loser_id": "41"
+   },
+   {
+    "kind": "swap",
+    "week": "week6",
+    "winner": "Connecticut",
+    "loser": "Kansas",
+    "winner_old_rank": 22,
+    "loser_old_rank": 16,
+    "winner_new_rank": 16,
+    "loser_new_rank": 22,
+    "at": "2026-12-13T01:00Z",
+    "game_id": "401909792",
+    "winner_score": 84,
+    "loser_score": 77,
+    "winner_home_away": "home",
+    "winner_id": "41",
+    "loser_id": "2305"
    }
   ],
   "Creighton": [
@@ -4461,6 +4616,23 @@
     "winner_home_away": "home",
     "winner_id": "52",
     "loser_id": "2168"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Texas A&M",
+    "loser": "Florida State",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-12-12T20:00Z",
+    "game_id": "401909701",
+    "winner_score": 95,
+    "loser_score": 90,
+    "winner_home_away": "neutral",
+    "winner_id": "245",
+    "loser_id": "52"
    }
   ],
   "Gonzaga": [
@@ -4626,6 +4798,23 @@
     "winner_home_away": "home",
     "winner_id": "2305",
     "loser_id": "222"
+   },
+   {
+    "kind": "swap",
+    "week": "week6",
+    "winner": "Connecticut",
+    "loser": "Kansas",
+    "winner_old_rank": 22,
+    "loser_old_rank": 16,
+    "winner_new_rank": 16,
+    "loser_new_rank": 22,
+    "at": "2026-12-13T01:00Z",
+    "game_id": "401909792",
+    "winner_score": 84,
+    "loser_score": 77,
+    "winner_home_away": "home",
+    "winner_id": "41",
+    "loser_id": "2305"
    }
   ],
   "Kansas State": [
@@ -5043,6 +5232,25 @@
     "loser_id": "328"
    }
   ],
+  "Oklahoma": [
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Oklahoma",
+    "loser": "Oklahoma State",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-12T19:30Z",
+    "game_id": "401906811",
+    "winner_score": 79,
+    "loser_score": 75,
+    "winner_home_away": "neutral",
+    "winner_id": "201",
+    "loser_id": "197"
+   }
+  ],
   "Oklahoma State": [
    {
     "kind": "dethrone",
@@ -5060,6 +5268,23 @@
     "winner_home_away": "home",
     "winner_id": "197",
     "loser_id": "2608"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Oklahoma",
+    "loser": "Oklahoma State",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-12T19:30Z",
+    "game_id": "401906811",
+    "winner_score": 79,
+    "loser_score": 75,
+    "winner_home_away": "neutral",
+    "winner_id": "201",
+    "loser_id": "197"
    }
   ],
   "Rutgers": [
@@ -5079,6 +5304,23 @@
     "winner_home_away": "home",
     "winner_id": "164",
     "loser_id": "130"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Seton Hall",
+    "loser": "Rutgers",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-12T21:30Z",
+    "game_id": "401920891",
+    "winner_score": 67,
+    "loser_score": 64,
+    "winner_home_away": "away",
+    "winner_id": "2550",
+    "loser_id": "164"
    }
   ],
   "Saint Mary's": [
@@ -5134,6 +5376,25 @@
     "loser_id": "2608"
    }
   ],
+  "Seton Hall": [
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Seton Hall",
+    "loser": "Rutgers",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-12T21:30Z",
+    "game_id": "401920891",
+    "winner_score": 67,
+    "loser_score": 64,
+    "winner_home_away": "away",
+    "winner_id": "2550",
+    "loser_id": "164"
+   }
+  ],
   "St. John's": [
    {
     "kind": "swap",
@@ -5151,6 +5412,23 @@
     "winner_home_away": "home",
     "winner_id": "2599",
     "loser_id": "12"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Alabama",
+    "loser": "St. John's",
+    "winner_old_rank": null,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": null,
+    "at": "2026-12-12T20:30Z",
+    "game_id": "401906765",
+    "winner_score": 90,
+    "loser_score": 83,
+    "winner_home_away": "neutral",
+    "winner_id": "333",
+    "loser_id": "2599"
    }
   ],
   "TCU": [
@@ -5276,6 +5554,25 @@
     "winner_home_away": "away",
     "winner_id": "251",
     "loser_id": "97"
+   }
+  ],
+  "Texas A&M": [
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "Texas A&M",
+    "loser": "Florida State",
+    "winner_old_rank": null,
+    "loser_old_rank": 11,
+    "winner_new_rank": 11,
+    "loser_new_rank": null,
+    "at": "2026-12-12T20:00Z",
+    "game_id": "401909701",
+    "winner_score": 95,
+    "loser_score": 90,
+    "winner_home_away": "neutral",
+    "winner_id": "245",
+    "loser_id": "52"
    }
   ],
   "Texas Tech": [
@@ -5563,13 +5860,16 @@
   "NC State": "152",
   "Nebraska": "158",
   "New Mexico": "167",
+  "Oklahoma": "201",
   "Oklahoma State": "197",
   "Rutgers": "164",
   "Saint Mary's": "2608",
+  "Seton Hall": "2550",
   "St. John's": "2599",
   "TCU": "2628",
   "Tennessee": "2633",
   "Texas": "251",
+  "Texas A&M": "245",
   "Texas Tech": "2641",
   "UCLA": "26",
   "USC": "30",

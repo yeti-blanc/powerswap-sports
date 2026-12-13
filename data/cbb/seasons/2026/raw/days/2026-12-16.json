@@ -2,21 +2,6 @@
  "date": "2026-12-16",
  "games": [
   {
-   "id": "401928400",
-   "start": "2026-12-16T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2029",
-    "name": "Arkansas-Pine Bluff"
-   },
-   "away": {
-    "id": "3120",
-    "name": "Ecclesia"
-   }
-  },
-  {
    "id": "401921101",
    "start": "2026-12-16T17:00Z",
    "time_valid": true,
@@ -44,6 +29,21 @@
    "away": {
     "id": "2890",
     "name": "Reinhardt"
+   }
+  },
+  {
+   "id": "401928400",
+   "start": "2026-12-16T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2029",
+    "name": "Arkansas-Pine Bluff"
+   },
+   "away": {
+    "id": "3120",
+    "name": "Ecclesia"
    }
   },
   {
@@ -647,6 +647,21 @@
    }
   },
   {
+   "id": "401911950",
+   "start": "2026-12-17T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2653",
+    "name": "Troy"
+   },
+   "away": {
+    "id": "2348",
+    "name": "Louisiana Tech"
+   }
+  },
+  {
    "id": "401916310",
    "start": "2026-12-17T01:30Z",
    "time_valid": true,
@@ -764,21 +779,6 @@
    "away": {
     "id": "3081",
     "name": "UT Permian Basin"
-   }
-  },
-  {
-   "id": "401911950",
-   "start": "2026-12-17T02:15Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2653",
-    "name": "Troy"
-   },
-   "away": {
-    "id": "2348",
-    "name": "Louisiana Tech"
    }
   },
   {
