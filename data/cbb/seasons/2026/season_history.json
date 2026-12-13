@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-13T02:44:42-05:00",
+ "generated_at": "2026-12-13T18:11:08-05:00",
  "current_week": "week6",
  "weeks": {
   "week1": {
@@ -2796,7 +2796,7 @@
    "rankings": [
     {
      "rank": 1,
-     "team": "Houston",
+     "team": "LSU",
      "lineage": [
       {
        "team": "Florida",
@@ -2807,11 +2807,17 @@
       {
        "team": "Houston",
        "held_from": "week3",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "248"
+      },
+      {
+       "team": "LSU",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "99"
       }
      ],
-     "team_id": "248"
+     "team_id": "99"
     },
     {
      "rank": 2,
@@ -3200,7 +3206,7 @@
     },
     {
      "rank": 15,
-     "team": "LSU",
+     "team": "Houston",
      "lineage": [
       {
        "team": "Gonzaga",
@@ -3211,11 +3217,17 @@
       {
        "team": "LSU",
        "held_from": "week2",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "99"
+      },
+      {
+       "team": "Houston",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "248"
       }
      ],
-     "team_id": "99"
+     "team_id": "248"
     },
     {
      "rank": 16,
@@ -3437,7 +3449,7 @@
     },
     {
      "rank": 24,
-     "team": "Texas Tech",
+     "team": "USC",
      "lineage": [
       {
        "team": "Vanderbilt",
@@ -3460,11 +3472,17 @@
       {
        "team": "Texas Tech",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week6",
        "team_id": "2641"
+      },
+      {
+       "team": "USC",
+       "held_from": "week6",
+       "held_until": null,
+       "team_id": "30"
       }
      ],
-     "team_id": "2641"
+     "team_id": "30"
     },
     {
      "rank": 25,
@@ -4236,6 +4254,40 @@
    "winner_home_away": "home",
    "winner_id": "41",
    "loser_id": "2305"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week6",
+   "winner": "USC",
+   "loser": "Texas Tech",
+   "winner_old_rank": null,
+   "loser_old_rank": 24,
+   "winner_new_rank": 24,
+   "loser_new_rank": null,
+   "at": "2026-12-13T19:00Z",
+   "game_id": "401921136",
+   "winner_score": 69,
+   "loser_score": 63,
+   "winner_home_away": "neutral",
+   "winner_id": "30",
+   "loser_id": "2641"
+  },
+  {
+   "kind": "swap",
+   "week": "week6",
+   "winner": "LSU",
+   "loser": "Houston",
+   "winner_old_rank": 15,
+   "loser_old_rank": 1,
+   "winner_new_rank": 1,
+   "loser_new_rank": 15,
+   "at": "2026-12-13T20:30Z",
+   "game_id": "401921705",
+   "winner_score": 76,
+   "loser_score": 63,
+   "winner_home_away": "neutral",
+   "winner_id": "99",
+   "loser_id": "248"
   }
  ],
  "team_histories": {
@@ -4705,6 +4757,23 @@
     "winner_home_away": "neutral",
     "winner_id": "248",
     "loser_id": "57"
+   },
+   {
+    "kind": "swap",
+    "week": "week6",
+    "winner": "LSU",
+    "loser": "Houston",
+    "winner_old_rank": 15,
+    "loser_old_rank": 1,
+    "winner_new_rank": 1,
+    "loser_new_rank": 15,
+    "at": "2026-12-13T20:30Z",
+    "game_id": "401921705",
+    "winner_score": 76,
+    "loser_score": 63,
+    "winner_home_away": "neutral",
+    "winner_id": "99",
+    "loser_id": "248"
    }
   ],
   "Illinois": [
@@ -4889,6 +4958,23 @@
     "winner_home_away": "away",
     "winner_id": "99",
     "loser_id": "2250"
+   },
+   {
+    "kind": "swap",
+    "week": "week6",
+    "winner": "LSU",
+    "loser": "Houston",
+    "winner_old_rank": 15,
+    "loser_old_rank": 1,
+    "winner_new_rank": 1,
+    "loser_new_rank": 15,
+    "at": "2026-12-13T20:30Z",
+    "game_id": "401921705",
+    "winner_score": 76,
+    "loser_score": 63,
+    "winner_home_away": "neutral",
+    "winner_id": "99",
+    "loser_id": "248"
    }
   ],
   "Louisville": [
@@ -5609,6 +5695,23 @@
     "winner_home_away": "neutral",
     "winner_id": "97",
     "loser_id": "2641"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "USC",
+    "loser": "Texas Tech",
+    "winner_old_rank": null,
+    "loser_old_rank": 24,
+    "winner_new_rank": 24,
+    "loser_new_rank": null,
+    "at": "2026-12-13T19:00Z",
+    "game_id": "401921136",
+    "winner_score": 69,
+    "loser_score": 63,
+    "winner_home_away": "neutral",
+    "winner_id": "30",
+    "loser_id": "2641"
    }
   ],
   "UCLA": [
@@ -5681,6 +5784,23 @@
     "winner_home_away": "neutral",
     "winner_id": "328",
     "loser_id": "30"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week6",
+    "winner": "USC",
+    "loser": "Texas Tech",
+    "winner_old_rank": null,
+    "loser_old_rank": 24,
+    "winner_new_rank": 24,
+    "loser_new_rank": null,
+    "at": "2026-12-13T19:00Z",
+    "game_id": "401921136",
+    "winner_score": 69,
+    "loser_score": 63,
+    "winner_home_away": "neutral",
+    "winner_id": "30",
+    "loser_id": "2641"
    }
   ],
   "Utah State": [
