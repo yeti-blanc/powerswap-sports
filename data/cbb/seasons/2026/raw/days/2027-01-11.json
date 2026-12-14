@@ -1,0 +1,290 @@
+{
+ "date": "2027-01-11",
+ "games": [
+  {
+   "id": "401925721",
+   "start": "2027-01-11T05:00Z",
+   "time_valid": false,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2582",
+    "name": "Southern"
+   },
+   "away": {
+    "id": "2065",
+    "name": "Bethune-Cookman"
+   }
+  },
+  {
+   "id": "401925742",
+   "start": "2027-01-11T05:00Z",
+   "time_valid": false,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2400",
+    "name": "Mississippi Valley State"
+   },
+   "away": {
+    "id": "2640",
+    "name": "Texas Southern"
+   }
+  },
+  {
+   "id": "401926124",
+   "start": "2027-01-11T05:00Z",
+   "time_valid": false,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2029",
+    "name": "Arkansas-Pine Bluff"
+   },
+   "away": {
+    "id": "2504",
+    "name": "Prairie View A&M"
+   }
+  },
+  {
+   "id": "401921043",
+   "start": "2027-01-11T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2296",
+    "name": "Jackson State"
+   },
+   "away": {
+    "id": "2010",
+    "name": "Alabama A&M"
+   }
+  },
+  {
+   "id": "401925847",
+   "start": "2027-01-11T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2379",
+    "name": "Maryland Eastern Shore"
+   },
+   "away": {
+    "id": "2450",
+    "name": "Norfolk State"
+   }
+  },
+  {
+   "id": "401921275",
+   "start": "2027-01-11T23:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2352",
+    "name": "Loyola Maryland"
+   },
+   "away": {
+    "id": "44",
+    "name": "American University"
+   }
+  },
+  {
+   "id": "401911856",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2382",
+    "name": "Mercer"
+   },
+   "away": {
+    "id": "2535",
+    "name": "Samford"
+   }
+  },
+  {
+   "id": "401924999",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2916",
+    "name": "Incarnate Word"
+   },
+   "away": {
+    "id": "2617",
+    "name": "Stephen F. Austin"
+   }
+  },
+  {
+   "id": "401925638",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2569",
+    "name": "South Carolina State"
+   },
+   "away": {
+    "id": "2154",
+    "name": "Coppin State"
+   }
+  },
+  {
+   "id": "401927345",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2169",
+    "name": "Delaware State"
+   },
+   "away": {
+    "id": "47",
+    "name": "Howard"
+   }
+  },
+  {
+   "id": "401930157",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2016",
+    "name": "Alcorn State"
+   },
+   "away": {
+    "id": "2011",
+    "name": "Alabama State"
+   }
+  },
+  {
+   "id": "401930405",
+   "start": "2027-01-12T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2428",
+    "name": "North Carolina Central"
+   },
+   "away": {
+    "id": "2415",
+    "name": "Morgan State"
+   }
+  },
+  {
+   "id": "401920827",
+   "start": "2027-01-12T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2443",
+    "name": "LSU New Orleans"
+   },
+   "away": {
+    "id": "2545",
+    "name": "SE Louisiana"
+   }
+  },
+  {
+   "id": "401925037",
+   "start": "2027-01-12T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2447",
+    "name": "Nicholls"
+   },
+   "away": {
+    "id": "2377",
+    "name": "McNeese"
+   }
+  },
+  {
+   "id": "401925084",
+   "start": "2027-01-12T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "292",
+    "name": "UT Rio Grande Valley"
+   },
+   "away": {
+    "id": "2466",
+    "name": "Northwestern State"
+   }
+  },
+  {
+   "id": "401928395",
+   "start": "2027-01-12T00:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2755",
+    "name": "Grambling"
+   },
+   "away": {
+    "id": "50",
+    "name": "Florida A&M"
+   }
+  },
+  {
+   "id": "401920991",
+   "start": "2027-01-12T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "357",
+    "name": "Texas A&M-Corpus Christi"
+   },
+   "away": {
+    "id": "2837",
+    "name": "East Texas A&M"
+   }
+  },
+  {
+   "id": "401924962",
+   "start": "2027-01-12T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2277",
+    "name": "Houston Christian"
+   },
+   "away": {
+    "id": "2320",
+    "name": "Lamar"
+   }
+  },
+  {
+   "id": "401905232",
+   "start": "2027-01-12T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2210",
+    "name": "Elon"
+   },
+   "away": {
+    "id": "350",
+    "name": "UNC Wilmington"
+   }
+  }
+ ]
+}

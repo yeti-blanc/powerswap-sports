@@ -347,15 +347,17 @@
    "id": "401920712",
    "start": "2026-12-13T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2198",
-    "name": "Eastern Kentucky"
+    "name": "Eastern Kentucky",
+    "score": 105
    },
    "away": {
     "id": "288",
-    "name": "Lipscomb"
+    "name": "Lipscomb",
+    "score": 103
    }
   },
   {
@@ -447,15 +449,17 @@
    "id": "401921421",
    "start": "2026-12-13T21:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "249",
-    "name": "North Texas"
+    "name": "North Texas",
+    "score": 73
    },
    "away": {
     "id": "326",
-    "name": "Texas State"
+    "name": "Texas State",
+    "score": 83
    },
    "note": "USLBM Coast to Coast Challenge"
   },
@@ -463,120 +467,136 @@
    "id": "401919789",
    "start": "2026-12-13T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2217",
-    "name": "Fairfield"
+    "name": "Fairfield",
+    "score": 75
    },
    "away": {
     "id": "2330",
-    "name": "Le Moyne"
+    "name": "Le Moyne",
+    "score": 63
    }
   },
   {
    "id": "401920352",
    "start": "2026-12-13T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "16",
-    "name": "Sacramento State"
+    "name": "Sacramento State",
+    "score": 63
    },
    "away": {
     "id": "2492",
-    "name": "Pepperdine"
+    "name": "Pepperdine",
+    "score": 76
    }
   },
   {
    "id": "401921270",
    "start": "2026-12-13T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2352",
-    "name": "Loyola Maryland"
+    "name": "Loyola Maryland",
+    "score": 69
    },
    "away": {
     "id": "2115",
-    "name": "Central Connecticut"
+    "name": "Central Connecticut",
+    "score": 53
    }
   },
   {
    "id": "401927376",
    "start": "2026-12-13T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2287",
-    "name": "Illinois State"
+    "name": "Illinois State",
+    "score": 94
    },
    "away": {
     "id": "2449",
-    "name": "North Dakota State"
+    "name": "North Dakota State",
+    "score": 73
    }
   },
   {
    "id": "401929360",
    "start": "2026-12-13T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "8",
-    "name": "Arkansas"
+    "name": "Arkansas",
+    "score": 101
    },
    "away": {
     "id": "250",
-    "name": "UT Arlington"
+    "name": "UT Arlington",
+    "score": 71
    }
   },
   {
    "id": "401909779",
    "start": "2026-12-13T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "66",
-    "name": "Iowa State"
+    "name": "Iowa State",
+    "score": 93
    },
    "away": {
     "id": "2428",
-    "name": "North Carolina Central"
+    "name": "North Carolina Central",
+    "score": 42
    }
   },
   {
    "id": "401920729",
    "start": "2026-12-13T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2294",
-    "name": "Iowa"
+    "name": "Iowa",
+    "score": 76
    },
    "away": {
     "id": "2710",
-    "name": "Western Illinois"
+    "name": "Western Illinois",
+    "score": 49
    }
   },
   {
    "id": "401917571",
    "start": "2026-12-14T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
-    "id": "2377",
-    "name": "McNeese"
+    "id": "2351",
+    "name": "Loyola Marymount",
+    "score": 56
    },
    "away": {
-    "id": "2351",
-    "name": "Loyola Marymount"
+    "id": "2377",
+    "name": "McNeese",
+    "score": 75
    },
    "note": "Jack Jones Classic"
   },
@@ -584,15 +604,17 @@
    "id": "401921890",
    "start": "2026-12-14T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "264",
-    "name": "Washington"
+    "name": "Washington",
+    "score": 78
    },
    "away": {
     "id": "26",
-    "name": "UCLA"
+    "name": "UCLA",
+    "score": 91
    }
   }
  ]

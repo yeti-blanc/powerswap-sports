@@ -92,21 +92,6 @@
    }
   },
   {
-   "id": "401917944",
-   "start": "2026-12-18T00:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2110",
-    "name": "Central Arkansas"
-   },
-   "away": {
-    "id": "3134",
-    "name": "Champion Christian"
-   }
-  },
-  {
    "id": "401919026",
    "start": "2026-12-18T00:30Z",
    "time_valid": true,
@@ -164,6 +149,21 @@
    "away": {
     "id": "2739",
     "name": "Green Bay"
+   }
+  },
+  {
+   "id": "401917944",
+   "start": "2026-12-18T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2110",
+    "name": "Central Arkansas"
+   },
+   "away": {
+    "id": "3134",
+    "name": "Champion Christian"
    }
   },
   {
