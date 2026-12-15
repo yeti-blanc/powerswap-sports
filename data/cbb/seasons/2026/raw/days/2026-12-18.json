@@ -2,21 +2,6 @@
  "date": "2026-12-18",
  "games": [
   {
-   "id": "401928401",
-   "start": "2026-12-18T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2029",
-    "name": "Arkansas-Pine Bluff"
-   },
-   "away": {
-    "id": "3134",
-    "name": "Champion Christian"
-   }
-  },
-  {
    "id": "401920755",
    "start": "2026-12-18T16:00Z",
    "time_valid": true,
@@ -44,6 +29,21 @@
    "away": {
     "id": "2429",
     "name": "Charlotte"
+   }
+  },
+  {
+   "id": "401928401",
+   "start": "2026-12-18T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2029",
+    "name": "Arkansas-Pine Bluff"
+   },
+   "away": {
+    "id": "3134",
+    "name": "Champion Christian"
    }
   },
   {
@@ -109,19 +109,20 @@
    }
   },
   {
-   "id": "401922288",
-   "start": "2026-12-18T22:00Z",
+   "id": "401916294",
+   "start": "2026-12-18T22:30Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "2908",
-    "name": "South Carolina Upstate"
+    "id": "84",
+    "name": "Indiana"
    },
    "away": {
-    "id": "2488",
-    "name": "Paine"
-   }
+    "id": "142",
+    "name": "Missouri"
+   },
+   "note": "Bad Boy Mowers Series"
   },
   {
    "id": "401911353",
@@ -153,22 +154,6 @@
     "id": "2648",
     "name": "Toccoa Falls"
    }
-  },
-  {
-   "id": "401916294",
-   "start": "2026-12-18T23:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "84",
-    "name": "Indiana"
-   },
-   "away": {
-    "id": "142",
-    "name": "Missouri"
-   },
-   "note": "Bad Boy Mowers Series"
   },
   {
    "id": "401911284",

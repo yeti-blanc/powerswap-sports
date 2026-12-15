@@ -5,195 +5,221 @@
    "id": "401922235",
    "start": "2026-12-14T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2529",
-    "name": "Sacred Heart"
+    "name": "Sacred Heart",
+    "score": 85
    },
    "away": {
     "id": "2511",
-    "name": "Queens University"
+    "name": "Queens University",
+    "score": 89
    }
   },
   {
    "id": "401919833",
    "start": "2026-12-14T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2385",
-    "name": "Mercyhurst"
+    "name": "Mercyhurst",
+    "score": 87
    },
    "away": {
     "id": "111943",
-    "name": "Mount Aloysius"
+    "name": "Mount Aloysius",
+    "score": 51
    }
   },
   {
    "id": "401927869",
    "start": "2026-12-14T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2464",
-    "name": "Northern Arizona"
+    "name": "Northern Arizona",
+    "score": 93
    },
    "away": {
     "id": "130183",
-    "name": "Justice College"
+    "name": "Justice College",
+    "score": 65
    }
   },
   {
    "id": "401921750",
    "start": "2026-12-15T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2132",
-    "name": "Cincinnati"
+    "name": "Cincinnati",
+    "score": 89
    },
    "away": {
     "id": "56",
-    "name": "Stetson"
+    "name": "Stetson",
+    "score": 64
    }
   },
   {
    "id": "401926737",
    "start": "2026-12-15T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2630",
-    "name": "UT Martin"
+    "name": "UT Martin",
+    "score": 65
    },
    "away": {
     "id": "2466",
-    "name": "Northwestern State"
+    "name": "Northwestern State",
+    "score": 72
    }
   },
   {
    "id": "401926860",
    "start": "2026-12-15T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "47",
-    "name": "Howard"
+    "name": "Howard",
+    "score": 49
    },
    "away": {
     "id": "119",
-    "name": "Towson"
+    "name": "Towson",
+    "score": 78
    }
   },
   {
    "id": "401919036",
    "start": "2026-12-15T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2724",
-    "name": "Wichita State"
+    "name": "Wichita State",
+    "score": 102
    },
    "away": {
     "id": "2096",
-    "name": "Cameron"
+    "name": "Cameron",
+    "score": 65
    }
   },
   {
    "id": "401920764",
    "start": "2026-12-15T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2057",
-    "name": "Belmont"
+    "name": "Belmont",
+    "score": 81
    },
    "away": {
     "id": "232",
-    "name": "Charleston"
+    "name": "Charleston",
+    "score": 74
    }
   },
   {
    "id": "401929435",
    "start": "2026-12-15T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2571",
-    "name": "South Dakota State"
+    "name": "South Dakota State",
+    "score": 93
    },
    "away": {
     "id": "63",
-    "name": "Buena Vista"
+    "name": "Buena Vista",
+    "score": 39
    }
   },
   {
    "id": "401929443",
    "start": "2026-12-15T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2572",
-    "name": "Southern Miss"
+    "name": "Southern Miss",
+    "score": 70
    },
    "away": {
     "id": "2657",
-    "name": "Tuskegee"
+    "name": "Tuskegee",
+    "score": 43
    }
   },
   {
    "id": "401924924",
    "start": "2026-12-15T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2751",
-    "name": "Wyoming"
+    "name": "Wyoming",
+    "score": 88
    },
    "away": {
     "id": "2737",
-    "name": "Winthrop"
+    "name": "Winthrop",
+    "score": 79
    }
   },
   {
    "id": "401911527",
    "start": "2026-12-15T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "302",
-    "name": "UC Davis"
+    "name": "UC Davis",
+    "score": 71
    },
    "away": {
     "id": "2856",
-    "name": "California Baptist"
+    "name": "California Baptist",
+    "score": 53
    }
   },
   {
    "id": "401917573",
    "start": "2026-12-15T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2377",
-    "name": "McNeese"
+    "name": "McNeese",
+    "score": 86
    },
    "away": {
     "id": "2541",
-    "name": "Santa Clara"
+    "name": "Santa Clara",
+    "score": 84
    },
    "note": "Jack Jones Classic"
   },
@@ -201,45 +227,51 @@
    "id": "401925945",
    "start": "2026-12-15T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "3101",
-    "name": "Utah Tech"
+    "name": "Utah Tech",
+    "score": 89
    },
    "away": {
     "id": "2172",
-    "name": "Denver"
+    "name": "Denver",
+    "score": 78
    }
   },
   {
    "id": "401921730",
    "start": "2026-12-15T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "24",
-    "name": "Stanford"
+    "name": "Stanford",
+    "score": 92
    },
    "away": {
     "id": "2458",
-    "name": "Northern Colorado"
+    "name": "Northern Colorado",
+    "score": 80
    }
   },
   {
    "id": "401921737",
    "start": "2026-12-15T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "204",
-    "name": "Oregon State"
+    "name": "Oregon State",
+    "score": 83
    },
    "away": {
     "id": "9",
-    "name": "Arizona State"
+    "name": "Arizona State",
+    "score": 81
    }
   }
  ]
