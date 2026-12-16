@@ -5,45 +5,51 @@
    "id": "401921101",
    "start": "2026-12-16T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "242",
-    "name": "Rice"
+    "name": "Rice",
+    "score": 74
    },
    "away": {
     "id": "128256",
-    "name": "College Of Biblical Studies"
+    "name": "College Of Biblical Studies",
+    "score": 64
    }
   },
   {
    "id": "401926786",
    "start": "2026-12-16T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "55",
-    "name": "Jacksonville State"
+    "name": "Jacksonville State",
+    "score": 93
    },
    "away": {
     "id": "2890",
-    "name": "Reinhardt"
+    "name": "Reinhardt",
+    "score": 50
    }
   },
   {
    "id": "401928400",
    "start": "2026-12-16T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2029",
-    "name": "Arkansas-Pine Bluff"
+    "name": "Arkansas-Pine Bluff",
+    "score": 128
    },
    "away": {
     "id": "3120",
-    "name": "Ecclesia"
+    "name": "Ecclesia",
+    "score": 70
    }
   },
   {
@@ -59,21 +65,6 @@
    "away": {
     "id": "2698",
     "name": "West Georgia"
-   }
-  },
-  {
-   "id": "401922256",
-   "start": "2026-12-16T23:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": "2011",
-    "name": "Alabama State"
    }
   },
   {
@@ -464,6 +455,21 @@
    "away": {
     "id": "56",
     "name": "Stetson"
+   }
+  },
+  {
+   "id": "401922256",
+   "start": "2026-12-17T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": "2011",
+    "name": "Alabama State"
    }
   },
   {
