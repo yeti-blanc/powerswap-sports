@@ -636,120 +636,136 @@
    "id": "401928798",
    "start": "2026-12-16T01:45Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2437",
-    "name": "Omaha"
+    "name": "Omaha",
+    "score": 67
    },
    "away": {
     "id": "2534",
-    "name": "Sam Houston State"
+    "name": "Sam Houston State",
+    "score": 71
    }
   },
   {
    "id": "401909734",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "154",
-    "name": "Wake Forest"
+    "name": "Wake Forest",
+    "score": 96
    },
    "away": {
     "id": "2241",
-    "name": "Gardner-Webb"
+    "name": "Gardner-Webb",
+    "score": 61
    }
   },
   {
    "id": "401909767",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "38",
-    "name": "Colorado"
+    "name": "Colorado",
+    "score": 99
    },
    "away": {
     "id": "13",
-    "name": "Cal Poly"
+    "name": "Cal Poly",
+    "score": 79
    }
   },
   {
    "id": "401917575",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "166",
-    "name": "New Mexico State"
+    "name": "New Mexico State",
+    "score": 55
    },
    "away": {
     "id": "279",
-    "name": "Pacific"
+    "name": "Pacific",
+    "score": 52
    }
   },
   {
    "id": "401918080",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2579",
-    "name": "South Carolina"
+    "name": "South Carolina",
+    "score": 57
    },
    "away": {
     "id": "228",
-    "name": "Clemson"
+    "name": "Clemson",
+    "score": 66
    }
   },
   {
    "id": "401921744",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "252",
-    "name": "BYU"
+    "name": "BYU",
+    "score": 106
    },
    "away": {
     "id": "2692",
-    "name": "Weber State"
+    "name": "Weber State",
+    "score": 57
    }
   },
   {
    "id": "401924900",
    "start": "2026-12-16T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "167",
-    "name": "New Mexico"
+    "name": "New Mexico",
+    "score": 92
    },
    "away": {
     "id": "2382",
-    "name": "Mercer"
+    "name": "Mercer",
+    "score": 77
    }
   },
   {
    "id": "401917574",
    "start": "2026-12-16T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2547",
-    "name": "Seattle U"
+    "name": "Seattle U",
+    "score": 81
    },
    "away": {
     "id": "2046",
-    "name": "Austin Peay"
+    "name": "Austin Peay",
+    "score": 61
    }
   }
  ]

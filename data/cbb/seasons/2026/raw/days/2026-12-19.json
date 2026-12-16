@@ -2,21 +2,6 @@
  "date": "2026-12-19",
  "games": [
   {
-   "id": "401921189",
-   "start": "2026-12-19T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "219",
-    "name": "Pennsylvania"
-   },
-   "away": {
-    "id": "2405",
-    "name": "Monmouth"
-   }
-  },
-  {
    "id": "401909540",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
@@ -151,6 +136,21 @@
    "away": {
     "id": "227",
     "name": "Rhode Island"
+   }
+  },
+  {
+   "id": "401921189",
+   "start": "2026-12-19T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "219",
+    "name": "Pennsylvania"
+   },
+   "away": {
+    "id": "2405",
+    "name": "Monmouth"
    }
   },
   {
@@ -469,6 +469,21 @@
     "name": "Butler"
    },
    "note": "Indy Classic"
+  },
+  {
+   "id": "401911953",
+   "start": "2026-12-19T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2032",
+    "name": "Arkansas State"
+   },
+   "away": {
+    "id": "290",
+    "name": "Georgia Southern"
+   }
   },
   {
    "id": "401911954",
@@ -1105,7 +1120,7 @@
     "id": "8",
     "name": "Arkansas"
    },
-   "note": "Hall of Fame Series - Phoenix"
+   "note": "Desert Diamond Hall of Fame Series - Phoenix"
   },
   {
    "id": "401920573",
@@ -1174,27 +1189,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "265",
-    "name": "Washington State"
-   },
-   "away": {
     "id": "2547",
     "name": "Seattle U"
-   }
-  },
-  {
-   "id": "401911953",
-   "start": "2026-12-20T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2032",
-    "name": "Arkansas State"
    },
    "away": {
-    "id": "290",
-    "name": "Georgia Southern"
+    "id": "265",
+    "name": "Washington State"
    }
   },
   {
@@ -1301,7 +1301,8 @@
    "away": {
     "id": "228",
     "name": "Clemson"
-   }
+   },
+   "note": "Cincinnati Clash"
   },
   {
    "id": "401909756",
