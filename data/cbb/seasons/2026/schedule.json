@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-15T02:58:24-05:00",
+ "generated_at": "2026-12-15T22:30:12-05:00",
  "today": "2026-12-15",
  "current_week": "week7",
  "weeks": {
@@ -36,7 +36,7 @@
  "ranked_ids": [
   "99",
   "251",
-  "152",
+  "153",
   "333",
   "2550",
   "356",
@@ -763,10 +763,12 @@
      "id": "401920754",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Youngstown State",
-     "opponent_id": "2754"
+     "opponent_id": "2754",
+     "score": 94,
+     "opponent_score": 64
     },
     {
      "id": "401918964",
@@ -945,10 +947,12 @@
      "id": "401909570",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Campbell",
-     "opponent_id": "2097"
+     "opponent_id": "2097",
+     "score": 80,
+     "opponent_score": 69
     },
     {
      "id": "401909691",
@@ -1138,10 +1142,12 @@
      "id": "401912713",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "North Carolina",
      "opponent_id": "153",
+     "score": 84,
+     "opponent_score": 86,
      "note": "Old Dominion Freight Line Tobacco Road Classic"
     },
     {
@@ -1206,6 +1212,190 @@
      "home_away": "home",
      "opponent": "SMU",
      "opponent_id": "2567"
+    }
+   ]
+  },
+  "153": {
+   "name": "North Carolina",
+   "games": [
+    {
+     "id": "401913099",
+     "start": "2026-11-03T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Western Carolina",
+     "opponent_id": "2717",
+     "score": 80,
+     "opponent_score": 72
+    },
+    {
+     "id": "401913100",
+     "start": "2026-11-07T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Wofford",
+     "opponent_id": "2747",
+     "score": 109,
+     "opponent_score": 70
+    },
+    {
+     "id": "401913101",
+     "start": "2026-11-11T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Wyoming",
+     "opponent_id": "2751",
+     "score": 76,
+     "opponent_score": 63
+    },
+    {
+     "id": "401906782",
+     "start": "2026-11-14T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Georgia",
+     "opponent_id": "61",
+     "score": 70,
+     "opponent_score": 78
+    },
+    {
+     "id": "401912710",
+     "start": "2026-11-21T02:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Marshall",
+     "opponent_id": "276",
+     "score": 88,
+     "opponent_score": 72
+    },
+    {
+     "id": "401913102",
+     "start": "2026-11-24T01:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Monmouth",
+     "opponent_id": "2405",
+     "score": 85,
+     "opponent_score": 45
+    },
+    {
+     "id": "401912711",
+     "start": "2026-11-28T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "West Virginia",
+     "opponent_id": "277",
+     "score": 59,
+     "opponent_score": 72,
+     "note": "Dick Vitale Invitational pres. by Belk"
+    },
+    {
+     "id": "401912712",
+     "start": "2026-12-02T00:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Arkansas",
+     "opponent_id": "8",
+     "score": 82,
+     "opponent_score": 83,
+     "note": "SEC/ACC Men's Challenge"
+    },
+    {
+     "id": "401902284",
+     "start": "2026-12-06T20:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Butler",
+     "opponent_id": "2086",
+     "score": 84,
+     "opponent_score": 80
+    },
+    {
+     "id": "401909520",
+     "start": "2026-12-12T17:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Georgetown",
+     "opponent_id": "46",
+     "score": 79,
+     "opponent_score": 71
+    },
+    {
+     "id": "401912713",
+     "start": "2026-12-16T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "NC State",
+     "opponent_id": "152",
+     "score": 86,
+     "opponent_score": 84,
+     "note": "Old Dominion Freight Line Tobacco Road Classic"
+    },
+    {
+     "id": "401912714",
+     "start": "2026-12-19T19:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "neutral",
+     "opponent": "Kentucky",
+     "opponent_id": "96",
+     "note": "CBS Sports Classic"
+    },
+    {
+     "id": "401913103",
+     "start": "2026-12-22T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "The Citadel",
+     "opponent_id": "2643"
+    },
+    {
+     "id": "401918096",
+     "start": "2026-12-30T21:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "California",
+     "opponent_id": "25"
+    },
+    {
+     "id": "401918107",
+     "start": "2027-01-02T21:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Boston College",
+     "opponent_id": "103"
+    },
+    {
+     "id": "401918112",
+     "start": "2027-01-06T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Louisville",
+     "opponent_id": "97"
+    },
+    {
+     "id": "401918124",
+     "start": "2027-01-09T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "NC State",
+     "opponent_id": "152"
     }
    ]
   },
@@ -1350,10 +1540,12 @@
      "id": "401909499",
      "start": "2026-12-16T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Mount St. Mary's",
-     "opponent_id": "116"
+     "opponent_id": "116",
+     "score": 85,
+     "opponent_score": 53
     },
     {
      "id": "401920572",
@@ -1882,7 +2074,7 @@
      "id": "401924900",
      "start": "2026-12-16T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Mercer",
      "opponent_id": "2382"
@@ -2467,10 +2659,12 @@
      "id": "401911192",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "UT Rio Grande Valley",
-     "opponent_id": "292"
+     "opponent_id": "292",
+     "score": 67,
+     "opponent_score": 55
     },
     {
      "id": "401911193",
@@ -4719,7 +4913,7 @@
      "id": "401921744",
      "start": "2026-12-16T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Weber State",
      "opponent_id": "2692"
@@ -4912,10 +5106,12 @@
      "id": "401920892",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "UNC Greensboro",
-     "opponent_id": "2430"
+     "opponent_id": "2430",
+     "score": 76,
+     "opponent_score": 61
     },
     {
      "id": "401920571",
@@ -6232,10 +6428,12 @@
      "id": "401921137",
      "start": "2026-12-16T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Incarnate Word",
-     "opponent_id": "2916"
+     "opponent_id": "2916",
+     "score": 79,
+     "opponent_score": 35
     },
     {
      "id": "401909692",
@@ -7343,10 +7541,12 @@
      "id": "401920689",
      "start": "2026-12-16T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Delaware State",
-     "opponent_id": "2169"
+     "opponent_id": "2169",
+     "score": 97,
+     "opponent_score": 54
     },
     {
      "id": "401920433",

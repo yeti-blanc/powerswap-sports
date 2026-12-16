@@ -62,6 +62,21 @@
    }
   },
   {
+   "id": "401922256",
+   "start": "2026-12-16T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": "2011",
+    "name": "Alabama State"
+   }
+  },
+  {
    "id": "401923450",
    "start": "2026-12-16T23:00Z",
    "time_valid": true,
@@ -449,21 +464,6 @@
    "away": {
     "id": "56",
     "name": "Stetson"
-   }
-  },
-  {
-   "id": "401922256",
-   "start": "2026-12-17T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": "2011",
-    "name": "Alabama State"
    }
   },
   {

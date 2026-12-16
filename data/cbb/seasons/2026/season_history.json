@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-14T05:42:45-05:00",
+ "generated_at": "2026-12-15T22:30:12-05:00",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -3576,7 +3576,7 @@
     },
     {
      "rank": 3,
-     "team": "NC State",
+     "team": "North Carolina",
      "lineage": [
       {
        "team": "Illinois",
@@ -3605,11 +3605,17 @@
       {
        "team": "NC State",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week7",
        "team_id": "152"
+      },
+      {
+       "team": "North Carolina",
+       "held_from": "week7",
+       "held_until": null,
+       "team_id": "153"
       }
      ],
-     "team_id": "152"
+     "team_id": "153"
     },
     {
      "rank": 4,
@@ -5006,6 +5012,23 @@
    "winner_home_away": "neutral",
    "winner_id": "99",
    "loser_id": "248"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week7",
+   "winner": "North Carolina",
+   "loser": "NC State",
+   "winner_old_rank": null,
+   "loser_old_rank": 3,
+   "winner_new_rank": 3,
+   "loser_new_rank": null,
+   "at": "2026-12-16T00:00Z",
+   "game_id": "401912713",
+   "winner_score": 86,
+   "loser_score": 84,
+   "winner_home_away": "neutral",
+   "winner_id": "153",
+   "loser_id": "152"
   }
  ],
  "team_histories": {
@@ -5996,6 +6019,23 @@
     "winner_home_away": "neutral",
     "winner_id": "152",
     "loser_id": "2633"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "North Carolina",
+    "loser": "NC State",
+    "winner_old_rank": null,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": null,
+    "at": "2026-12-16T00:00Z",
+    "game_id": "401912713",
+    "winner_score": 86,
+    "loser_score": 84,
+    "winner_home_away": "neutral",
+    "winner_id": "153",
+    "loser_id": "152"
    }
   ],
   "Nebraska": [
@@ -6034,6 +6074,25 @@
     "winner_home_away": "home",
     "winner_id": "167",
     "loser_id": "328"
+   }
+  ],
+  "North Carolina": [
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "North Carolina",
+    "loser": "NC State",
+    "winner_old_rank": null,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": null,
+    "at": "2026-12-16T00:00Z",
+    "game_id": "401912713",
+    "winner_score": 86,
+    "loser_score": 84,
+    "winner_home_away": "neutral",
+    "winner_id": "153",
+    "loser_id": "152"
    }
   ],
   "Oklahoma": [
@@ -6698,6 +6757,7 @@
   "NC State": "152",
   "Nebraska": "158",
   "New Mexico": "167",
+  "North Carolina": "153",
   "Oklahoma": "201",
   "Oklahoma State": "197",
   "Rutgers": "164",
