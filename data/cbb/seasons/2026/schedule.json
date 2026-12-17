@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-16T21:39:57-05:00",
- "today": "2026-12-16",
+ "generated_at": "2026-12-17T03:52:17-05:00",
+ "today": "2026-12-17",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -2323,10 +2323,12 @@
      "id": "401919044",
      "start": "2026-12-17T01:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Oral Roberts",
-     "opponent_id": "198"
+     "opponent_id": "198",
+     "score": 79,
+     "opponent_score": 64
     },
     {
      "id": "401919045",
@@ -3668,10 +3670,12 @@
      "id": "401906873",
      "start": "2026-12-17T02:10Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "away",
      "opponent": "Texas",
-     "opponent_id": "251"
+     "opponent_id": "251",
+     "score": 76,
+     "opponent_score": 88
     },
     {
      "id": "401918990",
@@ -3717,6 +3721,15 @@
      "home_away": "away",
      "opponent": "Florida Atlantic",
      "opponent_id": "2226"
+    },
+    {
+     "id": "401927658",
+     "start": "2027-01-15T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Wichita State",
+     "opponent_id": "2724"
     }
    ]
   },
@@ -4815,10 +4828,12 @@
      "id": "401906873",
      "start": "2026-12-17T02:10Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Memphis",
-     "opponent_id": "235"
+     "opponent_id": "235",
+     "score": 88,
+     "opponent_score": 76
     },
     {
      "id": "401906874",
@@ -6380,10 +6395,12 @@
      "id": "401906857",
      "start": "2026-12-17T01:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Morehead State",
-     "opponent_id": "2413"
+     "opponent_id": "2413",
+     "score": 82,
+     "opponent_score": 41
     },
     {
      "id": "401906858",
@@ -6806,6 +6823,15 @@
      "home_away": "home",
      "opponent": "UAB",
      "opponent_id": "5"
+    },
+    {
+     "id": "401927658",
+     "start": "2027-01-15T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Memphis",
+     "opponent_id": "235"
     }
    ]
   },
@@ -9065,10 +9091,12 @@
      "id": "401918953",
      "start": "2026-12-17T02:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Long Island University",
-     "opponent_id": "112358"
+     "opponent_id": "112358",
+     "score": 73,
+     "opponent_score": 57
     },
     {
      "id": "401918954",
