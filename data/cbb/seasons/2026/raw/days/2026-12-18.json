@@ -5,60 +5,68 @@
    "id": "401920755",
    "start": "2026-12-18T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2754",
-    "name": "Youngstown State"
+    "name": "Youngstown State",
+    "score": 127
    },
    "away": {
     "id": "130195",
-    "name": "Penn State-Shenango"
+    "name": "Penn State-Shenango",
+    "score": 56
    }
   },
   {
    "id": "401925825",
    "start": "2026-12-18T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "82",
-    "name": "UIC"
+    "name": "UIC",
+    "score": 63
    },
    "away": {
     "id": "2429",
-    "name": "Charlotte"
+    "name": "Charlotte",
+    "score": 67
    }
   },
   {
    "id": "401928401",
    "start": "2026-12-18T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2029",
-    "name": "Arkansas-Pine Bluff"
+    "name": "Arkansas-Pine Bluff",
+    "score": 109
    },
    "away": {
     "id": "3134",
-    "name": "Champion Christian"
+    "name": "Champion Christian",
+    "score": 56
    }
   },
   {
    "id": "401911235",
    "start": "2026-12-18T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2350",
-    "name": "Loyola Chicago"
+    "name": "Loyola Chicago",
+    "score": 72
    },
    "away": {
     "id": "2226",
-    "name": "Florida Atlantic"
+    "name": "Florida Atlantic",
+    "score": 50
    },
    "note": "Texas Legends Classic"
   },
@@ -66,30 +74,34 @@
    "id": "401911386",
    "start": "2026-12-18T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2127",
-    "name": "Charleston Southern"
+    "name": "Charleston Southern",
+    "score": 102
    },
    "away": {
     "id": "2496",
-    "name": "Piedmont"
+    "name": "Piedmont",
+    "score": 65
    }
   },
   {
    "id": "401911463",
    "start": "2026-12-18T21:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2440",
-    "name": "Nevada"
+    "name": "Nevada",
+    "score": 96
    },
    "away": {
     "id": "36",
-    "name": "Colorado State"
+    "name": "Colorado State",
+    "score": 83
    },
    "note": "Texas Legends Classic"
   },
@@ -97,7 +109,7 @@
    "id": "401921828",
    "start": "2026-12-18T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "238",
@@ -112,7 +124,7 @@
    "id": "401916294",
    "start": "2026-12-18T22:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "84",
@@ -128,7 +140,7 @@
    "id": "401911353",
    "start": "2026-12-18T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "57",
@@ -144,7 +156,7 @@
    "id": "401911399",
    "start": "2026-12-18T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2241",
@@ -159,7 +171,7 @@
    "id": "401911284",
    "start": "2026-12-18T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "315",
@@ -174,7 +186,7 @@
    "id": "401926837",
    "start": "2026-12-18T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2619",
