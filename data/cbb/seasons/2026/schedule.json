@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-17T03:52:17-05:00",
+ "generated_at": "2026-12-17T21:33:25-05:00",
  "today": "2026-12-17",
  "current_week": "week7",
  "weeks": {
@@ -967,7 +967,7 @@
      "id": "401909691",
      "start": "2026-12-18T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Grambling",
      "opponent_id": "2755"
@@ -1770,10 +1770,12 @@
      "id": "401920927",
      "start": "2026-12-18T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Mount St. Mary's",
-     "opponent_id": "116"
+     "opponent_id": "116",
+     "score": 105,
+     "opponent_score": 47
     },
     {
      "id": "401919766",
@@ -2518,7 +2520,7 @@
      "id": "401906812",
      "start": "2026-12-18T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Jackson State",
      "opponent_id": "2296"
@@ -4436,10 +4438,12 @@
      "id": "401920813",
      "start": "2026-12-18T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Holy Cross",
-     "opponent_id": "107"
+     "opponent_id": "107",
+     "score": 86,
+     "opponent_score": 70
     },
     {
      "id": "401920814",
