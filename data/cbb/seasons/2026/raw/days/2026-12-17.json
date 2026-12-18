@@ -124,165 +124,187 @@
    "id": "401909691",
    "start": "2026-12-18T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "150",
-    "name": "Duke"
+    "name": "Duke",
+    "score": 99
    },
    "away": {
     "id": "2755",
-    "name": "Grambling"
+    "name": "Grambling",
+    "score": 64
    }
   },
   {
    "id": "401921163",
    "start": "2026-12-18T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "47",
-    "name": "Howard"
+    "name": "Howard",
+    "score": 82
    },
    "away": {
     "id": "2448",
-    "name": "North Carolina A&T"
+    "name": "North Carolina A&T",
+    "score": 56
    }
   },
   {
    "id": "401928809",
    "start": "2026-12-18T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "155",
-    "name": "North Dakota"
+    "name": "North Dakota",
+    "score": 87
    },
    "away": {
     "id": "2739",
-    "name": "Green Bay"
+    "name": "Green Bay",
+    "score": 80
    }
   },
   {
    "id": "401917944",
    "start": "2026-12-18T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2110",
-    "name": "Central Arkansas"
+    "name": "Central Arkansas",
+    "score": 123
    },
    "away": {
     "id": "3134",
-    "name": "Champion Christian"
+    "name": "Champion Christian",
+    "score": 54
    }
   },
   {
    "id": "401924957",
    "start": "2026-12-18T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2277",
-    "name": "Houston Christian"
+    "name": "Houston Christian",
+    "score": 85
    },
    "away": {
     "id": "2447",
-    "name": "Nicholls"
+    "name": "Nicholls",
+    "score": 61
    }
   },
   {
    "id": "401928792",
    "start": "2026-12-18T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "166",
-    "name": "New Mexico State"
+    "name": "New Mexico State",
+    "score": 115
    },
    "away": {
     "id": null,
-    "name": "Southwest"
+    "name": "Southwest",
+    "score": 55
    }
   },
   {
    "id": "401906812",
    "start": "2026-12-18T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "201",
-    "name": "Oklahoma"
+    "name": "Oklahoma",
+    "score": 100
    },
    "away": {
     "id": "2296",
-    "name": "Jackson State"
+    "name": "Jackson State",
+    "score": 58
    }
   },
   {
    "id": "401911528",
    "start": "2026-12-18T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "302",
-    "name": "UC Davis"
+    "name": "UC Davis",
+    "score": 83
    },
    "away": {
     "id": "304",
-    "name": "Idaho State"
+    "name": "Idaho State",
+    "score": 58
    }
   },
   {
    "id": "401920724",
    "start": "2026-12-18T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "331",
-    "name": "Eastern Washington"
+    "name": "Eastern Washington",
+    "score": 91
    },
    "away": {
     "id": "2548",
-    "name": "Seattle Pacific"
+    "name": "Seattle Pacific",
+    "score": 68
    }
   },
   {
    "id": "401920730",
    "start": "2026-12-18T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2294",
-    "name": "Iowa"
+    "name": "Iowa",
+    "score": 66
    },
    "away": {
     "id": "2065",
-    "name": "Bethune-Cookman"
+    "name": "Bethune-Cookman",
+    "score": 58
    }
   },
   {
    "id": "401921172",
    "start": "2026-12-18T02:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "204",
-    "name": "Oregon State"
+    "name": "Oregon State",
+    "score": 107
    },
    "away": {
     "id": "325",
-    "name": "Cleveland State"
+    "name": "Cleveland State",
+    "score": 76
    }
   }
  ]

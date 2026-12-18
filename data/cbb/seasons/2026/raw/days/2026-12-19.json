@@ -15,7 +15,7 @@
     "id": "183",
     "name": "Syracuse"
    },
-   "note": "Hall of Fame Series - Orlando"
+   "note": "Hall of Fame Series - Boston"
   },
   {
    "id": "401909793",
@@ -46,6 +46,21 @@
    "away": {
     "id": "2385",
     "name": "Mercyhurst"
+   }
+  },
+  {
+   "id": "401919741",
+   "start": "2026-12-19T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "233",
+    "name": "South Dakota"
+   },
+   "away": {
+    "id": "2130",
+    "name": "Chicago State"
    }
   },
   {
@@ -286,21 +301,6 @@
    "away": {
     "id": "338",
     "name": "Kennesaw State"
-   }
-  },
-  {
-   "id": "401919741",
-   "start": "2026-12-19T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "233",
-    "name": "South Dakota"
-   },
-   "away": {
-    "id": "2130",
-    "name": "Chicago State"
    }
   },
   {

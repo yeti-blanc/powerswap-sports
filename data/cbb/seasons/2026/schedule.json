@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-17T21:33:25-05:00",
- "today": "2026-12-17",
+ "generated_at": "2026-12-18T03:45:37-05:00",
+ "today": "2026-12-18",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -967,10 +967,12 @@
      "id": "401909691",
      "start": "2026-12-18T01:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Grambling",
-     "opponent_id": "2755"
+     "opponent_id": "2755",
+     "score": 99,
+     "opponent_score": 64
     },
     {
      "id": "401909692",
@@ -2141,8 +2143,8 @@
     },
     {
      "id": "401929194",
-     "start": "2026-12-21T05:00Z",
-     "time_valid": false,
+     "start": "2026-12-22T01:00Z",
+     "time_valid": true,
      "status": "scheduled",
      "home_away": "neutral",
      "opponent": "Oregon State",
@@ -2520,10 +2522,12 @@
      "id": "401906812",
      "start": "2026-12-18T02:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Jackson State",
-     "opponent_id": "2296"
+     "opponent_id": "2296",
+     "score": 100,
+     "opponent_score": 58
     },
     {
      "id": "401906813",
@@ -2974,6 +2978,15 @@
      "home_away": "home",
      "opponent": "Seton Hall",
      "opponent_id": "2550"
+    },
+    {
+     "id": "401920605",
+     "start": "2027-01-15T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Butler",
+     "opponent_id": "2086"
     }
    ]
   },
@@ -4057,7 +4070,7 @@
      "time_valid": true,
      "status": "scheduled",
      "home_away": "home",
-     "opponent": "Ozarks (AR)",
+     "opponent": "Ozarks (MO)",
      "opponent_id": null
     },
     {
@@ -5292,6 +5305,15 @@
      "home_away": "away",
      "opponent": "Villanova",
      "opponent_id": "222"
+    },
+    {
+     "id": "401920604",
+     "start": "2027-01-16T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Georgetown",
+     "opponent_id": "46"
     }
    ]
   },
