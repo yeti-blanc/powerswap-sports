@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-19T13:48:50-05:00",
+ "generated_at": "2026-12-19T16:48:15-05:00",
  "today": "2026-12-19",
  "current_week": "week7",
  "weeks": {
@@ -1409,9 +1409,9 @@
     },
     {
      "id": "401912714",
-     "start": "2026-12-19T19:30Z",
+     "start": "2026-12-19T19:45Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Kentucky",
      "opponent_id": "96",
@@ -3427,10 +3427,12 @@
      "id": "401909793",
      "start": "2026-12-19T17:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Ohio State",
      "opponent_id": "194",
+     "score": 90,
+     "opponent_score": 82,
      "note": "CBS Sports Classic"
     },
     {
@@ -5460,10 +5462,12 @@
      "id": "401920571",
      "start": "2026-12-19T17:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "away",
      "opponent": "Georgetown",
-     "opponent_id": "46"
+     "opponent_id": "46",
+     "score": 69,
+     "opponent_score": 66
     },
     {
      "id": "401920577",
@@ -6070,7 +6074,7 @@
      "id": "401924862",
      "start": "2026-12-19T21:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Quinnipiac",
      "opponent_id": "2514"
@@ -7284,7 +7288,7 @@
      "id": "401920883",
      "start": "2026-12-19T21:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Jacksonville",
      "opponent_id": "294"
@@ -9496,9 +9500,9 @@
     },
     {
      "id": "401912714",
-     "start": "2026-12-19T19:30Z",
+     "start": "2026-12-19T19:45Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "North Carolina",
      "opponent_id": "153",
@@ -9713,10 +9717,12 @@
      "id": "401918954",
      "start": "2026-12-19T18:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Eastern Michigan",
-     "opponent_id": "2199"
+     "opponent_id": "2199",
+     "score": 61,
+     "opponent_score": 55
     },
     {
      "id": "401918099",
