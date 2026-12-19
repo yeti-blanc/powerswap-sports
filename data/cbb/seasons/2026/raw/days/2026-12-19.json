@@ -804,21 +804,6 @@
    }
   },
   {
-   "id": "401911956",
-   "start": "2026-12-19T21:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "6",
-    "name": "South Alabama"
-   },
-   "away": {
-    "id": "295",
-    "name": "Old Dominion"
-   }
-  },
-  {
    "id": "401920353",
    "start": "2026-12-19T21:30Z",
    "time_valid": true,
@@ -1029,6 +1014,21 @@
     "name": "Colorado"
    },
    "note": "Indy Classic"
+  },
+  {
+   "id": "401911956",
+   "start": "2026-12-19T22:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "6",
+    "name": "South Alabama"
+   },
+   "away": {
+    "id": "295",
+    "name": "Old Dominion"
+   }
   },
   {
    "id": "401925092",
