@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-18T18:39:37-05:00",
+ "generated_at": "2026-12-18T21:39:10-05:00",
  "today": "2026-12-18",
  "current_week": "week7",
  "weeks": {
@@ -3493,7 +3493,7 @@
      "id": "401909804",
      "start": "2026-12-19T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Little Rock",
      "opponent_id": "2031"
@@ -3877,10 +3877,12 @@
      "id": "401921828",
      "start": "2026-12-18T22:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Southern Indiana",
-     "opponent_id": "88"
+     "opponent_id": "88",
+     "score": 93,
+     "opponent_score": 66
     },
     {
      "id": "401921829",
@@ -6809,10 +6811,12 @@
      "id": "401919037",
      "start": "2026-12-19T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "South Carolina State",
-     "opponent_id": "2569"
+     "opponent_id": "2569",
+     "score": 91,
+     "opponent_score": 65
     },
     {
      "id": "401919038",
@@ -8149,10 +8153,12 @@
      "id": "401911353",
      "start": "2026-12-18T23:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Grand Canyon",
      "opponent_id": "2253",
+     "score": 92,
+     "opponent_score": 88,
      "note": "Jacksonville Hoops Showdown"
     },
     {
@@ -8342,7 +8348,7 @@
      "id": "401909780",
      "start": "2026-12-19T02:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Missouri State",
      "opponent_id": "2623",
@@ -8739,10 +8745,12 @@
      "id": "401916294",
      "start": "2026-12-18T22:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Missouri",
      "opponent_id": "142",
+     "score": 92,
+     "opponent_score": 57,
      "note": "Bad Boy Mowers Series"
     },
     {
@@ -9313,7 +9321,7 @@
      "id": "401920419",
      "start": "2026-12-19T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "High Point",
      "opponent_id": "2272"
