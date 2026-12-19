@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-15T22:30:12-05:00",
+ "generated_at": "2026-12-19T03:34:28-05:00",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -4092,7 +4092,7 @@
     },
     {
      "rank": 21,
-     "team": "New Mexico",
+     "team": "UC Irvine",
      "lineage": [
       {
        "team": "USC",
@@ -4109,11 +4109,17 @@
       {
        "team": "New Mexico",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week7",
        "team_id": "167"
+      },
+      {
+       "team": "UC Irvine",
+       "held_from": "week7",
+       "held_until": null,
+       "team_id": "300"
       }
      ],
-     "team_id": "167"
+     "team_id": "300"
     },
     {
      "rank": 22,
@@ -5029,6 +5035,23 @@
    "winner_home_away": "neutral",
    "winner_id": "153",
    "loser_id": "152"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week7",
+   "winner": "UC Irvine",
+   "loser": "New Mexico",
+   "winner_old_rank": null,
+   "loser_old_rank": 21,
+   "winner_new_rank": 21,
+   "loser_new_rank": null,
+   "at": "2026-12-19T03:00Z",
+   "game_id": "401929626",
+   "winner_score": 88,
+   "loser_score": 79,
+   "winner_home_away": "home",
+   "winner_id": "300",
+   "loser_id": "167"
   }
  ],
  "team_histories": {
@@ -6074,6 +6097,23 @@
     "winner_home_away": "home",
     "winner_id": "167",
     "loser_id": "328"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "UC Irvine",
+    "loser": "New Mexico",
+    "winner_old_rank": null,
+    "loser_old_rank": 21,
+    "winner_new_rank": 21,
+    "loser_new_rank": null,
+    "at": "2026-12-19T03:00Z",
+    "game_id": "401929626",
+    "winner_score": 88,
+    "loser_score": 79,
+    "winner_home_away": "home",
+    "winner_id": "300",
+    "loser_id": "167"
    }
   ],
   "North Carolina": [
@@ -6491,6 +6531,25 @@
     "loser_id": "2641"
    }
   ],
+  "UC Irvine": [
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "UC Irvine",
+    "loser": "New Mexico",
+    "winner_old_rank": null,
+    "loser_old_rank": 21,
+    "winner_new_rank": 21,
+    "loser_new_rank": null,
+    "at": "2026-12-19T03:00Z",
+    "game_id": "401929626",
+    "winner_score": 88,
+    "loser_score": 79,
+    "winner_home_away": "home",
+    "winner_id": "300",
+    "loser_id": "167"
+   }
+  ],
   "UCLA": [
    {
     "kind": "swap",
@@ -6769,6 +6828,7 @@
   "Texas": "251",
   "Texas A&M": "245",
   "Texas Tech": "2641",
+  "UC Irvine": "300",
   "UCLA": "26",
   "USC": "30",
   "Utah State": "328",

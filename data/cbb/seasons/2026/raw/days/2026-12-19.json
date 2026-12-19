@@ -606,22 +606,6 @@
    }
   },
   {
-   "id": "401909735",
-   "start": "2026-12-19T20:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "154",
-    "name": "Wake Forest"
-   },
-   "away": {
-    "id": "277",
-    "name": "West Virginia"
-   },
-   "note": "Rocket Money Holiday Hoopfest"
-  },
-  {
    "id": "401918975",
    "start": "2026-12-19T20:30Z",
    "time_valid": true,
@@ -666,6 +650,22 @@
     "id": "2010",
     "name": "Alabama A&M"
    }
+  },
+  {
+   "id": "401909735",
+   "start": "2026-12-19T20:45Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "154",
+    "name": "Wake Forest"
+   },
+   "away": {
+    "id": "277",
+    "name": "West Virginia"
+   },
+   "note": "Rocket Money Holiday Hoopfest"
   },
   {
    "id": "401911826",
@@ -801,6 +801,21 @@
    "away": {
     "id": "324",
     "name": "Coastal Carolina"
+   }
+  },
+  {
+   "id": "401911956",
+   "start": "2026-12-19T21:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "6",
+    "name": "South Alabama"
+   },
+   "away": {
+    "id": "295",
+    "name": "Old Dominion"
    }
   },
   {
@@ -1060,21 +1075,6 @@
     "name": "San Francisco"
    },
    "note": "Texas Legends Classic"
-  },
-  {
-   "id": "401911956",
-   "start": "2026-12-19T23:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "6",
-    "name": "South Alabama"
-   },
-   "away": {
-    "id": "295",
-    "name": "Old Dominion"
-   }
   },
   {
    "id": "401920822",

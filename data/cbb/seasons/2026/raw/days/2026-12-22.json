@@ -2,21 +2,6 @@
  "date": "2026-12-22",
  "games": [
   {
-   "id": "401920725",
-   "start": "2026-12-22T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "331",
-    "name": "Eastern Washington"
-   },
-   "away": {
-    "id": "265",
-    "name": "Washington State"
-   }
-  },
-  {
    "id": "401911387",
    "start": "2026-12-22T17:00Z",
    "time_valid": true,
@@ -587,6 +572,21 @@
    }
   },
   {
+   "id": "401917588",
+   "start": "2026-12-22T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2351",
+    "name": "Loyola Marymount"
+   },
+   "away": {
+    "id": "2751",
+    "name": "Wyoming"
+   }
+  },
+  {
    "id": "401918063",
    "start": "2026-12-22T23:00Z",
    "time_valid": true,
@@ -917,21 +917,6 @@
    }
   },
   {
-   "id": "401926791",
-   "start": "2026-12-23T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "338",
-    "name": "Kennesaw State"
-   },
-   "away": {
-    "id": "2488",
-    "name": "Paine"
-   }
-  },
-  {
    "id": "401928355",
    "start": "2026-12-23T00:00Z",
    "time_valid": true,
@@ -1247,21 +1232,6 @@
    }
   },
   {
-   "id": "401917588",
-   "start": "2026-12-23T03:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2351",
-    "name": "Loyola Marymount"
-   },
-   "away": {
-    "id": "2751",
-    "name": "Wyoming"
-   }
-  },
-  {
    "id": "401920127",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
@@ -1289,6 +1259,21 @@
    "away": {
     "id": "2449",
     "name": "North Dakota State"
+   }
+  },
+  {
+   "id": "401920725",
+   "start": "2026-12-23T03:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": true,
+   "home": {
+    "id": "331",
+    "name": "Eastern Washington"
+   },
+   "away": {
+    "id": "265",
+    "name": "Washington State"
    }
   },
   {
