@@ -5,15 +5,15 @@
    "id": "401909540",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
-    "id": "2507",
-    "name": "Providence"
-   },
-   "away": {
     "id": "183",
     "name": "Syracuse"
+   },
+   "away": {
+    "id": "2507",
+    "name": "Providence"
    },
    "note": "Hall of Fame Series - Boston"
   },
@@ -21,7 +21,7 @@
    "id": "401909793",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "194",
@@ -37,7 +37,7 @@
    "id": "401911268",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "179",
@@ -52,7 +52,7 @@
    "id": "401919741",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "233",
@@ -67,7 +67,7 @@
    "id": "401920571",
    "start": "2026-12-19T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "46",
@@ -82,7 +82,7 @@
    "id": "401911058",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "193",
@@ -97,7 +97,7 @@
    "id": "401911059",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "113",
@@ -112,7 +112,7 @@
    "id": "401911825",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2643",
@@ -127,7 +127,7 @@
    "id": "401916301",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "120",
@@ -142,7 +142,7 @@
    "id": "401920068",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "111",
@@ -157,7 +157,7 @@
    "id": "401921189",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "219",
@@ -172,7 +172,7 @@
    "id": "401922516",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "282",
@@ -187,7 +187,7 @@
    "id": "401927344",
    "start": "2026-12-19T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2169",
@@ -202,7 +202,7 @@
    "id": "401918954",
    "start": "2026-12-19T18:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "97",
