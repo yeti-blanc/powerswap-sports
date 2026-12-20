@@ -1481,7 +1481,7 @@
    "start": "2026-12-20T03:00Z",
    "time_valid": true,
    "status": "final",
-   "neutral": false,
+   "neutral": true,
    "home": {
     "id": "264",
     "name": "Washington",
