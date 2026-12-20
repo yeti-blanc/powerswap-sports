@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-19T19:18:05-05:00",
+ "generated_at": "2026-12-20T00:26:28-05:00",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -3998,7 +3998,7 @@
     },
     {
      "rank": 17,
-     "team": "Villanova",
+     "team": "Creighton",
      "lineage": [
       {
        "team": "Kansas",
@@ -4009,11 +4009,17 @@
       {
        "team": "Villanova",
        "held_from": "week4",
-       "held_until": null,
+       "held_until": "week7",
        "team_id": "222"
+      },
+      {
+       "team": "Creighton",
+       "held_from": "week7",
+       "held_until": null,
+       "team_id": "156"
       }
      ],
-     "team_id": "222"
+     "team_id": "156"
     },
     {
      "rank": 18,
@@ -5081,6 +5087,23 @@
    "winner_home_away": "neutral",
    "winner_id": "96",
    "loser_id": "153"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week7",
+   "winner": "Creighton",
+   "loser": "Villanova",
+   "winner_old_rank": null,
+   "loser_old_rank": 17,
+   "winner_new_rank": 17,
+   "loser_new_rank": null,
+   "at": "2026-12-20T01:00Z",
+   "game_id": "401920572",
+   "winner_score": 86,
+   "loser_score": 77,
+   "winner_home_away": "home",
+   "winner_id": "156",
+   "loser_id": "222"
   }
  ],
  "team_histories": {
@@ -5317,6 +5340,23 @@
     "winner_home_away": "away",
     "winner_id": "158",
     "loser_id": "156"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "Creighton",
+    "loser": "Villanova",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-20T01:00Z",
+    "game_id": "401920572",
+    "winner_score": 86,
+    "loser_score": 77,
+    "winner_home_away": "home",
+    "winner_id": "156",
+    "loser_id": "222"
    }
   ],
   "Dayton": [
@@ -6790,6 +6830,23 @@
     "loser_score": 50,
     "winner_home_away": "home",
     "winner_id": "2305",
+    "loser_id": "222"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week7",
+    "winner": "Creighton",
+    "loser": "Villanova",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-20T01:00Z",
+    "game_id": "401920572",
+    "winner_score": 86,
+    "loser_score": 77,
+    "winner_home_away": "home",
+    "winner_id": "156",
     "loser_id": "222"
    }
   ],

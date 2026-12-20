@@ -1,0 +1,245 @@
+{
+ "date": "2027-01-17",
+ "games": [
+  {
+   "id": "401921926",
+   "start": "2027-01-17T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "194",
+    "name": "Ohio State"
+   },
+   "away": {
+    "id": "213",
+    "name": "Penn State"
+   }
+  },
+  {
+   "id": "401927665",
+   "start": "2027-01-17T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "58",
+    "name": "South Florida"
+   },
+   "away": {
+    "id": "202",
+    "name": "Tulsa"
+   }
+  },
+  {
+   "id": "401919247",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "325",
+    "name": "Cleveland State"
+   },
+   "away": {
+    "id": "2523",
+    "name": "Robert Morris"
+   }
+  },
+  {
+   "id": "401919249",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "94",
+    "name": "Northern Kentucky"
+   },
+   "away": {
+    "id": "2750",
+    "name": "Wright State"
+   }
+  },
+  {
+   "id": "401921925",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "135",
+    "name": "Minnesota"
+   },
+   "away": {
+    "id": "2509",
+    "name": "Purdue"
+   }
+  },
+  {
+   "id": "401924936",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "349",
+    "name": "Army"
+   },
+   "away": {
+    "id": "322",
+    "name": "Lafayette"
+   }
+  },
+  {
+   "id": "401927664",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "218",
+    "name": "Temple"
+   },
+   "away": {
+    "id": "242",
+    "name": "Rice"
+   }
+  },
+  {
+   "id": "401927666",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2636",
+    "name": "UT San Antonio"
+   },
+   "away": {
+    "id": "2655",
+    "name": "Tulane"
+   }
+  },
+  {
+   "id": "401927769",
+   "start": "2027-01-17T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "36",
+    "name": "Colorado State"
+   },
+   "away": {
+    "id": "278",
+    "name": "Fresno State"
+   }
+  },
+  {
+   "id": "401919245",
+   "start": "2027-01-17T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2473",
+    "name": "Oakland"
+   },
+   "away": {
+    "id": "2174",
+    "name": "Detroit Mercy"
+   }
+  },
+  {
+   "id": "401919246",
+   "start": "2027-01-17T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "270",
+    "name": "Milwaukee"
+   },
+   "away": {
+    "id": "2754",
+    "name": "Youngstown State"
+   }
+  },
+  {
+   "id": "401919248",
+   "start": "2027-01-17T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2459",
+    "name": "Northern Illinois"
+   },
+   "away": {
+    "id": "2739",
+    "name": "Green Bay"
+   }
+  },
+  {
+   "id": "401927661",
+   "start": "2027-01-17T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "249",
+    "name": "North Texas"
+   },
+   "away": {
+    "id": "2429",
+    "name": "Charlotte"
+   }
+  },
+  {
+   "id": "401927770",
+   "start": "2027-01-17T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "265",
+    "name": "Washington State"
+   },
+   "away": {
+    "id": "21",
+    "name": "San Diego State"
+   }
+  },
+  {
+   "id": "401927662",
+   "start": "2027-01-17T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "5",
+    "name": "UAB"
+   },
+   "away": {
+    "id": "235",
+    "name": "Memphis"
+   }
+  },
+  {
+   "id": "401927663",
+   "start": "2027-01-17T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2724",
+    "name": "Wichita State"
+   },
+   "away": {
+    "id": "151",
+    "name": "East Carolina"
+   }
+  }
+ ]
+}

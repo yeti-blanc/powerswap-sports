@@ -1083,30 +1083,34 @@
    "id": "401920714",
    "start": "2026-12-19T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "288",
-    "name": "Lipscomb"
+    "name": "Lipscomb",
+    "score": 81
    },
    "away": {
     "id": "2546",
-    "name": "Southeast Missouri State"
+    "name": "Southeast Missouri State",
+    "score": 84
    }
   },
   {
    "id": "401921675",
    "start": "2026-12-19T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "127",
-    "name": "Michigan State"
+    "name": "Michigan State",
+    "score": 76
    },
    "away": {
     "id": "2250",
-    "name": "Gonzaga"
+    "name": "Gonzaga",
+    "score": 74
    },
    "note": "Acrisure Series"
   },
@@ -1131,15 +1135,17 @@
    "id": "401909768",
    "start": "2026-12-19T22:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2509",
-    "name": "Purdue"
+    "name": "Purdue",
+    "score": 77
    },
    "away": {
     "id": "38",
-    "name": "Colorado"
+    "name": "Colorado",
+    "score": 70
    },
    "note": "Indy Classic"
   },
@@ -1164,45 +1170,51 @@
    "id": "401925092",
    "start": "2026-12-19T22:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "292",
-    "name": "UT Rio Grande Valley"
+    "name": "UT Rio Grande Valley",
+    "score": 74
    },
    "away": {
     "id": "2617",
-    "name": "Stephen F. Austin"
+    "name": "Stephen F. Austin",
+    "score": 70
    }
   },
   {
    "id": "401911193",
    "start": "2026-12-19T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2335",
-    "name": "Liberty"
+    "name": "Liberty",
+    "score": 85
    },
    "away": {
     "id": "2168",
-    "name": "Dayton"
+    "name": "Dayton",
+    "score": 81
    }
   },
   {
    "id": "401911215",
    "start": "2026-12-19T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "45",
-    "name": "George Washington"
+    "name": "George Washington",
+    "score": 79
    },
    "away": {
     "id": "2539",
-    "name": "San Francisco"
+    "name": "San Francisco",
+    "score": 75
    },
    "note": "Texas Legends Classic"
   },
@@ -1210,45 +1222,51 @@
    "id": "401920822",
    "start": "2026-12-19T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2837",
-    "name": "East Texas A&M"
+    "name": "East Texas A&M",
+    "score": 79
    },
    "away": {
     "id": "2545",
-    "name": "SE Louisiana"
+    "name": "SE Louisiana",
+    "score": 96
    }
   },
   {
    "id": "401922228",
    "start": "2026-12-19T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "250",
-    "name": "UT Arlington"
+    "name": "UT Arlington",
+    "score": 79
    },
    "away": {
     "id": "2454",
-    "name": "North Florida"
+    "name": "North Florida",
+    "score": 100
    }
   },
   {
    "id": "401909747",
    "start": "2026-12-19T23:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "12",
-    "name": "Arizona"
+    "name": "Arizona",
+    "score": 81
    },
    "away": {
     "id": "8",
-    "name": "Arkansas"
+    "name": "Arkansas",
+    "score": 72
    },
    "note": "Desert Diamond Hall of Fame Series - Phoenix"
   },
@@ -1256,227 +1274,257 @@
    "id": "401920573",
    "start": "2026-12-19T23:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "269",
-    "name": "Marquette"
+    "name": "Marquette",
+    "score": 75
    },
    "away": {
     "id": "2752",
-    "name": "Xavier"
+    "name": "Xavier",
+    "score": 53
    }
   },
   {
    "id": "401918964",
    "start": "2026-12-20T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "145",
-    "name": "Mississippi"
+    "name": "Mississippi",
+    "score": 84
    },
    "away": {
     "id": "152",
-    "name": "NC State"
+    "name": "NC State",
+    "score": 66
    }
   },
   {
    "id": "401921146",
    "start": "2026-12-20T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2210",
-    "name": "Elon"
+    "name": "Elon",
+    "score": 94
    },
    "away": {
     "id": "2410",
-    "name": "Montreat"
+    "name": "Montreat",
+    "score": 56
    }
   },
   {
    "id": "401921761",
    "start": "2026-12-20T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "254",
-    "name": "Utah"
+    "name": "Utah",
+    "score": 68
    },
    "away": {
     "id": "2534",
-    "name": "Sam Houston State"
+    "name": "Sam Houston State",
+    "score": 79
    }
   },
   {
    "id": "401917579",
    "start": "2026-12-20T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2547",
-    "name": "Seattle U"
+    "name": "Seattle U",
+    "score": 78
    },
    "away": {
     "id": "265",
-    "name": "Washington State"
+    "name": "Washington State",
+    "score": 48
    }
   },
   {
    "id": "401917580",
    "start": "2026-12-20T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2501",
-    "name": "Portland"
+    "name": "Portland",
+    "score": 59
    },
    "away": {
     "id": "2751",
-    "name": "Wyoming"
+    "name": "Wyoming",
+    "score": 63
    }
   },
   {
    "id": "401917945",
    "start": "2026-12-20T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "198",
-    "name": "Oral Roberts"
+    "name": "Oral Roberts",
+    "score": 93
    },
    "away": {
     "id": "2110",
-    "name": "Central Arkansas"
+    "name": "Central Arkansas",
+    "score": 96
    }
   },
   {
    "id": "401920572",
    "start": "2026-12-20T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "156",
-    "name": "Creighton"
+    "name": "Creighton",
+    "score": 86
    },
    "away": {
     "id": "222",
-    "name": "Villanova"
+    "name": "Villanova",
+    "score": 77
    }
   },
   {
    "id": "401920466",
    "start": "2026-12-20T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2599",
-    "name": "St. John's"
+    "name": "St. John's",
+    "score": 72
    },
    "away": {
     "id": "305",
-    "name": "DePaul"
+    "name": "DePaul",
+    "score": 61
    }
-  },
-  {
-   "id": "401925870",
-   "start": "2026-12-20T01:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": true,
-   "home": {
-    "id": "202",
-    "name": "Tulsa"
-   },
-   "away": {
-    "id": "328",
-    "name": "Utah State"
-   },
-   "note": "Texas Legends Classic"
   },
   {
    "id": "401917581",
    "start": "2026-12-20T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2351",
-    "name": "Loyola Marymount"
+    "name": "Loyola Marymount",
+    "score": 59
    },
    "away": {
     "id": "2934",
-    "name": "Cal State Bakersfield"
+    "name": "Cal State Bakersfield",
+    "score": 73
    }
   },
   {
    "id": "401918081",
    "start": "2026-12-20T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2132",
-    "name": "Cincinnati"
+    "name": "Cincinnati",
+    "score": 63
    },
    "away": {
     "id": "228",
-    "name": "Clemson"
+    "name": "Clemson",
+    "score": 50
    },
    "note": "Cincinnati Clash"
+  },
+  {
+   "id": "401925870",
+   "start": "2026-12-20T02:00Z",
+   "time_valid": true,
+   "status": "final",
+   "neutral": true,
+   "home": {
+    "id": "202",
+    "name": "Tulsa",
+    "score": 69
+   },
+   "away": {
+    "id": "328",
+    "name": "Utah State",
+    "score": 80
+   },
+   "note": "Texas Legends Classic"
   },
   {
    "id": "401909756",
    "start": "2026-12-20T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "264",
-    "name": "Washington"
+    "name": "Washington",
+    "score": 70
    },
    "away": {
     "id": "239",
-    "name": "Baylor"
+    "name": "Baylor",
+    "score": 79
    }
   },
   {
    "id": "401920302",
    "start": "2026-12-20T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2463",
-    "name": "Cal State Northridge"
+    "name": "Cal State Northridge",
+    "score": 123
    },
    "away": {
     "id": "3167",
-    "name": "La Sierra"
+    "name": "La Sierra",
+    "score": 65
    }
   },
   {
    "id": "401921677",
    "start": "2026-12-20T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "21",
-    "name": "San Diego State"
+    "name": "San Diego State",
+    "score": 70
    },
    "away": {
     "id": "252",
-    "name": "BYU"
+    "name": "BYU",
+    "score": 69
    },
    "note": "Acrisure Series"
   }
