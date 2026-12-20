@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-19T03:34:28-05:00",
+ "generated_at": "2026-12-19T19:18:05-05:00",
  "current_week": "week7",
  "weeks": {
   "week1": {
@@ -3576,7 +3576,7 @@
     },
     {
      "rank": 3,
-     "team": "North Carolina",
+     "team": "Kentucky",
      "lineage": [
       {
        "team": "Illinois",
@@ -3611,11 +3611,17 @@
       {
        "team": "North Carolina",
        "held_from": "week7",
-       "held_until": null,
+       "held_until": "week7",
        "team_id": "153"
+      },
+      {
+       "team": "Kentucky",
+       "held_from": "week7",
+       "held_until": null,
+       "team_id": "96"
       }
      ],
-     "team_id": "153"
+     "team_id": "96"
     },
     {
      "rank": 4,
@@ -3780,7 +3786,7 @@
     },
     {
      "rank": 9,
-     "team": "Kentucky",
+     "team": "North Carolina",
      "lineage": [
       {
        "team": "Virginia",
@@ -3791,11 +3797,17 @@
       {
        "team": "Kentucky",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week7",
        "team_id": "96"
+      },
+      {
+       "team": "North Carolina",
+       "held_from": "week7",
+       "held_until": null,
+       "team_id": "153"
       }
      ],
-     "team_id": "96"
+     "team_id": "153"
     },
     {
      "rank": 10,
@@ -5052,6 +5064,23 @@
    "winner_home_away": "home",
    "winner_id": "300",
    "loser_id": "167"
+  },
+  {
+   "kind": "swap",
+   "week": "week7",
+   "winner": "Kentucky",
+   "loser": "North Carolina",
+   "winner_old_rank": 9,
+   "loser_old_rank": 3,
+   "winner_new_rank": 3,
+   "loser_new_rank": 9,
+   "at": "2026-12-19T19:45Z",
+   "game_id": "401912714",
+   "winner_score": 105,
+   "loser_score": 74,
+   "winner_home_away": "neutral",
+   "winner_id": "96",
+   "loser_id": "153"
   }
  ],
  "team_histories": {
@@ -5703,6 +5732,23 @@
     "winner_home_away": "away",
     "winner_id": "96",
     "loser_id": "258"
+   },
+   {
+    "kind": "swap",
+    "week": "week7",
+    "winner": "Kentucky",
+    "loser": "North Carolina",
+    "winner_old_rank": 9,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": 9,
+    "at": "2026-12-19T19:45Z",
+    "game_id": "401912714",
+    "winner_score": 105,
+    "loser_score": 74,
+    "winner_home_away": "neutral",
+    "winner_id": "96",
+    "loser_id": "153"
    }
   ],
   "LSU": [
@@ -6133,6 +6179,23 @@
     "winner_home_away": "neutral",
     "winner_id": "153",
     "loser_id": "152"
+   },
+   {
+    "kind": "swap",
+    "week": "week7",
+    "winner": "Kentucky",
+    "loser": "North Carolina",
+    "winner_old_rank": 9,
+    "loser_old_rank": 3,
+    "winner_new_rank": 3,
+    "loser_new_rank": 9,
+    "at": "2026-12-19T19:45Z",
+    "game_id": "401912714",
+    "winner_score": 105,
+    "loser_score": 74,
+    "winner_home_away": "neutral",
+    "winner_id": "96",
+    "loser_id": "153"
    }
   ],
   "Oklahoma": [

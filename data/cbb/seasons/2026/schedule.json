@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-19T16:48:15-05:00",
+ "generated_at": "2026-12-19T19:18:05-05:00",
  "today": "2026-12-19",
  "current_week": "week7",
  "weeks": {
@@ -36,13 +36,13 @@
  "ranked_ids": [
   "99",
   "251",
-  "153",
+  "96",
   "333",
   "2550",
   "356",
   "201",
   "127",
-  "96",
+  "153",
   "150",
   "245",
   "84",
@@ -194,7 +194,7 @@
      "id": "401909747",
      "start": "2026-12-19T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Arkansas",
      "opponent_id": "8",
@@ -394,7 +394,7 @@
      "id": "401921675",
      "start": "2026-12-19T22:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Gonzaga",
      "opponent_id": "2250",
@@ -801,7 +801,7 @@
      "id": "401918964",
      "start": "2026-12-20T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "NC State",
      "opponent_id": "152"
@@ -1219,7 +1219,7 @@
      "id": "401918964",
      "start": "2026-12-20T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Mississippi",
      "opponent_id": "145"
@@ -1411,10 +1411,12 @@
      "id": "401912714",
      "start": "2026-12-19T19:45Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Kentucky",
      "opponent_id": "96",
+     "score": 74,
+     "opponent_score": 105,
      "note": "CBS Sports Classic"
     },
     {
@@ -2837,7 +2839,7 @@
      "id": "401911193",
      "start": "2026-12-19T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Liberty",
      "opponent_id": "2335"
@@ -3242,7 +3244,7 @@
      "id": "401921675",
      "start": "2026-12-19T22:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Michigan State",
      "opponent_id": "127",
@@ -6074,10 +6076,12 @@
      "id": "401924862",
      "start": "2026-12-19T21:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Quinnipiac",
-     "opponent_id": "2514"
+     "opponent_id": "2514",
+     "score": 114,
+     "opponent_score": 46
     },
     {
      "id": "401926139",
@@ -6482,10 +6486,12 @@
      "id": "401919053",
      "start": "2026-12-19T22:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Holy Cross",
-     "opponent_id": "107"
+     "opponent_id": "107",
+     "score": 90,
+     "opponent_score": 67
     },
     {
      "id": "401919054",
@@ -7288,10 +7294,12 @@
      "id": "401920883",
      "start": "2026-12-19T21:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Jacksonville",
-     "opponent_id": "294"
+     "opponent_id": "294",
+     "score": 97,
+     "opponent_score": 52
     },
     {
      "id": "401926775",
@@ -9095,7 +9103,7 @@
      "id": "401909747",
      "start": "2026-12-19T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "neutral",
      "opponent": "Arizona",
      "opponent_id": "12",
@@ -9502,10 +9510,12 @@
      "id": "401912714",
      "start": "2026-12-19T19:45Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "North Carolina",
      "opponent_id": "153",
+     "score": 105,
+     "opponent_score": 74,
      "note": "CBS Sports Classic"
     },
     {
