@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-20T14:51:29-05:00",
+ "generated_at": "2026-12-20T17:58:44-05:00",
  "today": "2026-12-20",
  "current_week": "week7",
  "weeks": {
@@ -49,7 +49,7 @@
   "12",
   "158",
   "248",
-  "41",
+  "258",
   "156",
   "238",
   "57",
@@ -1858,7 +1858,7 @@
      "id": "401919766",
      "start": "2026-12-20T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Fairleigh Dickinson",
      "opponent_id": "161"
@@ -2444,10 +2444,12 @@
      "id": "401919045",
      "start": "2026-12-20T18:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Northwestern",
      "opponent_id": "77",
+     "score": 96,
+     "opponent_score": 71,
      "note": "Tulsa Hoops Showdown"
     },
     {
@@ -4878,10 +4880,12 @@
      "id": "401909703",
      "start": "2026-12-20T18:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Florida State",
      "opponent_id": "52",
+     "score": 81,
+     "opponent_score": 70,
      "note": "Jacksonville Hoops Showdown"
     },
     {
@@ -5710,10 +5714,12 @@
      "id": "401920433",
      "start": "2026-12-20T20:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Connecticut",
-     "opponent_id": "41"
+     "opponent_id": "41",
+     "score": 70,
+     "opponent_score": 59
     },
     {
      "id": "401918095",
@@ -6735,7 +6741,7 @@
      "id": "401906858",
      "start": "2026-12-20T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Marist",
      "opponent_id": "2368"
@@ -8330,10 +8336,12 @@
      "id": "401920433",
      "start": "2026-12-20T20:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Virginia",
-     "opponent_id": "258"
+     "opponent_id": "258",
+     "score": 59,
+     "opponent_score": 70
     },
     {
      "id": "401920578",
@@ -8543,10 +8551,12 @@
      "id": "401909703",
      "start": "2026-12-20T18:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Houston",
      "opponent_id": "248",
+     "score": 70,
+     "opponent_score": 81,
      "note": "Jacksonville Hoops Showdown"
     },
     {
