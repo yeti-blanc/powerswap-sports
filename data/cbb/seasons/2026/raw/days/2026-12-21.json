@@ -5,22 +5,24 @@
    "id": "401911060",
    "start": "2026-12-21T16:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "113",
-    "name": "Massachusetts"
+    "name": "Massachusetts",
+    "score": 105
    },
    "away": {
     "id": "2660",
-    "name": "Massachusetts-Boston"
+    "name": "Massachusetts-Boston",
+    "score": 51
    }
   },
   {
    "id": "401924996",
    "start": "2026-12-21T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2916",
@@ -35,7 +37,7 @@
    "id": "401925715",
    "start": "2026-12-21T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2737",
@@ -50,7 +52,7 @@
    "id": "401926185",
    "start": "2026-12-21T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2430",
@@ -716,12 +718,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "2437",
-    "name": "Omaha"
-   },
-   "away": {
     "id": "47",
     "name": "Howard"
+   },
+   "away": {
+    "id": "2437",
+    "name": "Omaha"
    },
    "note": "Sun Bowl Invitational - Consolation"
   },
