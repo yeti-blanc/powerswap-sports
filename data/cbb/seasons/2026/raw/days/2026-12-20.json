@@ -535,30 +535,34 @@
    "id": "401917582",
    "start": "2026-12-21T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "9",
-    "name": "Arizona State"
+    "name": "Arizona State",
+    "score": 78
    },
    "away": {
     "id": "301",
-    "name": "San Diego"
+    "name": "San Diego",
+    "score": 59
    }
   },
   {
    "id": "401929397",
    "start": "2026-12-21T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2437",
-    "name": "Omaha"
+    "name": "Omaha",
+    "score": 56
    },
    "away": {
     "id": "2309",
-    "name": "Kent State"
+    "name": "Kent State",
+    "score": 63
    },
    "note": "Sun Bowl Invitational"
   },
@@ -566,46 +570,52 @@
    "id": "401913533",
    "start": "2026-12-21T00:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "142",
-    "name": "Missouri"
+    "name": "Missouri",
+    "score": 91
    },
    "away": {
     "id": "356",
-    "name": "Illinois"
+    "name": "Illinois",
+    "score": 103
    }
   },
   {
    "id": "401911236",
    "start": "2026-12-21T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2350",
-    "name": "Loyola Chicago"
+    "name": "Loyola Chicago",
+    "score": 86
    },
    "away": {
     "id": "2440",
-    "name": "Nevada"
+    "name": "Nevada",
+    "score": 89
    },
    "note": "Texas Legends Classic"
   },
   {
    "id": "401930158",
-   "start": "2026-12-21T02:00Z",
+   "start": "2026-12-21T02:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2638",
-    "name": "UTEP"
+    "name": "UTEP",
+    "score": 80
    },
    "away": {
     "id": "47",
-    "name": "Howard"
+    "name": "Howard",
+    "score": 67
    },
    "note": "Sun Bowl Invitational"
   },
@@ -613,15 +623,17 @@
    "id": "401929008",
    "start": "2026-12-21T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "62",
-    "name": "Hawaii"
+    "name": "Hawaii",
+    "score": 70
    },
    "away": {
     "id": "300",
-    "name": "UC Irvine"
+    "name": "UC Irvine",
+    "score": 72
    }
   }
  ]

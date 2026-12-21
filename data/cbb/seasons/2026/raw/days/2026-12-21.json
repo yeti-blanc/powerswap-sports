@@ -716,12 +716,12 @@
    "status": "scheduled",
    "neutral": true,
    "home": {
-    "id": "cbbd-1543",
-    "name": "TBD"
+    "id": "2437",
+    "name": "Omaha"
    },
    "away": {
-    "id": "cbbd-1543",
-    "name": "TBD"
+    "id": "47",
+    "name": "Howard"
    },
    "note": "Sun Bowl Invitational - Consolation"
   },
@@ -970,14 +970,14 @@
    "start": "2026-12-22T02:00Z",
    "time_valid": true,
    "status": "scheduled",
-   "neutral": true,
+   "neutral": false,
    "home": {
-    "id": "cbbd-1543",
-    "name": "TBD"
+    "id": "2638",
+    "name": "UTEP"
    },
    "away": {
-    "id": "cbbd-1543",
-    "name": "TBD"
+    "id": "2309",
+    "name": "Kent State"
    },
    "note": "Sun Bowl Invitational - Championship"
   }

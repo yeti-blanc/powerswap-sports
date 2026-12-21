@@ -1,8 +1,8 @@
 {
  "season": 2026,
- "generated_at": "2026-12-20T20:52:13-05:00",
- "today": "2026-12-20",
- "current_week": "week7",
+ "generated_at": "2026-12-21T03:09:44-05:00",
+ "today": "2026-12-21",
+ "current_week": "week8",
  "weeks": {
   "week1": {
    "start": "2026-11-01",
@@ -31,6 +31,10 @@
   "week7": {
    "start": "2026-12-14",
    "end": "2026-12-20"
+  },
+  "week8": {
+   "start": "2026-12-21",
+   "end": "2026-12-27"
   }
  },
  "ranked_ids": [
@@ -7548,10 +7552,12 @@
      "id": "401929008",
      "start": "2026-12-21T03:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Hawaii",
-     "opponent_id": "62"
+     "opponent_id": "62",
+     "score": 72,
+     "opponent_score": 70
     },
     {
      "id": "401929183",
@@ -8149,10 +8155,12 @@
      "id": "401913533",
      "start": "2026-12-21T00:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Missouri",
-     "opponent_id": "142"
+     "opponent_id": "142",
+     "score": 103,
+     "opponent_score": 91
     },
     {
      "id": "401913534",
