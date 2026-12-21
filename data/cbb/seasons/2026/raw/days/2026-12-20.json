@@ -381,60 +381,68 @@
    "id": "401906858",
    "start": "2026-12-20T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2633",
-    "name": "Tennessee"
+    "name": "Tennessee",
+    "score": 62
    },
    "away": {
     "id": "2368",
-    "name": "Marist"
+    "name": "Marist",
+    "score": 33
    }
   },
   {
    "id": "401919766",
    "start": "2026-12-20T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "158",
-    "name": "Nebraska"
+    "name": "Nebraska",
+    "score": 99
    },
    "away": {
     "id": "161",
-    "name": "Fairleigh Dickinson"
+    "name": "Fairleigh Dickinson",
+    "score": 57
    }
   },
   {
    "id": "401920360",
    "start": "2026-12-20T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "108",
-    "name": "Harvard"
+    "name": "Harvard",
+    "score": 58
    },
    "away": {
     "id": "94",
-    "name": "Northern Kentucky"
+    "name": "Northern Kentucky",
+    "score": 66
    }
   },
   {
    "id": "401925835",
    "start": "2026-12-20T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "249",
-    "name": "North Texas"
+    "name": "North Texas",
+    "score": 62
    },
    "away": {
     "id": "2065",
-    "name": "Bethune-Cookman"
+    "name": "Bethune-Cookman",
+    "score": 66
    }
   },
   {
@@ -458,45 +466,51 @@
    "id": "401925920",
    "start": "2026-12-20T21:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2483",
-    "name": "Oregon"
+    "name": "Oregon",
+    "score": 86
    },
    "away": {
     "id": "2502",
-    "name": "Portland State"
+    "name": "Portland State",
+    "score": 76
    }
   },
   {
    "id": "401920163",
    "start": "2026-12-20T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2239",
-    "name": "Cal State Fullerton"
+    "name": "Cal State Fullerton",
+    "score": 96
    },
    "away": {
     "id": "3101",
-    "name": "Utah Tech"
+    "name": "Utah Tech",
+    "score": 74
    }
   },
   {
    "id": "401923266",
    "start": "2026-12-20T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "36",
-    "name": "Colorado State"
+    "name": "Colorado State",
+    "score": 96
    },
    "away": {
     "id": "2226",
-    "name": "Florida Atlantic"
+    "name": "Florida Atlantic",
+    "score": 74
    },
    "note": "Texas Legends Classic"
   },
@@ -504,22 +518,24 @@
    "id": "401925884",
    "start": "2026-12-20T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "147",
-    "name": "Montana State"
+    "name": "Montana State",
+    "score": 82
    },
    "away": {
     "id": "155",
-    "name": "North Dakota"
+    "name": "North Dakota",
+    "score": 55
    }
   },
   {
    "id": "401917582",
    "start": "2026-12-21T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "9",
@@ -534,15 +550,15 @@
    "id": "401929397",
    "start": "2026-12-21T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
-    "id": "2309",
-    "name": "Kent State"
-   },
-   "away": {
     "id": "2437",
     "name": "Omaha"
+   },
+   "away": {
+    "id": "2309",
+    "name": "Kent State"
    },
    "note": "Sun Bowl Invitational"
   },
@@ -550,7 +566,7 @@
    "id": "401913533",
    "start": "2026-12-21T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "142",
@@ -565,7 +581,7 @@
    "id": "401911236",
    "start": "2026-12-21T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "2350",
