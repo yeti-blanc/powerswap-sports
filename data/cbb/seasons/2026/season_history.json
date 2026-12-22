@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-21T03:09:44-05:00",
+ "generated_at": "2026-12-22T00:12:28-05:00",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -4379,7 +4379,7 @@
     },
     {
      "rank": 4,
-     "team": "Alabama",
+     "team": "Iowa",
      "lineage": [
       {
        "team": "Connecticut",
@@ -4402,11 +4402,17 @@
       {
        "team": "Alabama",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week8",
        "team_id": "333"
+      },
+      {
+       "team": "Iowa",
+       "held_from": "week8",
+       "held_until": null,
+       "team_id": "2294"
       }
      ],
-     "team_id": "333"
+     "team_id": "2294"
     },
     {
      "rank": 5,
@@ -5881,6 +5887,23 @@
    "winner_home_away": "neutral",
    "winner_id": "258",
    "loser_id": "41"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week8",
+   "winner": "Iowa",
+   "loser": "Alabama",
+   "winner_old_rank": null,
+   "loser_old_rank": 4,
+   "winner_new_rank": 4,
+   "loser_new_rank": null,
+   "at": "2026-12-22T00:00Z",
+   "game_id": "401906767",
+   "winner_score": 76,
+   "loser_score": 69,
+   "winner_home_away": "neutral",
+   "winner_id": "2294",
+   "loser_id": "333"
   }
  ],
  "team_histories": {
@@ -5918,6 +5941,23 @@
     "winner_home_away": "neutral",
     "winner_id": "333",
     "loser_id": "2599"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "Iowa",
+    "loser": "Alabama",
+    "winner_old_rank": null,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": null,
+    "at": "2026-12-22T00:00Z",
+    "game_id": "401906767",
+    "winner_score": 76,
+    "loser_score": 69,
+    "winner_home_away": "neutral",
+    "winner_id": "2294",
+    "loser_id": "333"
    }
   ],
   "Arizona": [
@@ -6456,6 +6496,25 @@
     "winner_home_away": "neutral",
     "winner_id": "84",
     "loser_id": "8"
+   }
+  ],
+  "Iowa": [
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "Iowa",
+    "loser": "Alabama",
+    "winner_old_rank": null,
+    "loser_old_rank": 4,
+    "winner_new_rank": 4,
+    "loser_new_rank": null,
+    "at": "2026-12-22T00:00Z",
+    "game_id": "401906767",
+    "winner_score": 76,
+    "loser_score": 69,
+    "winner_home_away": "neutral",
+    "winner_id": "2294",
+    "loser_id": "333"
    }
   ],
   "Iowa State": [
@@ -7733,6 +7792,7 @@
   "Houston": "248",
   "Illinois": "356",
   "Indiana": "84",
+  "Iowa": "2294",
   "Iowa State": "66",
   "Kansas": "2305",
   "Kansas State": "2306",

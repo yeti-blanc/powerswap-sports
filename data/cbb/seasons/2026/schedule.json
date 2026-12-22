@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-21T18:56:15-05:00",
- "today": "2026-12-21",
+ "generated_at": "2026-12-22T00:12:28-05:00",
+ "today": "2026-12-22",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -41,7 +41,7 @@
   "99",
   "251",
   "96",
-  "333",
+  "2294",
   "2550",
   "356",
   "201",
@@ -210,10 +210,12 @@
      "id": "401909748",
      "start": "2026-12-22T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Northern Illinois",
-     "opponent_id": "2459"
+     "opponent_id": "2459",
+     "score": 91,
+     "opponent_score": 60
     },
     {
      "id": "401909749",
@@ -676,6 +678,15 @@
      "home_away": "away",
      "opponent": "Indiana",
      "opponent_id": "84"
+    },
+    {
+     "id": "401921929",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Oregon",
+     "opponent_id": "2483"
     }
    ]
   },
@@ -1026,10 +1037,12 @@
      "id": "401909692",
      "start": "2026-12-22T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Texas Tech",
-     "opponent_id": "2641"
+     "opponent_id": "2641",
+     "score": 68,
+     "opponent_score": 48
     },
     {
      "id": "401918098",
@@ -1291,6 +1304,15 @@
      "home_away": "home",
      "opponent": "SMU",
      "opponent_id": "2567"
+    },
+    {
+     "id": "401918143",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Georgia Tech",
+     "opponent_id": "59"
     }
    ]
   },
@@ -1437,10 +1459,12 @@
      "id": "401913103",
      "start": "2026-12-22T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "The Citadel",
-     "opponent_id": "2643"
+     "opponent_id": "2643",
+     "score": 85,
+     "opponent_score": 54
     },
     {
      "id": "401918096",
@@ -1495,6 +1519,15 @@
      "home_away": "home",
      "opponent": "Stanford",
      "opponent_id": "24"
+    },
+    {
+     "id": "401918144",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Virginia",
+     "opponent_id": "258"
     }
    ]
   },
@@ -1924,6 +1957,15 @@
      "home_away": "home",
      "opponent": "Iowa",
      "opponent_id": "2294"
+    },
+    {
+     "id": "401921927",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Illinois",
+     "opponent_id": "356"
     }
    ]
   },
@@ -2119,6 +2161,15 @@
      "home_away": "away",
      "opponent": "Northwestern",
      "opponent_id": "77"
+    },
+    {
+     "id": "401921928",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Maryland",
+     "opponent_id": "120"
     }
    ]
   },
@@ -2250,10 +2301,12 @@
      "id": "401929194",
      "start": "2026-12-22T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Oregon State",
-     "opponent_id": "204"
+     "opponent_id": "204",
+     "score": 83,
+     "opponent_score": 79
     },
     {
      "id": "401929173",
@@ -2716,6 +2769,15 @@
      "home_away": "away",
      "opponent": "Texas",
      "opponent_id": "251"
+    },
+    {
+     "id": "401902347",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Missouri",
+     "opponent_id": "142"
     }
    ]
   },
@@ -3134,6 +3196,15 @@
      "home_away": "away",
      "opponent": "Butler",
      "opponent_id": "2086"
+    },
+    {
+     "id": "401920611",
+     "start": "2027-01-19T23:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Xavier",
+     "opponent_id": "2752"
     }
    ]
   },
@@ -3322,6 +3393,210 @@
      "home_away": "home",
      "opponent": "Boise State",
      "opponent_id": "68"
+    }
+   ]
+  },
+  "2294": {
+   "name": "Iowa",
+   "games": [
+    {
+     "id": "401920702",
+     "start": "2026-11-04T01:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Lipscomb",
+     "opponent_id": "288",
+     "score": 76,
+     "opponent_score": 54
+    },
+    {
+     "id": "401920726",
+     "start": "2026-11-07T01:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Eastern Illinois",
+     "opponent_id": "2197",
+     "score": 91,
+     "opponent_score": 47
+    },
+    {
+     "id": "401920378",
+     "start": "2026-11-11T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Virginia Tech",
+     "opponent_id": "259",
+     "score": 88,
+     "opponent_score": 93,
+     "note": "Bad Boy Mowers Series"
+    },
+    {
+     "id": "401909493",
+     "start": "2026-11-15T20:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Creighton",
+     "opponent_id": "156",
+     "score": 69,
+     "opponent_score": 70
+    },
+    {
+     "id": "401909545",
+     "start": "2026-11-21T00:30Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Xavier",
+     "opponent_id": "2752",
+     "score": 83,
+     "opponent_score": 65
+    },
+    {
+     "id": "401920727",
+     "start": "2026-11-25T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "UMBC",
+     "opponent_id": "2378",
+     "score": 87,
+     "opponent_score": 48
+    },
+    {
+     "id": "401920728",
+     "start": "2026-11-28T19:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Prairie View A&M",
+     "opponent_id": "2504",
+     "score": 88,
+     "opponent_score": 47
+    },
+    {
+     "id": "401921874",
+     "start": "2026-12-02T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "away",
+     "opponent": "Purdue",
+     "opponent_id": "2509",
+     "score": 67,
+     "opponent_score": 66
+    },
+    {
+     "id": "401921882",
+     "start": "2026-12-08T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Indiana",
+     "opponent_id": "84",
+     "score": 71,
+     "opponent_score": 91
+    },
+    {
+     "id": "401909778",
+     "start": "2026-12-11T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Iowa State",
+     "opponent_id": "66",
+     "score": 61,
+     "opponent_score": 73
+    },
+    {
+     "id": "401920729",
+     "start": "2026-12-13T23:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Western Illinois",
+     "opponent_id": "2710",
+     "score": 76,
+     "opponent_score": 49
+    },
+    {
+     "id": "401920730",
+     "start": "2026-12-18T02:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "home",
+     "opponent": "Bethune-Cookman",
+     "opponent_id": "2065",
+     "score": 66,
+     "opponent_score": 58
+    },
+    {
+     "id": "401906767",
+     "start": "2026-12-22T00:00Z",
+     "time_valid": true,
+     "status": "final",
+     "home_away": "neutral",
+     "opponent": "Alabama",
+     "opponent_id": "333",
+     "score": 76,
+     "opponent_score": 69,
+     "note": "Bad Boy Mowers Series"
+    },
+    {
+     "id": "401920731",
+     "start": "2026-12-30T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "South Dakota",
+     "opponent_id": "233"
+    },
+    {
+     "id": "401921893",
+     "start": "2027-01-02T17:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Ohio State",
+     "opponent_id": "194"
+    },
+    {
+     "id": "401921837",
+     "start": "2027-01-07T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Wisconsin",
+     "opponent_id": "275"
+    },
+    {
+     "id": "401921910",
+     "start": "2027-01-09T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Maryland",
+     "opponent_id": "120"
+    },
+    {
+     "id": "401921916",
+     "start": "2027-01-13T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Rutgers",
+     "opponent_id": "164"
+    },
+    {
+     "id": "401921922",
+     "start": "2027-01-17T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Nebraska",
+     "opponent_id": "158"
     }
    ]
   },
@@ -3527,6 +3802,15 @@
      "home_away": "home",
      "opponent": "Central Florida",
      "opponent_id": "2116"
+    },
+    {
+     "id": "401922811",
+     "start": "2027-01-20T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Cincinnati",
+     "opponent_id": "2132"
     }
    ]
   },
@@ -3673,10 +3957,12 @@
      "id": "401909805",
      "start": "2026-12-22T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Lindenwood",
-     "opponent_id": "2815"
+     "opponent_id": "2815",
+     "score": 89,
+     "opponent_score": 62
     },
     {
      "id": "401909806",
@@ -3731,6 +4017,15 @@
      "home_away": "home",
      "opponent": "TCU",
      "opponent_id": "2628"
+    },
+    {
+     "id": "401922812",
+     "start": "2027-01-20T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Arizona State",
+     "opponent_id": "9"
     }
    ]
   },
@@ -4077,10 +4372,12 @@
      "id": "401921829",
      "start": "2026-12-21T22:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Milwaukee",
-     "opponent_id": "270"
+     "opponent_id": "270",
+     "score": 93,
+     "opponent_score": 62
     },
     {
      "id": "401921830",
@@ -4135,6 +4432,15 @@
      "home_away": "away",
      "opponent": "Kentucky",
      "opponent_id": "96"
+    },
+    {
+     "id": "401902344",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Auburn",
+     "opponent_id": "2"
     }
    ]
   },
@@ -4330,6 +4636,15 @@
      "home_away": "home",
      "opponent": "Oklahoma State",
      "opponent_id": "197"
+    },
+    {
+     "id": "401922809",
+     "start": "2027-01-20T02:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "TCU",
+     "opponent_id": "2628"
     }
    ]
   },
@@ -4540,6 +4855,15 @@
      "home_away": "home",
      "opponent": "Virginia",
      "opponent_id": "258"
+    },
+    {
+     "id": "401918142",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Louisville",
+     "opponent_id": "97"
     }
    ]
   },
@@ -4955,6 +5279,15 @@
      "home_away": "away",
      "opponent": "Colorado",
      "opponent_id": "38"
+    },
+    {
+     "id": "401922813",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Texas Tech",
+     "opponent_id": "2641"
     }
    ]
   },
@@ -5102,10 +5435,12 @@
      "id": "401906874",
      "start": "2026-12-22T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Prairie View A&M",
-     "opponent_id": "2504"
+     "opponent_id": "2504",
+     "score": 117,
+     "opponent_score": 55
     },
     {
      "id": "401906875",
@@ -5160,6 +5495,15 @@
      "home_away": "home",
      "opponent": "Oklahoma",
      "opponent_id": "201"
+    },
+    {
+     "id": "401902343",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "LSU",
+     "opponent_id": "99"
     }
    ]
   },
@@ -5788,6 +6132,15 @@
      "home_away": "away",
      "opponent": "Miami",
      "opponent_id": "2390"
+    },
+    {
+     "id": "401918144",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "North Carolina",
+     "opponent_id": "153"
     }
    ]
   },
@@ -5995,6 +6348,15 @@
      "home_away": "away",
      "opponent": "Creighton",
      "opponent_id": "156"
+    },
+    {
+     "id": "401920610",
+     "start": "2027-01-20T00:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "DePaul",
+     "opponent_id": "305"
     }
    ]
   },
@@ -6189,6 +6551,15 @@
      "home_away": "home",
      "opponent": "Washington",
      "opponent_id": "264"
+    },
+    {
+     "id": "401921861",
+     "start": "2027-01-20T03:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Wisconsin",
+     "opponent_id": "275"
     }
    ]
   },
@@ -6608,6 +6979,15 @@
      "home_away": "away",
      "opponent": "Kansas State",
      "opponent_id": "2306"
+    },
+    {
+     "id": "401922809",
+     "start": "2027-01-20T02:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Baylor",
+     "opponent_id": "239"
     }
    ]
   },
@@ -6950,10 +7330,12 @@
      "id": "401909692",
      "start": "2026-12-22T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Duke",
-     "opponent_id": "150"
+     "opponent_id": "150",
+     "score": 48,
+     "opponent_score": 68
     },
     {
      "id": "401921138",
@@ -7008,6 +7390,15 @@
      "home_away": "home",
      "opponent": "Iowa State",
      "opponent_id": "66"
+    },
+    {
+     "id": "401922813",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Houston",
+     "opponent_id": "248"
     }
    ]
   },
@@ -7163,10 +7554,12 @@
      "id": "401919038",
      "start": "2026-12-22T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Jacksonville State",
-     "opponent_id": "55"
+     "opponent_id": "55",
+     "score": 79,
+     "opponent_score": 80
     },
     {
      "id": "401927753",
@@ -7774,10 +8167,12 @@
      "id": "401911216",
      "start": "2026-12-21T23:30Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "George Washington",
      "opponent_id": "45",
+     "score": 66,
+     "opponent_score": 78,
      "note": "Texas Legends Classic"
     },
     {
@@ -7972,10 +8367,12 @@
      "id": "401906767",
      "start": "2026-12-22T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Iowa",
      "opponent_id": "2294",
+     "score": 69,
+     "opponent_score": 76,
      "note": "Bad Boy Mowers Series"
     },
     {
@@ -8223,6 +8620,15 @@
      "home_away": "away",
      "opponent": "Maryland",
      "opponent_id": "120"
+    },
+    {
+     "id": "401921927",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Nebraska",
+     "opponent_id": "158"
     }
    ]
   },
@@ -8781,10 +9187,12 @@
      "id": "401906777",
      "start": "2026-12-22T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Florida A&M",
-     "opponent_id": "50"
+     "opponent_id": "50",
+     "score": 109,
+     "opponent_score": 48
     },
     {
      "id": "401906778",
@@ -8985,10 +9393,12 @@
      "id": "401909781",
      "start": "2026-12-21T23:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Northern Arizona",
-     "opponent_id": "2464"
+     "opponent_id": "2464",
+     "score": 75,
+     "opponent_score": 52
     },
     {
      "id": "401909782",
@@ -9247,6 +9657,15 @@
      "home_away": "away",
      "opponent": "Tennessee",
      "opponent_id": "2633"
+    },
+    {
+     "id": "401902345",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Georgia",
+     "opponent_id": "61"
     }
    ]
   },
@@ -9863,6 +10282,15 @@
      "home_away": "away",
      "opponent": "Syracuse",
      "opponent_id": "183"
+    },
+    {
+     "id": "401918142",
+     "start": "2027-01-20T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Miami",
+     "opponent_id": "2390"
     }
    ]
   },
@@ -10068,6 +10496,15 @@
      "home_away": "away",
      "opponent": "Texas A&M",
      "opponent_id": "245"
+    },
+    {
+     "id": "401902343",
+     "start": "2027-01-20T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Texas",
+     "opponent_id": "251"
     }
    ]
   }
