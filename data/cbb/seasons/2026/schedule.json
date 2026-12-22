@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-22T00:12:28-05:00",
+ "generated_at": "2026-12-22T14:38:46-05:00",
  "today": "2026-12-22",
  "current_week": "week8",
  "weeks": {
@@ -1255,7 +1255,7 @@
      "id": "401918965",
      "start": "2026-12-22T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Alabama A&M",
      "opponent_id": "2010"
@@ -10017,7 +10017,7 @@
      "id": "401921807",
      "start": "2026-12-22T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Sacred Heart",
      "opponent_id": "2529"

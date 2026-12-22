@@ -5,67 +5,75 @@
    "id": "401911387",
    "start": "2026-12-22T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "85",
-    "name": "IU Indianapolis"
+    "name": "IU Indianapolis",
+    "score": 98
    },
    "away": {
     "id": "2127",
-    "name": "Charleston Southern"
+    "name": "Charleston Southern",
+    "score": 78
    }
   },
   {
    "id": "401918460",
    "start": "2026-12-22T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2729",
-    "name": "William & Mary"
+    "name": "William & Mary",
+    "score": 88
    },
    "away": {
     "id": "324",
-    "name": "Coastal Carolina"
+    "name": "Coastal Carolina",
+    "score": 80
    }
   },
   {
    "id": "401919013",
    "start": "2026-12-22T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "2655",
-    "name": "Tulane"
+    "name": "Tulane",
+    "score": 88
    },
    "away": {
     "id": "98",
-    "name": "Western Kentucky"
+    "name": "Western Kentucky",
+    "score": 93
    }
   },
   {
    "id": "401926156",
    "start": "2026-12-22T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2546",
-    "name": "Southeast Missouri State"
+    "name": "Southeast Missouri State",
+    "score": 87
    },
    "away": {
     "id": null,
-    "name": "Saint Mary of the Woods"
+    "name": "Saint Mary of the Woods",
+    "score": 65
    }
   },
   {
    "id": "401918965",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "152",
@@ -80,7 +88,7 @@
    "id": "401921759",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2116",
@@ -95,7 +103,7 @@
    "id": "401921807",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "96",
@@ -110,7 +118,7 @@
    "id": "401923314",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "160",
@@ -125,7 +133,7 @@
    "id": "401929451",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2247",
@@ -140,7 +148,7 @@
    "id": "401929453",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "295",
@@ -155,7 +163,7 @@
    "id": "401929619",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2612",
@@ -170,7 +178,7 @@
    "id": "401929623",
    "start": "2026-12-22T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2636",
@@ -185,7 +193,7 @@
    "id": "401911061",
    "start": "2026-12-22T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "189",
@@ -200,7 +208,7 @@
    "id": "401918082",
    "start": "2026-12-22T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "228",
@@ -215,7 +223,7 @@
    "id": "401921103",
    "start": "2026-12-22T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "242",
@@ -230,7 +238,7 @@
    "id": "401925778",
    "start": "2026-12-22T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2166",
@@ -245,7 +253,7 @@
    "id": "401925836",
    "start": "2026-12-22T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "249",
