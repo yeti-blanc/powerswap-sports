@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-22T14:38:46-05:00",
+ "generated_at": "2026-12-22T18:57:18-05:00",
  "today": "2026-12-22",
  "current_week": "week8",
  "weeks": {
@@ -414,7 +414,7 @@
      "id": "401925759",
      "start": "2026-12-22T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Oakland",
      "opponent_id": "2473"
@@ -833,10 +833,12 @@
      "id": "401929376",
      "start": "2026-12-22T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Southern Miss",
-     "opponent_id": "2572"
+     "opponent_id": "2572",
+     "score": 85,
+     "opponent_score": 56
     },
     {
      "id": "401921041",
@@ -1255,10 +1257,12 @@
      "id": "401918965",
      "start": "2026-12-22T18:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Alabama A&M",
-     "opponent_id": "2010"
+     "opponent_id": "2010",
+     "score": 88,
+     "opponent_score": 42
     },
     {
      "id": "401918094",
@@ -3138,7 +3142,7 @@
      "id": "401920575",
      "start": "2026-12-22T23:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Providence",
      "opponent_id": "2507"
@@ -3744,7 +3748,7 @@
      "id": "401909794",
      "start": "2026-12-22T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Indiana State",
      "opponent_id": "282"
@@ -6502,10 +6506,12 @@
      "id": "401926139",
      "start": "2026-12-22T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "UC Riverside",
-     "opponent_id": "27"
+     "opponent_id": "27",
+     "score": 82,
+     "opponent_score": 50
     },
     {
      "id": "401926140",
@@ -8989,7 +8995,7 @@
      "id": "401909704",
      "start": "2026-12-22T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Bethune-Cookman",
      "opponent_id": "2065"
@@ -10017,10 +10023,12 @@
      "id": "401921807",
      "start": "2026-12-22T18:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Sacred Heart",
-     "opponent_id": "2529"
+     "opponent_id": "2529",
+     "score": 91,
+     "opponent_score": 66
     },
     {
      "id": "401911400",
@@ -10438,7 +10446,7 @@
      "id": "401921813",
      "start": "2026-12-22T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Louisiana",
      "opponent_id": "309"
