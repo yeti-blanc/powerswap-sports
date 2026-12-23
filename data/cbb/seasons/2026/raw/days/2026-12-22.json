@@ -1365,105 +1365,119 @@
    "id": "401911529",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2547",
-    "name": "Seattle U"
+    "name": "Seattle U",
+    "score": 85
    },
    "away": {
     "id": "302",
-    "name": "UC Davis"
+    "name": "UC Davis",
+    "score": 71
    }
   },
   {
    "id": "401917586",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "16",
-    "name": "Sacramento State"
+    "name": "Sacramento State",
+    "score": 75
    },
    "away": {
     "id": "279",
-    "name": "Pacific"
+    "name": "Pacific",
+    "score": 83
    }
   },
   {
    "id": "401920127",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2439",
-    "name": "Nevada-Las Vegas"
+    "name": "Nevada-Las Vegas",
+    "score": 92
    },
    "away": {
     "id": "13",
-    "name": "Cal Poly"
+    "name": "Cal Poly",
+    "score": 89
    }
   },
   {
    "id": "401920303",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2463",
-    "name": "Cal State Northridge"
+    "name": "Cal State Northridge",
+    "score": 90
    },
    "away": {
     "id": "2449",
-    "name": "North Dakota State"
+    "name": "North Dakota State",
+    "score": 74
    }
   },
   {
    "id": "401920725",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "331",
-    "name": "Eastern Washington"
+    "name": "Eastern Washington",
+    "score": 59
    },
    "away": {
     "id": "265",
-    "name": "Washington State"
+    "name": "Washington State",
+    "score": 65
    }
   },
   {
    "id": "401926775",
    "start": "2026-12-23T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "30",
-    "name": "USC"
+    "name": "USC",
+    "score": 82
    },
    "away": {
     "id": "2711",
-    "name": "Western Michigan"
+    "name": "Western Michigan",
+    "score": 62
    }
   },
   {
    "id": "401925666",
    "start": "2026-12-23T04:59Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "62",
-    "name": "Hawaii"
+    "name": "Hawaii",
+    "score": 79
    },
    "away": {
     "id": "2011",
-    "name": "Alabama State"
+    "name": "Alabama State",
+    "score": 67
    }
   }
  ]

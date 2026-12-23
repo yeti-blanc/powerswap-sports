@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-22T23:45:18-05:00",
- "today": "2026-12-22",
+ "generated_at": "2026-12-23T06:51:58-05:00",
+ "today": "2026-12-23",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -1101,6 +1101,15 @@
      "home_away": "away",
      "opponent": "Boston College",
      "opponent_id": "103"
+    },
+    {
+     "id": "401918148",
+     "start": "2027-01-21T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Wake Forest",
+     "opponent_id": "154"
     }
    ]
   },
@@ -1760,6 +1769,15 @@
      "home_away": "home",
      "opponent": "St. John's",
      "opponent_id": "2599"
+    },
+    {
+     "id": "401920612",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Marquette",
+     "opponent_id": "269"
     }
    ]
   },
@@ -2369,6 +2387,15 @@
      "home_away": "away",
      "opponent": "Air Force",
      "opponent_id": "2005"
+    },
+    {
+     "id": "401911483",
+     "start": "2027-01-21T04:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "San José State",
+     "opponent_id": "23"
     }
    ]
   },
@@ -4245,6 +4272,15 @@
      "home_away": "away",
      "opponent": "UAB",
      "opponent_id": "5"
+    },
+    {
+     "id": "401927667",
+     "start": "2027-01-21T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Charlotte",
+     "opponent_id": "2429"
     }
    ]
   },
@@ -5086,6 +5122,15 @@
      "home_away": "home",
      "opponent": "LSU",
      "opponent_id": "99"
+    },
+    {
+     "id": "401902348",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Florida",
+     "opponent_id": "57"
     }
    ]
   },
@@ -5730,6 +5775,15 @@
      "home_away": "home",
      "opponent": "Utah",
      "opponent_id": "254"
+    },
+    {
+     "id": "401922814",
+     "start": "2027-01-21T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Iowa State",
+     "opponent_id": "66"
     }
    ]
   },
@@ -7005,6 +7059,15 @@
      "home_away": "away",
      "opponent": "Pepperdine",
      "opponent_id": "2492"
+    },
+    {
+     "id": "401917621",
+     "start": "2027-01-21T04:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Pacific",
+     "opponent_id": "279"
     }
    ]
   },
@@ -7836,6 +7899,15 @@
      "home_away": "home",
      "opponent": "East Carolina",
      "opponent_id": "151"
+    },
+    {
+     "id": "401927669",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "North Texas",
+     "opponent_id": "249"
     }
    ]
   },
@@ -8219,10 +8291,12 @@
      "id": "401926775",
      "start": "2026-12-23T03:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Western Michigan",
-     "opponent_id": "2711"
+     "opponent_id": "2711",
+     "score": 82,
+     "opponent_score": 62
     },
     {
      "id": "401921892",
@@ -8885,6 +8959,15 @@
      "home_away": "home",
      "opponent": "Florida",
      "opponent_id": "57"
+    },
+    {
+     "id": "401902349",
+     "start": "2027-01-20T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "South Carolina",
+     "opponent_id": "2579"
     }
    ]
   },
@@ -9288,6 +9371,15 @@
      "home_away": "home",
      "opponent": "Xavier",
      "opponent_id": "2752"
+    },
+    {
+     "id": "401920613",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Providence",
+     "opponent_id": "2507"
     }
    ]
   },
@@ -9497,6 +9589,15 @@
      "home_away": "away",
      "opponent": "Wake Forest",
      "opponent_id": "154"
+    },
+    {
+     "id": "401918147",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Virginia Tech",
+     "opponent_id": "259"
     }
    ]
   },
@@ -9706,6 +9807,15 @@
      "home_away": "away",
      "opponent": "Alabama",
      "opponent_id": "333"
+    },
+    {
+     "id": "401902348",
+     "start": "2027-01-21T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Texas A&M",
+     "opponent_id": "245"
     }
    ]
   },
@@ -9912,6 +10022,15 @@
      "home_away": "away",
      "opponent": "Texas Tech",
      "opponent_id": "2641"
+    },
+    {
+     "id": "401922814",
+     "start": "2027-01-21T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "BYU",
+     "opponent_id": "252"
     }
    ]
   },
@@ -10335,6 +10454,15 @@
      "home_away": "home",
      "opponent": "Michigan",
      "opponent_id": "130"
+    },
+    {
+     "id": "401921787",
+     "start": "2027-01-21T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Minnesota",
+     "opponent_id": "135"
     }
    ]
   },
@@ -10540,6 +10668,15 @@
      "home_away": "home",
      "opponent": "Vanderbilt",
      "opponent_id": "238"
+    },
+    {
+     "id": "401902346",
+     "start": "2027-01-21T01:30Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Mississippi State",
+     "opponent_id": "344"
     }
    ]
   },
