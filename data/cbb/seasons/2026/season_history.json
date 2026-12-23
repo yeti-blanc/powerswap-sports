@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-22T00:12:28-05:00",
+ "generated_at": "2026-12-22T23:45:18-05:00",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -4496,7 +4496,7 @@
     },
     {
      "rank": 7,
-     "team": "Oklahoma",
+     "team": "SMU",
      "lineage": [
       {
        "team": "Texas",
@@ -4519,11 +4519,17 @@
       {
        "team": "Oklahoma",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week8",
        "team_id": "201"
+      },
+      {
+       "team": "SMU",
+       "held_from": "week8",
+       "held_until": null,
+       "team_id": "2567"
       }
      ],
-     "team_id": "201"
+     "team_id": "2567"
     },
     {
      "rank": 8,
@@ -4764,7 +4770,7 @@
     },
     {
      "rank": 17,
-     "team": "Creighton",
+     "team": "Xavier",
      "lineage": [
       {
        "team": "Kansas",
@@ -4781,11 +4787,17 @@
       {
        "team": "Creighton",
        "held_from": "week7",
-       "held_until": null,
+       "held_until": "week8",
        "team_id": "156"
+      },
+      {
+       "team": "Xavier",
+       "held_from": "week8",
+       "held_until": null,
+       "team_id": "2752"
       }
      ],
-     "team_id": "156"
+     "team_id": "2752"
     },
     {
      "rank": 18,
@@ -5904,6 +5916,40 @@
    "winner_home_away": "neutral",
    "winner_id": "2294",
    "loser_id": "333"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week8",
+   "winner": "SMU",
+   "loser": "Oklahoma",
+   "winner_old_rank": null,
+   "loser_old_rank": 7,
+   "winner_new_rank": 7,
+   "loser_new_rank": null,
+   "at": "2026-12-23T01:30Z",
+   "game_id": "401906813",
+   "winner_score": 73,
+   "loser_score": 51,
+   "winner_home_away": "home",
+   "winner_id": "2567",
+   "loser_id": "201"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week8",
+   "winner": "Xavier",
+   "loser": "Creighton",
+   "winner_old_rank": null,
+   "loser_old_rank": 17,
+   "winner_new_rank": 17,
+   "loser_new_rank": null,
+   "at": "2026-12-23T01:30Z",
+   "game_id": "401920574",
+   "winner_score": 71,
+   "loser_score": 65,
+   "winner_home_away": "home",
+   "winner_id": "2752",
+   "loser_id": "156"
   }
  ],
  "team_histories": {
@@ -6191,6 +6237,23 @@
     "winner_home_away": "home",
     "winner_id": "156",
     "loser_id": "222"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "Xavier",
+    "loser": "Creighton",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-23T01:30Z",
+    "game_id": "401920574",
+    "winner_score": 71,
+    "loser_score": 65,
+    "winner_home_away": "home",
+    "winner_id": "2752",
+    "loser_id": "156"
    }
   ],
   "Dayton": [
@@ -7108,6 +7171,23 @@
     "winner_home_away": "neutral",
     "winner_id": "201",
     "loser_id": "197"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "SMU",
+    "loser": "Oklahoma",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-23T01:30Z",
+    "game_id": "401906813",
+    "winner_score": 73,
+    "loser_score": 51,
+    "winner_home_away": "home",
+    "winner_id": "2567",
+    "loser_id": "201"
    }
   ],
   "Oklahoma State": [
@@ -7180,6 +7260,25 @@
     "winner_home_away": "away",
     "winner_id": "2550",
     "loser_id": "164"
+   }
+  ],
+  "SMU": [
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "SMU",
+    "loser": "Oklahoma",
+    "winner_old_rank": null,
+    "loser_old_rank": 7,
+    "winner_new_rank": 7,
+    "loser_new_rank": null,
+    "at": "2026-12-23T01:30Z",
+    "game_id": "401906813",
+    "winner_score": 73,
+    "loser_score": 51,
+    "winner_home_away": "home",
+    "winner_id": "2567",
+    "loser_id": "201"
    }
   ],
   "Saint Mary's": [
@@ -7774,6 +7873,25 @@
     "winner_id": "2306",
     "loser_id": "2724"
    }
+  ],
+  "Xavier": [
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "Xavier",
+    "loser": "Creighton",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-23T01:30Z",
+    "game_id": "401920574",
+    "winner_score": 71,
+    "loser_score": 65,
+    "winner_home_away": "home",
+    "winner_id": "2752",
+    "loser_id": "156"
+   }
   ]
  },
  "team_ids": {
@@ -7811,6 +7929,7 @@
   "Oklahoma": "201",
   "Oklahoma State": "197",
   "Rutgers": "164",
+  "SMU": "2567",
   "Saint Mary's": "2608",
   "Seton Hall": "2550",
   "St. John's": "2599",
@@ -7826,6 +7945,7 @@
   "Vanderbilt": "238",
   "Villanova": "222",
   "Virginia": "258",
-  "Wichita State": "2724"
+  "Wichita State": "2724",
+  "Xavier": "2752"
  }
 }
