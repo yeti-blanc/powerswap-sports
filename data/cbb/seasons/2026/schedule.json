@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-23T06:51:58-05:00",
+ "generated_at": "2026-12-23T18:22:44-05:00",
  "today": "2026-12-23",
  "current_week": "week8",
  "weeks": {
@@ -2338,10 +2338,12 @@
      "id": "401929173",
      "start": "2026-12-23T20:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "neutral",
      "opponent": "Boise State",
-     "opponent_id": "68"
+     "opponent_id": "68",
+     "score": 73,
+     "opponent_score": 61
     },
     {
      "id": "401911537",
@@ -9313,10 +9315,12 @@
      "id": "401920578",
      "start": "2026-12-23T20:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Georgetown",
-     "opponent_id": "46"
+     "opponent_id": "46",
+     "score": 87,
+     "opponent_score": 63
     },
     {
      "id": "401920583",

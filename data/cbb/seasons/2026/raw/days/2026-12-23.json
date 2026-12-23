@@ -5,67 +5,75 @@
    "id": "401920874",
    "start": "2026-12-23T18:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2681",
-    "name": "Wagner"
+    "name": "Wagner",
+    "score": 71
    },
    "away": {
     "id": "2885",
-    "name": "NJIT"
+    "name": "NJIT",
+    "score": 69
    }
   },
   {
    "id": "401928827",
    "start": "2026-12-23T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2523",
-    "name": "Robert Morris"
+    "name": "Robert Morris",
+    "score": 74
    },
    "away": {
     "id": "195",
-    "name": "Ohio"
+    "name": "Ohio",
+    "score": 92
    }
   },
   {
    "id": "401920578",
    "start": "2026-12-23T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "41",
-    "name": "Connecticut"
+    "name": "Connecticut",
+    "score": 87
    },
    "away": {
     "id": "46",
-    "name": "Georgetown"
+    "name": "Georgetown",
+    "score": 63
    }
   },
   {
    "id": "401929173",
    "start": "2026-12-23T20:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "68",
-    "name": "Boise State"
+    "name": "Boise State",
+    "score": 61
    },
    "away": {
     "id": "167",
-    "name": "New Mexico"
+    "name": "New Mexico",
+    "score": 73
    }
   },
   {
    "id": "401917589",
    "start": "2026-12-23T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": true,
    "home": {
     "id": "204",
@@ -80,7 +88,7 @@
    "id": "401920576",
    "start": "2026-12-23T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2086",
