@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-22T23:45:18-05:00",
+ "generated_at": "2026-12-23T22:32:53-05:00",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -4416,7 +4416,7 @@
     },
     {
      "rank": 5,
-     "team": "Seton Hall",
+     "team": "St. John's",
      "lineage": [
       {
        "team": "Arizona",
@@ -4463,11 +4463,17 @@
       {
        "team": "Seton Hall",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week8",
        "team_id": "2550"
+      },
+      {
+       "team": "St. John's",
+       "held_from": "week8",
+       "held_until": null,
+       "team_id": "2599"
       }
      ],
-     "team_id": "2550"
+     "team_id": "2599"
     },
     {
      "rank": 6,
@@ -5950,6 +5956,23 @@
    "winner_home_away": "home",
    "winner_id": "2752",
    "loser_id": "156"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week8",
+   "winner": "St. John's",
+   "loser": "Seton Hall",
+   "winner_old_rank": null,
+   "loser_old_rank": 5,
+   "winner_new_rank": 5,
+   "loser_new_rank": null,
+   "at": "2026-12-24T01:00Z",
+   "game_id": "401920577",
+   "winner_score": 75,
+   "loser_score": 68,
+   "winner_home_away": "away",
+   "winner_id": "2599",
+   "loser_id": "2550"
   }
  ],
  "team_histories": {
@@ -7351,6 +7374,23 @@
     "winner_home_away": "away",
     "winner_id": "2550",
     "loser_id": "164"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "St. John's",
+    "loser": "Seton Hall",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-24T01:00Z",
+    "game_id": "401920577",
+    "winner_score": 75,
+    "loser_score": 68,
+    "winner_home_away": "away",
+    "winner_id": "2599",
+    "loser_id": "2550"
    }
   ],
   "St. John's": [
@@ -7387,6 +7427,23 @@
     "winner_home_away": "neutral",
     "winner_id": "333",
     "loser_id": "2599"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week8",
+    "winner": "St. John's",
+    "loser": "Seton Hall",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-24T01:00Z",
+    "game_id": "401920577",
+    "winner_score": 75,
+    "loser_score": 68,
+    "winner_home_away": "away",
+    "winner_id": "2599",
+    "loser_id": "2550"
    }
   ],
   "TCU": [

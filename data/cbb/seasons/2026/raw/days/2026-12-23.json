@@ -73,90 +73,102 @@
    "id": "401917589",
    "start": "2026-12-23T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": true,
    "home": {
     "id": "204",
-    "name": "Oregon State"
+    "name": "Oregon State",
+    "score": 85
    },
    "away": {
     "id": "2541",
-    "name": "Santa Clara"
+    "name": "Santa Clara",
+    "score": 100
    }
   },
   {
    "id": "401920576",
    "start": "2026-12-23T23:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2086",
-    "name": "Butler"
+    "name": "Butler",
+    "score": 77
    },
    "away": {
     "id": "269",
-    "name": "Marquette"
+    "name": "Marquette",
+    "score": 80
    }
   },
   {
    "id": "401911194",
    "start": "2026-12-24T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2168",
-    "name": "Dayton"
+    "name": "Dayton",
+    "score": 71
    },
    "away": {
     "id": "2545",
-    "name": "SE Louisiana"
+    "name": "SE Louisiana",
+    "score": 54
    }
   },
   {
    "id": "401920863",
    "start": "2026-12-24T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "276",
-    "name": "Marshall"
+    "name": "Marshall",
+    "score": 105
    },
    "away": {
     "id": "2706",
-    "name": "WVU Tech"
+    "name": "WVU Tech",
+    "score": 60
    }
   },
   {
    "id": "401920577",
    "start": "2026-12-24T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2550",
-    "name": "Seton Hall"
+    "name": "Seton Hall",
+    "score": 68
    },
    "away": {
     "id": "2599",
-    "name": "St. John's"
+    "name": "St. John's",
+    "score": 75
    }
   },
   {
    "id": "401921738",
    "start": "2026-12-24T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "9",
-    "name": "Arizona State"
+    "name": "Arizona State",
+    "score": 72
    },
    "away": {
     "id": "70",
-    "name": "Idaho"
+    "name": "Idaho",
+    "score": 60
    }
   }
  ]
