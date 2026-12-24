@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-23T22:32:53-05:00",
- "today": "2026-12-23",
+ "generated_at": "2026-12-24T05:55:09-05:00",
+ "today": "2026-12-24",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -3436,6 +3436,15 @@
      "home_away": "home",
      "opponent": "Boise State",
      "opponent_id": "68"
+    },
+    {
+     "id": "401927774",
+     "start": "2027-01-22T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Utah State",
+     "opponent_id": "328"
     }
    ]
   },
@@ -8561,6 +8570,15 @@
      "home_away": "away",
      "opponent": "UC Riverside",
      "opponent_id": "27"
+    },
+    {
+     "id": "401917425",
+     "start": "2027-01-22T03:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Cal State Fullerton",
+     "opponent_id": "2239"
     }
    ]
   },
@@ -8758,6 +8776,15 @@
      "home_away": "away",
      "opponent": "Oregon State",
      "opponent_id": "204"
+    },
+    {
+     "id": "401927774",
+     "start": "2027-01-22T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Gonzaga",
+     "opponent_id": "2250"
     }
    ]
   },
