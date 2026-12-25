@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-24T05:55:09-05:00",
- "today": "2026-12-24",
+ "generated_at": "2026-12-25T04:29:49-05:00",
+ "today": "2026-12-25",
  "current_week": "week8",
  "weeks": {
   "week1": {
@@ -270,6 +270,15 @@
      "home_away": "home",
      "opponent": "Arizona State",
      "opponent_id": "9"
+    },
+    {
+     "id": "401922816",
+     "start": "2027-01-23T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Texas Tech",
+     "opponent_id": "2641"
     }
    ]
   },
@@ -1992,6 +2001,15 @@
      "home_away": "away",
      "opponent": "Illinois",
      "opponent_id": "356"
+    },
+    {
+     "id": "401921932",
+     "start": "2027-01-23T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "UCLA",
+     "opponent_id": "26"
     }
    ]
   },
@@ -3033,6 +3051,15 @@
      "home_away": "away",
      "opponent": "St. Bonaventure",
      "opponent_id": "179"
+    },
+    {
+     "id": "401927252",
+     "start": "2027-01-23T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "VCU",
+     "opponent_id": "2670"
     }
    ]
   },
@@ -3248,6 +3275,15 @@
      "home_away": "home",
      "opponent": "Xavier",
      "opponent_id": "2752"
+    },
+    {
+     "id": "401920614",
+     "start": "2027-01-23T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "DePaul",
+     "opponent_id": "305"
     }
    ]
   },
@@ -6858,6 +6894,15 @@
      "home_away": "home",
      "opponent": "Wisconsin",
      "opponent_id": "275"
+    },
+    {
+     "id": "401921932",
+     "start": "2027-01-23T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Nebraska",
+     "opponent_id": "158"
     }
    ]
   },
@@ -7710,6 +7755,15 @@
      "home_away": "away",
      "opponent": "Houston",
      "opponent_id": "248"
+    },
+    {
+     "id": "401922816",
+     "start": "2027-01-23T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Arizona",
+     "opponent_id": "12"
     }
    ]
   },

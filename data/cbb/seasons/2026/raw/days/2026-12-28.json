@@ -2,21 +2,6 @@
  "date": "2026-12-28",
  "games": [
   {
-   "id": "401928393",
-   "start": "2026-12-28T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2755",
-    "name": "Grambling"
-   },
-   "away": {
-    "id": "128256",
-    "name": "College Of Biblical Studies"
-   }
-  },
-  {
    "id": "401919767",
    "start": "2026-12-28T17:00Z",
    "time_valid": true,
@@ -164,6 +149,21 @@
    "away": {
     "id": "2573",
     "name": "Southern-New Orleans"
+   }
+  },
+  {
+   "id": "401928393",
+   "start": "2026-12-28T20:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2755",
+    "name": "Grambling"
+   },
+   "away": {
+    "id": "128256",
+    "name": "College Of Biblical Studies"
    }
   },
   {
