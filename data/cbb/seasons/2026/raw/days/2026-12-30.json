@@ -137,21 +137,6 @@
    }
   },
   {
-   "id": "401919216",
-   "start": "2026-12-30T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2754",
-    "name": "Youngstown State"
-   },
-   "away": {
-    "id": "2459",
-    "name": "Northern Illinois"
-   }
-  },
-  {
    "id": "401920580",
    "start": "2026-12-30T21:00Z",
    "time_valid": true,
@@ -255,6 +240,22 @@
     "id": "2635",
     "name": "Tennessee Tech"
    }
+  },
+  {
+   "id": "401919216",
+   "start": "2026-12-30T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2754",
+    "name": "Youngstown State"
+   },
+   "away": {
+    "id": "2459",
+    "name": "Northern Illinois"
+   },
+   "note": "Holiday Hoops Classic"
   },
   {
    "id": "401920581",
@@ -479,8 +480,7 @@
    "away": {
     "id": "257",
     "name": "Richmond"
-   },
-   "note": "Capital City Classic"
+   }
   },
   {
    "id": "401927339",
@@ -690,7 +690,8 @@
    "away": {
     "id": "2815",
     "name": "Lindenwood"
-   }
+   },
+   "note": "Holiday Hoops Classic"
   },
   {
    "id": "401911577",
