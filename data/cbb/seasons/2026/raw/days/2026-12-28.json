@@ -317,6 +317,21 @@
    }
   },
   {
+   "id": "401930569",
+   "start": "2026-12-29T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "6",
+    "name": "South Alabama"
+   },
+   "away": {
+    "id": "2920",
+    "name": "Mobile"
+   }
+  },
+  {
    "id": "401906799",
    "start": "2026-12-29T00:30Z",
    "time_valid": true,
@@ -464,21 +479,6 @@
    "away": {
     "id": null,
     "name": "Benedictine Mesa"
-   }
-  },
-  {
-   "id": "401930569",
-   "start": "2026-12-29T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "6",
-    "name": "South Alabama"
-   },
-   "away": {
-    "id": "2920",
-    "name": "Mobile"
    }
   },
   {
