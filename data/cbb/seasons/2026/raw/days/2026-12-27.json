@@ -5,60 +5,68 @@
    "id": "401925784",
    "start": "2026-12-27T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2184",
-    "name": "Duquesne"
+    "name": "Duquesne",
+    "score": 100
    },
    "away": {
     "id": "128438",
-    "name": "Cleary University"
+    "name": "Cleary University",
+    "score": 77
    }
   },
   {
    "id": "401911260",
    "start": "2026-12-27T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "139",
-    "name": "Saint Louis"
+    "name": "Saint Louis",
+    "score": 104
    },
    "away": {
     "id": "2880",
-    "name": "Missouri Baptist"
+    "name": "Missouri Baptist",
+    "score": 62
    }
   },
   {
    "id": "401928799",
    "start": "2026-12-27T20:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2534",
-    "name": "Sam Houston State"
+    "name": "Sam Houston State",
+    "score": 94
    },
    "away": {
     "id": "3158",
-    "name": "Our Lady Of The Lake"
+    "name": "Our Lady Of The Lake",
+    "score": 70
    }
   },
   {
    "id": "401920083",
    "start": "2026-12-27T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2244",
-    "name": "George Mason"
+    "name": "George Mason",
+    "score": 93
    },
    "away": {
     "id": "14632",
-    "name": "McDaniel"
+    "name": "McDaniel",
+    "score": 33
    }
   }
  ]
