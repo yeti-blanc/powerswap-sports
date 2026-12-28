@@ -5,97 +5,109 @@
    "id": "401919767",
    "start": "2026-12-28T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "161",
-    "name": "Fairleigh Dickinson"
+    "name": "Fairleigh Dickinson",
+    "score": 89
    },
    "away": {
     "id": "2879",
-    "name": "Manhattanville"
+    "name": "Manhattanville",
+    "score": 46
    }
   },
   {
    "id": "401926823",
    "start": "2026-12-28T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2182",
-    "name": "Drexel"
+    "name": "Drexel",
+    "score": 121
    },
    "away": {
     "id": "3216",
-    "name": "Cairn University"
+    "name": "Cairn University",
+    "score": 48
    }
   },
   {
    "id": "401923267",
    "start": "2026-12-28T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2226",
-    "name": "Florida Atlantic"
+    "name": "Florida Atlantic",
+    "score": 109
    },
    "away": {
     "id": "606",
-    "name": "St. Thomas (FL)"
+    "name": "St. Thomas (FL)",
+    "score": 61
    }
   },
   {
    "id": "401911269",
    "start": "2026-12-28T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "179",
-    "name": "St. Bonaventure"
+    "name": "St. Bonaventure",
+    "score": 88
    },
    "away": {
     "id": "128531",
-    "name": "Roberts Wesleyan"
+    "name": "Roberts Wesleyan",
+    "score": 41
    }
   },
   {
    "id": "401920884",
    "start": "2026-12-28T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "294",
-    "name": "Jacksonville"
+    "name": "Jacksonville",
+    "score": 102
    },
    "away": {
     "id": "123362",
-    "name": "Fort Lauderdale"
+    "name": "Fort Lauderdale",
+    "score": 60
    }
   },
   {
    "id": "401922216",
    "start": "2026-12-28T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "526",
-    "name": "Florida Gulf Coast"
+    "name": "Florida Gulf Coast",
+    "score": 78
    },
    "away": {
     "id": "53",
-    "name": "Florida Tech"
+    "name": "Florida Tech",
+    "score": 55
    }
   },
   {
    "id": "401922289",
    "start": "2026-12-28T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "postponed",
    "neutral": false,
    "home": {
     "id": "2908",
@@ -110,67 +122,75 @@
    "id": "401927356",
    "start": "2026-12-28T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2428",
-    "name": "North Carolina Central"
+    "name": "North Carolina Central",
+    "score": 98
    },
    "away": {
     "id": "3245",
-    "name": "Truett-McConnell"
+    "name": "Truett-McConnell",
+    "score": 65
    }
   },
   {
    "id": "401925716",
    "start": "2026-12-28T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2737",
-    "name": "Winthrop"
+    "name": "Winthrop",
+    "score": 104
    },
    "away": {
     "id": "571",
-    "name": "Morris College"
+    "name": "Morris College",
+    "score": 84
    }
   },
   {
    "id": "401928363",
    "start": "2026-12-28T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2582",
-    "name": "Southern"
+    "name": "Southern",
+    "score": 89
    },
    "away": {
     "id": "2573",
-    "name": "Southern-New Orleans"
+    "name": "Southern-New Orleans",
+    "score": 67
    }
   },
   {
    "id": "401928393",
    "start": "2026-12-28T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2755",
-    "name": "Grambling"
+    "name": "Grambling",
+    "score": 77
    },
    "away": {
     "id": "128256",
-    "name": "College Of Biblical Studies"
+    "name": "College Of Biblical Studies",
+    "score": 70
    }
   },
   {
    "id": "401911388",
    "start": "2026-12-28T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "295",
@@ -185,7 +205,7 @@
    "id": "401917590",
    "start": "2026-12-28T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2501",
@@ -200,7 +220,7 @@
    "id": "401922053",
    "start": "2026-12-28T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2344",
@@ -215,7 +235,7 @@
    "id": "401926866",
    "start": "2026-12-28T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "350",
@@ -230,7 +250,7 @@
    "id": "401926861",
    "start": "2026-12-28T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "119",

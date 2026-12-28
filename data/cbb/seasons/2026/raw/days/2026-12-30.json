@@ -197,6 +197,21 @@
    }
   },
   {
+   "id": "401911067",
+   "start": "2026-12-30T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "113",
+    "name": "Massachusetts"
+   },
+   "away": {
+    "id": "2006",
+    "name": "Akron"
+   }
+  },
+  {
    "id": "401911835",
    "start": "2026-12-30T23:00Z",
    "time_valid": true,
@@ -408,21 +423,6 @@
    }
   },
   {
-   "id": "401925644",
-   "start": "2026-12-31T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2010",
-    "name": "Alabama A&M"
-   },
-   "away": {
-    "id": "2730",
-    "name": "William Carey"
-   }
-  },
-  {
    "id": "401927334",
    "start": "2026-12-31T00:00Z",
    "time_valid": true,
@@ -615,6 +615,21 @@
    "away": {
     "id": "56",
     "name": "Stetson"
+   }
+  },
+  {
+   "id": "401925644",
+   "start": "2026-12-31T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2010",
+    "name": "Alabama A&M"
+   },
+   "away": {
+    "id": "2730",
+    "name": "William Carey"
    }
   },
   {

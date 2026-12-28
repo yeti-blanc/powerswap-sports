@@ -422,21 +422,6 @@
    }
   },
   {
-   "id": "401911067",
-   "start": "2026-12-30T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "113",
-    "name": "Massachusetts"
-   },
-   "away": {
-    "id": "2006",
-    "name": "Akron"
-   }
-  },
-  {
    "id": "401913534",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
