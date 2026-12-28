@@ -2,21 +2,6 @@
  "date": "2026-12-31",
  "games": [
   {
-   "id": "401932056",
-   "start": "2026-12-31T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "47",
-    "name": "Howard"
-   },
-   "away": {
-    "id": "2075",
-    "name": "Bowie State"
-   }
-  },
-  {
    "id": "401905212",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
@@ -89,6 +74,21 @@
    "away": {
     "id": "111926",
     "name": "Regent"
+   }
+  },
+  {
+   "id": "401932056",
+   "start": "2026-12-31T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "47",
+    "name": "Howard"
+   },
+   "away": {
+    "id": "2075",
+    "name": "Bowie State"
    }
   },
   {
@@ -362,6 +362,21 @@
    }
   },
   {
+   "id": "401913429",
+   "start": "2026-12-31T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "147",
+    "name": "Montana State"
+   },
+   "away": {
+    "id": "2502",
+    "name": "Portland State"
+   }
+  },
+  {
    "id": "401913430",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
@@ -422,6 +437,21 @@
    }
   },
   {
+   "id": "401922259",
+   "start": "2026-12-31T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": "2198",
+    "name": "Eastern Kentucky"
+   }
+  },
+  {
    "id": "401911547",
    "start": "2026-12-31T21:30Z",
    "time_valid": true,
@@ -449,6 +479,21 @@
    "away": {
     "id": "2393",
     "name": "Middle Tennessee"
+   }
+  },
+  {
+   "id": "401913426",
+   "start": "2026-12-31T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "331",
+    "name": "Eastern Washington"
+   },
+   "away": {
+    "id": "253",
+    "name": "Southern Utah"
    }
   },
   {
@@ -542,6 +587,21 @@
    }
   },
   {
+   "id": "401917388",
+   "start": "2026-12-31T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "299",
+    "name": "Long Beach State"
+   },
+   "away": {
+    "id": "300",
+    "name": "UC Irvine"
+   }
+  },
+  {
    "id": "401927752",
    "start": "2026-12-31T23:00Z",
    "time_valid": true,
@@ -569,21 +629,6 @@
    "away": {
     "id": "41",
     "name": "Connecticut"
-   }
-  },
-  {
-   "id": "401922259",
-   "start": "2027-01-01T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": "2198",
-    "name": "Eastern Kentucky"
    }
   },
   {
@@ -632,21 +677,6 @@
    }
   },
   {
-   "id": "401913426",
-   "start": "2027-01-01T02:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "331",
-    "name": "Eastern Washington"
-   },
-   "away": {
-    "id": "253",
-    "name": "Southern Utah"
-   }
-  },
-  {
    "id": "401913427",
    "start": "2027-01-01T02:00Z",
    "time_valid": true,
@@ -659,36 +689,6 @@
    "away": {
     "id": "3101",
     "name": "Utah Tech"
-   }
-  },
-  {
-   "id": "401913429",
-   "start": "2027-01-01T02:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "147",
-    "name": "Montana State"
-   },
-   "away": {
-    "id": "2502",
-    "name": "Portland State"
-   }
-  },
-  {
-   "id": "401917388",
-   "start": "2027-01-01T02:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "299",
-    "name": "Long Beach State"
-   },
-   "away": {
-    "id": "300",
-    "name": "UC Irvine"
    }
   },
   {
