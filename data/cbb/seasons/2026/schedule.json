@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "generated_at": "2026-12-28T23:38:03-05:00",
- "today": "2026-12-28",
+ "generated_at": "2026-12-29T08:03:29-05:00",
+ "today": "2026-12-29",
  "current_week": "week9",
  "weeks": {
   "week1": {
@@ -285,6 +285,15 @@
      "home_away": "away",
      "opponent": "Texas Tech",
      "opponent_id": "2641"
+    },
+    {
+     "id": "401922823",
+     "start": "2027-01-27T03:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Utah",
+     "opponent_id": "254"
     }
    ]
   },
@@ -498,6 +507,15 @@
      "home_away": "away",
      "opponent": "Ohio State",
      "opponent_id": "194"
+    },
+    {
+     "id": "401921939",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Penn State",
+     "opponent_id": "213"
     }
    ]
   },
@@ -722,6 +740,15 @@
      "home_away": "away",
      "opponent": "USC",
      "opponent_id": "30"
+    },
+    {
+     "id": "401921943",
+     "start": "2027-01-27T03:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "UCLA",
+     "opponent_id": "26"
     }
    ]
   },
@@ -1614,6 +1641,15 @@
      "home_away": "away",
      "opponent": "Syracuse",
      "opponent_id": "183"
+    },
+    {
+     "id": "401918157",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "SMU",
+     "opponent_id": "2567"
     }
    ]
   },
@@ -2072,6 +2108,15 @@
      "home_away": "home",
      "opponent": "UCLA",
      "opponent_id": "26"
+    },
+    {
+     "id": "401921942",
+     "start": "2027-01-26T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Purdue",
+     "opponent_id": "2509"
     }
    ]
   },
@@ -2505,6 +2550,15 @@
      "home_away": "home",
      "opponent": "Grand Canyon",
      "opponent_id": "2253"
+    },
+    {
+     "id": "401911428",
+     "start": "2027-01-27T04:59Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Hawaii",
+     "opponent_id": "62"
     }
    ]
   },
@@ -3169,6 +3223,15 @@
      "home_away": "home",
      "opponent": "VCU",
      "opponent_id": "2670"
+    },
+    {
+     "id": "401927258",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Duquesne",
+     "opponent_id": "2184"
     }
    ]
   },
@@ -3812,6 +3875,15 @@
      "home_away": "home",
      "opponent": "Penn State",
      "opponent_id": "213"
+    },
+    {
+     "id": "401921941",
+     "start": "2027-01-26T23:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Ohio State",
+     "opponent_id": "194"
     }
    ]
   },
@@ -5372,6 +5444,15 @@
      "home_away": "away",
      "opponent": "Mississippi",
      "opponent_id": "145"
+    },
+    {
+     "id": "401902359",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Tennessee",
+     "opponent_id": "2633"
     }
    ]
   },
@@ -6493,6 +6574,15 @@
      "home_away": "home",
      "opponent": "Georgia Tech",
      "opponent_id": "59"
+    },
+    {
+     "id": "401918157",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "North Carolina",
+     "opponent_id": "153"
     }
    ]
   },
@@ -6935,6 +7025,15 @@
      "home_away": "home",
      "opponent": "Seton Hall",
      "opponent_id": "2550"
+    },
+    {
+     "id": "401920620",
+     "start": "2027-01-27T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Xavier",
+     "opponent_id": "2752"
     }
    ]
   },
@@ -7149,6 +7248,15 @@
      "home_away": "away",
      "opponent": "Nebraska",
      "opponent_id": "158"
+    },
+    {
+     "id": "401921943",
+     "start": "2027-01-27T03:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Michigan",
+     "opponent_id": "130"
     }
    ]
   },
@@ -7824,6 +7932,15 @@
      "home_away": "away",
      "opponent": "Kentucky",
      "opponent_id": "96"
+    },
+    {
+     "id": "401902359",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Texas A&M",
+     "opponent_id": "245"
     }
    ]
   },
@@ -8498,6 +8615,15 @@
      "home_away": "home",
      "opponent": "Marquette",
      "opponent_id": "269"
+    },
+    {
+     "id": "401920620",
+     "start": "2027-01-27T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "St. John's",
+     "opponent_id": "2599"
     }
    ]
   },
@@ -9386,6 +9512,15 @@
      "home_away": "home",
      "opponent": "Oklahoma",
      "opponent_id": "201"
+    },
+    {
+     "id": "401902358",
+     "start": "2027-01-27T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Missouri",
+     "opponent_id": "142"
     }
    ]
   },
@@ -9818,6 +9953,15 @@
      "home_away": "home",
      "opponent": "Butler",
      "opponent_id": "2086"
+    },
+    {
+     "id": "401920619",
+     "start": "2027-01-27T01:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Georgetown",
+     "opponent_id": "46"
     }
    ]
   },
@@ -10045,6 +10189,15 @@
      "home_away": "away",
      "opponent": "Clemson",
      "opponent_id": "228"
+    },
+    {
+     "id": "401918158",
+     "start": "2027-01-27T00:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "Notre Dame",
+     "opponent_id": "87"
     }
    ]
   },
@@ -10720,6 +10873,15 @@
      "home_away": "away",
      "opponent": "Texas",
      "opponent_id": "251"
+    },
+    {
+     "id": "401902360",
+     "start": "2027-01-27T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "home",
+     "opponent": "LSU",
+     "opponent_id": "99"
     }
    ]
   },
@@ -11623,6 +11785,15 @@
      "home_away": "home",
      "opponent": "Auburn",
      "opponent_id": "2"
+    },
+    {
+     "id": "401902360",
+     "start": "2027-01-27T02:00Z",
+     "time_valid": true,
+     "status": "scheduled",
+     "home_away": "away",
+     "opponent": "Arkansas",
+     "opponent_id": "8"
     }
    ]
   }

@@ -598,15 +598,17 @@
    "id": "401924726",
    "start": "2026-12-29T03:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "264",
-    "name": "Washington"
+    "name": "Washington",
+    "score": 85
    },
    "away": {
     "id": "172",
-    "name": "Cornell"
+    "name": "Cornell",
+    "score": 64
    }
   }
  ]

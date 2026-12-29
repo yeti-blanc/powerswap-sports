@@ -2,21 +2,6 @@
  "date": "2027-01-01",
  "games": [
   {
-   "id": "401922526",
-   "start": "2027-01-01T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "93",
-    "name": "Murray State"
-   },
-   "away": {
-    "id": "2181",
-    "name": "Drake"
-   }
-  },
-  {
    "id": "401920284",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
@@ -119,6 +104,21 @@
    "away": {
     "id": "314",
     "name": "Iona"
+   }
+  },
+  {
+   "id": "401922526",
+   "start": "2027-01-01T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "93",
+    "name": "Murray State"
+   },
+   "away": {
+    "id": "2181",
+    "name": "Drake"
    }
   },
   {
