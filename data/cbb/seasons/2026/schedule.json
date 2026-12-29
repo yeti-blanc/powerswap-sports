@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-28T07:53:28-05:00",
+ "generated_at": "2026-12-28T23:38:03-05:00",
  "today": "2026-12-28",
  "current_week": "week9",
  "weeks": {
@@ -225,10 +225,12 @@
      "id": "401909749",
      "start": "2026-12-29T02:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Incarnate Word",
-     "opponent_id": "2916"
+     "opponent_id": "2916",
+     "score": 91,
+     "opponent_score": 61
     },
     {
      "id": "401922769",
@@ -877,10 +879,12 @@
      "id": "401921041",
      "start": "2026-12-29T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Jackson State",
-     "opponent_id": "2296"
+     "opponent_id": "2296",
+     "score": 94,
+     "opponent_score": 49
     },
     {
      "id": "401902308",
@@ -2871,10 +2875,12 @@
      "id": "401906814",
      "start": "2026-12-29T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "UL Monroe",
-     "opponent_id": "2433"
+     "opponent_id": "2433",
+     "score": 69,
+     "opponent_score": 60
     },
     {
      "id": "401902306",
@@ -7964,10 +7970,12 @@
      "id": "401921138",
      "start": "2026-12-29T00:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Mississippi Valley State",
-     "opponent_id": "2400"
+     "opponent_id": "2400",
+     "score": 93,
+     "opponent_score": 55
     },
     {
      "id": "401922774",
@@ -11094,10 +11102,12 @@
      "id": "401911400",
      "start": "2026-12-29T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Gardner-Webb",
-     "opponent_id": "2241"
+     "opponent_id": "2241",
+     "score": 73,
+     "opponent_score": 60
     },
     {
      "id": "401902306",
@@ -11544,10 +11554,12 @@
      "id": "401921814",
      "start": "2026-12-29T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Washington State",
-     "opponent_id": "265"
+     "opponent_id": "265",
+     "score": 86,
+     "opponent_score": 63
     },
     {
      "id": "401902304",

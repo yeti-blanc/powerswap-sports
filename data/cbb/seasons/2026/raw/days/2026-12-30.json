@@ -303,21 +303,6 @@
    }
   },
   {
-   "id": "401925667",
-   "start": "2026-12-30T23:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2011",
-    "name": "Alabama State"
-   },
-   "away": {
-    "id": "2625",
-    "name": "Talladega"
-   }
-  },
-  {
    "id": "401911834",
    "start": "2026-12-31T00:00Z",
    "time_valid": true,
@@ -420,6 +405,21 @@
    "away": {
     "id": "2142",
     "name": "Colgate"
+   }
+  },
+  {
+   "id": "401925667",
+   "start": "2026-12-31T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2011",
+    "name": "Alabama State"
+   },
+   "away": {
+    "id": "2625",
+    "name": "Talladega"
    }
   },
   {
