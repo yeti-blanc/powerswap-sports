@@ -5,22 +5,24 @@
    "id": "401918095",
    "start": "2026-12-29T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "228",
-    "name": "Clemson"
+    "name": "Clemson",
+    "score": 65
    },
    "away": {
     "id": "258",
-    "name": "Virginia"
+    "name": "Virginia",
+    "score": 74
    }
   },
   {
    "id": "401919046",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "197",
@@ -35,7 +37,7 @@
    "id": "401919855",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "159",
@@ -50,22 +52,24 @@
    "id": "401920361",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2803",
-    "name": "Bryant"
+    "name": "Bryant",
+    "score": 51
    },
    "away": {
     "id": "108",
-    "name": "Harvard"
+    "name": "Harvard",
+    "score": 75
    }
   },
   {
    "id": "401920875",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2885",
@@ -80,7 +84,7 @@
    "id": "401920911",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "48",
@@ -95,7 +99,7 @@
    "id": "401922295",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2427",
@@ -110,22 +114,24 @@
    "id": "401923451",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2349",
-    "name": "UMass Lowell"
+    "name": "UMass Lowell",
+    "score": 85
    },
    "away": {
     "id": "108842",
-    "name": "Emerson"
+    "name": "Emerson",
+    "score": 52
    }
   },
   {
    "id": "401925102",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "248",
@@ -140,7 +146,7 @@
    "id": "401928847",
    "start": "2026-12-29T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "195",
