@@ -273,21 +273,6 @@
    }
   },
   {
-   "id": "401917961",
-   "start": "2027-01-02T18:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": "2046",
-    "name": "Austin Peay"
-   }
-  },
-  {
    "id": "401918104",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
@@ -558,6 +543,21 @@
    }
   },
   {
+   "id": "401917961",
+   "start": "2027-01-02T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": "2046",
+    "name": "Austin Peay"
+   }
+  },
+  {
    "id": "401918103",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
@@ -780,6 +780,21 @@
    "away": {
     "id": "2428",
     "name": "North Carolina Central"
+   }
+  },
+  {
+   "id": "401927637",
+   "start": "2027-01-02T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "5",
+    "name": "UAB"
+   },
+   "away": {
+    "id": "151",
+    "name": "East Carolina"
    }
   },
   {
@@ -1245,21 +1260,6 @@
    "away": {
     "id": "179",
     "name": "St. Bonaventure"
-   }
-  },
-  {
-   "id": "401927637",
-   "start": "2027-01-02T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "5",
-    "name": "UAB"
-   },
-   "away": {
-    "id": "151",
-    "name": "East Carolina"
    }
   },
   {
