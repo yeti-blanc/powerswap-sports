@@ -2,51 +2,6 @@
  "date": "2027-01-02",
  "games": [
   {
-   "id": "401911422",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "23",
-    "name": "San José State"
-   },
-   "away": {
-    "id": "62",
-    "name": "Hawaii"
-   }
-  },
-  {
-   "id": "401917598",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2501",
-    "name": "Portland"
-   },
-   "away": {
-    "id": "2492",
-    "name": "Pepperdine"
-   }
-  },
-  {
-   "id": "401925719",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "50",
-    "name": "Florida A&M"
-   },
-   "away": {
-    "id": "2065",
-    "name": "Bethune-Cookman"
-   }
-  },
-  {
    "id": "401925845",
    "start": "2027-01-02T05:00Z",
    "time_valid": false,
@@ -59,66 +14,6 @@
    "away": {
     "id": "2379",
     "name": "Maryland Eastern Shore"
-   }
-  },
-  {
-   "id": "401925929",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "47",
-    "name": "Howard"
-   },
-   "away": {
-    "id": "2569",
-    "name": "South Carolina State"
-   }
-  },
-  {
-   "id": "401926122",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2504",
-    "name": "Prairie View A&M"
-   },
-   "away": {
-    "id": "2755",
-    "name": "Grambling"
-   }
-  },
-  {
-   "id": "401928364",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2640",
-    "name": "Texas Southern"
-   },
-   "away": {
-    "id": "2582",
-    "name": "Southern"
-   }
-  },
-  {
-   "id": "401902306",
-   "start": "2027-01-02T17:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "201",
-    "name": "Oklahoma"
-   },
-   "away": {
-    "id": "96",
-    "name": "Kentucky"
    }
   },
   {
@@ -135,6 +30,22 @@
     "id": "119",
     "name": "Towson"
    }
+  },
+  {
+   "id": "401913273",
+   "start": "2027-01-02T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2349",
+    "name": "UMass Lowell"
+   },
+   "away": {
+    "id": "160",
+    "name": "New Hampshire"
+   },
+   "note": "Holiday Hoops Classic"
   },
   {
    "id": "401918105",
@@ -197,6 +108,21 @@
    }
   },
   {
+   "id": "401922769",
+   "start": "2027-01-02T17:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "66",
+    "name": "Iowa State"
+   },
+   "away": {
+    "id": "12",
+    "name": "Arizona"
+   }
+  },
+  {
    "id": "401922772",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
@@ -224,6 +150,21 @@
    "away": {
     "id": "2641",
     "name": "Texas Tech"
+   }
+  },
+  {
+   "id": "401927217",
+   "start": "2027-01-02T17:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2670",
+    "name": "VCU"
+   },
+   "away": {
+    "id": "2184",
+    "name": "Duquesne"
    }
   },
   {
@@ -404,21 +345,6 @@
    "away": {
     "id": "277",
     "name": "West Virginia"
-   }
-  },
-  {
-   "id": "401902309",
-   "start": "2027-01-02T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2633",
-    "name": "Tennessee"
-   },
-   "away": {
-    "id": "238",
-    "name": "Vanderbilt"
    }
   },
   {
@@ -614,21 +540,6 @@
    "away": {
     "id": "261",
     "name": "Vermont"
-   }
-  },
-  {
-   "id": "401913273",
-   "start": "2027-01-02T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2349",
-    "name": "UMass Lowell"
-   },
-   "away": {
-    "id": "160",
-    "name": "New Hampshire"
    }
   },
   {
@@ -857,6 +768,21 @@
    }
   },
   {
+   "id": "401925904",
+   "start": "2027-01-02T19:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2450",
+    "name": "Norfolk State"
+   },
+   "away": {
+    "id": "2428",
+    "name": "North Carolina Central"
+   }
+  },
+  {
    "id": "401927638",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
@@ -1052,6 +978,21 @@
    }
   },
   {
+   "id": "401925719",
+   "start": "2027-01-02T20:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "50",
+    "name": "Florida A&M"
+   },
+   "away": {
+    "id": "2065",
+    "name": "Bethune-Cookman"
+   }
+  },
+  {
    "id": "401921896",
    "start": "2027-01-02T20:45Z",
    "time_valid": true,
@@ -1079,6 +1020,21 @@
    "away": {
     "id": "142",
     "name": "Missouri"
+   }
+  },
+  {
+   "id": "401902306",
+   "start": "2027-01-02T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "201",
+    "name": "Oklahoma"
+   },
+   "away": {
+    "id": "96",
+    "name": "Kentucky"
    }
   },
   {
@@ -1172,6 +1128,21 @@
    }
   },
   {
+   "id": "401917395",
+   "start": "2027-01-02T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "27",
+    "name": "UC Riverside"
+   },
+   "away": {
+    "id": "2540",
+    "name": "UC Santa Barbara"
+   }
+  },
+  {
    "id": "401917397",
    "start": "2027-01-02T21:00Z",
    "time_valid": true,
@@ -1229,21 +1200,6 @@
    "away": {
     "id": "254",
     "name": "Utah"
-   }
-  },
-  {
-   "id": "401925645",
-   "start": "2027-01-02T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2010",
-    "name": "Alabama A&M"
-   },
-   "away": {
-    "id": "2029",
-    "name": "Arkansas-Pine Bluff"
    }
   },
   {
@@ -1397,18 +1353,18 @@
    }
   },
   {
-   "id": "401925904",
+   "id": "401925929",
    "start": "2027-01-02T21:30Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "2450",
-    "name": "Norfolk State"
+    "id": "47",
+    "name": "Howard"
    },
    "away": {
-    "id": "2428",
-    "name": "North Carolina Central"
+    "id": "2569",
+    "name": "South Carolina State"
    }
   },
   {
@@ -1439,6 +1395,21 @@
    "away": {
     "id": "98",
     "name": "Western Kentucky"
+   }
+  },
+  {
+   "id": "401911422",
+   "start": "2027-01-02T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "23",
+    "name": "San José State"
+   },
+   "away": {
+    "id": "62",
+    "name": "Hawaii"
    }
   },
   {
@@ -1562,6 +1533,36 @@
    }
   },
   {
+   "id": "401925645",
+   "start": "2027-01-02T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2010",
+    "name": "Alabama A&M"
+   },
+   "away": {
+    "id": "2029",
+    "name": "Arkansas-Pine Bluff"
+   }
+  },
+  {
+   "id": "401928364",
+   "start": "2027-01-02T22:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2640",
+    "name": "Texas Southern"
+   },
+   "away": {
+    "id": "2582",
+    "name": "Southern"
+   }
+  },
+  {
    "id": "401929408",
    "start": "2027-01-02T22:00Z",
    "time_valid": true,
@@ -1604,6 +1605,21 @@
    "away": {
     "id": "357",
     "name": "Texas A&M-Corpus Christi"
+   }
+  },
+  {
+   "id": "401926122",
+   "start": "2027-01-02T22:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2504",
+    "name": "Prairie View A&M"
+   },
+   "away": {
+    "id": "2755",
+    "name": "Grambling"
    }
   },
   {
@@ -1847,18 +1863,18 @@
    }
   },
   {
-   "id": "401927217",
-   "start": "2027-01-03T00:00Z",
+   "id": "401902309",
+   "start": "2027-01-03T01:00Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "2670",
-    "name": "VCU"
+    "id": "2633",
+    "name": "Tennessee"
    },
    "away": {
-    "id": "2184",
-    "name": "Duquesne"
+    "id": "238",
+    "name": "Vanderbilt"
    }
   },
   {
@@ -1922,18 +1938,18 @@
    }
   },
   {
-   "id": "401917395",
+   "id": "401917598",
    "start": "2027-01-03T01:00Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "27",
-    "name": "UC Riverside"
+    "id": "2501",
+    "name": "Portland"
    },
    "away": {
-    "id": "2540",
-    "name": "UC Santa Barbara"
+    "id": "2492",
+    "name": "Pepperdine"
    }
   },
   {
@@ -1964,21 +1980,6 @@
    "away": {
     "id": "526",
     "name": "Florida Gulf Coast"
-   }
-  },
-  {
-   "id": "401922769",
-   "start": "2027-01-03T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "66",
-    "name": "Iowa State"
-   },
-   "away": {
-    "id": "12",
-    "name": "Arizona"
    }
   },
   {
