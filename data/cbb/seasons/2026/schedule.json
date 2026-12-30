@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-29T15:45:31-05:00",
+ "generated_at": "2026-12-29T20:44:18-05:00",
  "today": "2026-12-29",
  "current_week": "week9",
  "weeks": {
@@ -449,7 +449,7 @@
      "id": "401921190",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Pennsylvania",
      "opponent_id": "219"
@@ -1359,7 +1359,7 @@
      "id": "401918094",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Miami",
      "opponent_id": "2390"
@@ -2263,10 +2263,12 @@
      "id": "401926137",
      "start": "2026-12-29T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Delaware State",
-     "opponent_id": "2169"
+     "opponent_id": "2169",
+     "score": 104,
+     "opponent_score": 51
     },
     {
      "id": "401921898",
@@ -2715,10 +2717,12 @@
      "id": "401919046",
      "start": "2026-12-29T19:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Houston Christian",
-     "opponent_id": "2277"
+     "opponent_id": "2277",
+     "score": 87,
+     "opponent_score": 52
     },
     {
      "id": "401922771",
@@ -3389,7 +3393,7 @@
      "id": "401928839",
      "start": "2026-12-30T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Fairleigh Dickinson",
      "opponent_id": "161"
@@ -3817,7 +3821,7 @@
      "id": "401920731",
      "start": "2026-12-30T01:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "South Dakota",
      "opponent_id": "233"
@@ -4042,7 +4046,7 @@
      "id": "401909795",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "LSU New Orleans",
      "opponent_id": "2443"
@@ -4267,7 +4271,7 @@
      "id": "401909806",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Omaha",
      "opponent_id": "2437"
@@ -4712,7 +4716,7 @@
      "id": "401921830",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Alcorn State",
      "opponent_id": "2016"
@@ -4925,7 +4929,7 @@
      "id": "401909758",
      "start": "2026-12-30T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Mississippi Valley State",
      "opponent_id": "2400"
@@ -5162,7 +5166,7 @@
      "id": "401918094",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "NC State",
      "opponent_id": "152"
@@ -5377,7 +5381,7 @@
      "id": "401920815",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Prairie View A&M",
      "opponent_id": "2504"
@@ -5613,10 +5617,12 @@
      "id": "401925102",
      "start": "2026-12-29T19:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Texas A&M-Corpus Christi",
-     "opponent_id": "357"
+     "opponent_id": "357",
+     "score": 95,
+     "opponent_score": 58
     },
     {
      "id": "401922773",
@@ -5838,7 +5844,7 @@
      "id": "401906875",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "East Texas A&M",
      "opponent_id": "2837"
@@ -7651,7 +7657,7 @@
      "id": "401919055",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Oral Roberts",
      "opponent_id": "198"
@@ -7876,7 +7882,7 @@
      "id": "401906859",
      "start": "2026-12-30T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Norfolk State",
      "opponent_id": "2450"
@@ -9666,7 +9672,7 @@
      "id": "401913534",
      "start": "2026-12-30T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Seattle U",
      "opponent_id": "2547"
@@ -10133,10 +10139,12 @@
      "id": "401918093",
      "start": "2026-12-29T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Syracuse",
-     "opponent_id": "183"
+     "opponent_id": "183",
+     "score": 67,
+     "opponent_score": 53
     },
     {
      "id": "401918113",
@@ -10360,10 +10368,12 @@
      "id": "401906778",
      "start": "2026-12-29T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Long Island University",
-     "opponent_id": "112358"
+     "opponent_id": "112358",
+     "score": 77,
+     "opponent_score": 48
     },
     {
      "id": "401902310",
@@ -10584,7 +10594,7 @@
      "id": "401909782",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "New Hampshire",
      "opponent_id": "160"
@@ -10808,7 +10818,7 @@
      "id": "401925111",
      "start": "2026-12-30T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "UT Rio Grande Valley",
      "opponent_id": "292"

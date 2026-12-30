@@ -22,30 +22,34 @@
    "id": "401919046",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "197",
-    "name": "Oklahoma State"
+    "name": "Oklahoma State",
+    "score": 87
    },
    "away": {
     "id": "2277",
-    "name": "Houston Christian"
+    "name": "Houston Christian",
+    "score": 52
    }
   },
   {
    "id": "401919855",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "159",
-    "name": "Dartmouth"
+    "name": "Dartmouth",
+    "score": 47
    },
    "away": {
     "id": "284",
-    "name": "Stonehill"
+    "name": "Stonehill",
+    "score": 55
    }
   },
   {
@@ -69,45 +73,51 @@
    "id": "401920875",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2885",
-    "name": "NJIT"
+    "name": "NJIT",
+    "score": 102
    },
    "away": {
     "id": "66786",
-    "name": "Saint Elizabeth"
+    "name": "Saint Elizabeth",
+    "score": 70
    }
   },
   {
    "id": "401920911",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "48",
-    "name": "Delaware"
+    "name": "Delaware",
+    "score": 77
    },
    "away": {
     "id": "111179",
-    "name": "Georgian Court"
+    "name": "Georgian Court",
+    "score": 56
    }
   },
   {
    "id": "401922295",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2427",
-    "name": "UNC Asheville"
+    "name": "UNC Asheville",
+    "score": 111
    },
    "away": {
     "id": "130241",
-    "name": "Spartanburg Methodist"
+    "name": "Spartanburg Methodist",
+    "score": 48
    }
   },
   {
@@ -131,247 +141,279 @@
    "id": "401925102",
    "start": "2026-12-29T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "248",
-    "name": "Houston"
+    "name": "Houston",
+    "score": 95
    },
    "away": {
     "id": "357",
-    "name": "Texas A&M-Corpus Christi"
+    "name": "Texas A&M-Corpus Christi",
+    "score": 58
    }
   },
   {
    "id": "401928847",
    "start": "2026-12-29T20:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "195",
-    "name": "Ohio"
+    "name": "Ohio",
+    "score": 109
    },
    "away": {
     "id": null,
-    "name": "Bryant & Stratton (OH)"
+    "name": "Bryant & Stratton (OH)",
+    "score": 63
    }
   },
   {
    "id": "401911068",
    "start": "2026-12-29T20:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2117",
-    "name": "Central Michigan"
+    "name": "Central Michigan",
+    "score": 92
    },
    "away": {
     "id": "2391",
-    "name": "Michigan-Dearborn"
+    "name": "Michigan-Dearborn",
+    "score": 75
    }
   },
   {
    "id": "401921752",
    "start": "2026-12-29T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2132",
-    "name": "Cincinnati"
+    "name": "Cincinnati",
+    "score": 94
    },
    "away": {
     "id": "2065",
-    "name": "Bethune-Cookman"
+    "name": "Bethune-Cookman",
+    "score": 59
    }
   },
   {
    "id": "401929416",
    "start": "2026-12-29T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2640",
-    "name": "Texas Southern"
+    "name": "Texas Southern",
+    "score": 89
    },
    "away": {
     "id": "130174",
-    "name": "Texas A&M-San Antonio"
+    "name": "Texas A&M-San Antonio",
+    "score": 81
    }
   },
   {
    "id": "401906778",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "57",
-    "name": "Florida"
+    "name": "Florida",
+    "score": 77
    },
    "away": {
     "id": "112358",
-    "name": "Long Island University"
+    "name": "Long Island University",
+    "score": 48
    }
   },
   {
    "id": "401911065",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "189",
-    "name": "Bowling Green"
+    "name": "Bowling Green",
+    "score": 99
    },
    "away": {
     "id": "486",
-    "name": "Aquinas"
+    "name": "Aquinas",
+    "score": 57
    }
   },
   {
    "id": "401911285",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2066",
-    "name": "Binghamton"
+    "name": "Binghamton",
+    "score": 88
    },
    "away": {
     "id": "2374",
-    "name": "Marywood"
+    "name": "Marywood",
+    "score": 59
    }
   },
   {
    "id": "401911318",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "225",
-    "name": "Brown"
+    "name": "Brown",
+    "score": 62
    },
    "away": {
     "id": "311",
-    "name": "Maine"
+    "name": "Maine",
+    "score": 46
    }
   },
   {
    "id": "401918093",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "52",
-    "name": "Florida State"
+    "name": "Florida State",
+    "score": 67
    },
    "away": {
     "id": "183",
-    "name": "Syracuse"
+    "name": "Syracuse",
+    "score": 53
    }
   },
   {
    "id": "401921092",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2378",
-    "name": "UMBC"
+    "name": "UMBC",
+    "score": 63
    },
    "away": {
     "id": "2154",
-    "name": "Coppin State"
+    "name": "Coppin State",
+    "score": 75
    }
   },
   {
    "id": "401921824",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2579",
-    "name": "South Carolina"
+    "name": "South Carolina",
+    "score": 99
    },
    "away": {
     "id": "2569",
-    "name": "South Carolina State"
+    "name": "South Carolina State",
+    "score": 63
    }
   },
   {
    "id": "401926137",
    "start": "2026-12-29T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "164",
-    "name": "Rutgers"
+    "name": "Rutgers",
+    "score": 104
    },
    "away": {
     "id": "2169",
-    "name": "Delaware State"
+    "name": "Delaware State",
+    "score": 51
    }
   },
   {
    "id": "401916302",
    "start": "2026-12-29T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "120",
-    "name": "Maryland"
+    "name": "Maryland",
+    "score": 70
    },
    "away": {
     "id": "2515",
-    "name": "Radford"
+    "name": "Radford",
+    "score": 53
    }
   },
   {
    "id": "401923321",
    "start": "2026-12-29T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "399",
-    "name": "UAlbany"
+    "name": "UAlbany",
+    "score": 75
    },
    "away": {
     "id": "171",
-    "name": "Columbia"
+    "name": "Columbia",
+    "score": 80
    }
   },
   {
    "id": "401925070",
    "start": "2026-12-29T23:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2447",
-    "name": "Nicholls"
+    "name": "Nicholls",
+    "score": 107
    },
    "away": {
     "id": "128256",
-    "name": "College Of Biblical Studies"
+    "name": "College Of Biblical Studies",
+    "score": 81
    }
   },
   {
    "id": "401906790",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "61",
@@ -386,7 +428,7 @@
    "id": "401906859",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2633",
@@ -401,7 +443,7 @@
    "id": "401909758",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "239",
@@ -416,7 +458,7 @@
    "id": "401911066",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2050",
@@ -431,7 +473,7 @@
    "id": "401913534",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "356",
@@ -446,22 +488,24 @@
    "id": "401919792",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2330",
-    "name": "Le Moyne"
+    "name": "Le Moyne",
+    "score": 125
    },
    "away": {
     "id": "131649",
-    "name": "Suny Esf"
+    "name": "Suny Esf",
+    "score": 51
    }
   },
   {
    "id": "401920700",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "261",
@@ -476,7 +520,7 @@
    "id": "401920929",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "116",
@@ -488,25 +532,10 @@
    }
   },
   {
-   "id": "401921196",
-   "start": "2026-12-30T00:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2771",
-    "name": "Merrimack"
-   },
-   "away": {
-    "id": "314",
-    "name": "Iona"
-   }
-  },
-  {
    "id": "401922521",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "282",
@@ -521,7 +550,7 @@
    "id": "401922524",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2057",
@@ -536,7 +565,7 @@
    "id": "401924767",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2217",
@@ -551,7 +580,7 @@
    "id": "401924864",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2520",
@@ -566,7 +595,7 @@
    "id": "401924916",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2439",
@@ -581,22 +610,24 @@
    "id": "401925753",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2115",
-    "name": "Central Connecticut"
+    "name": "Central Connecticut",
+    "score": 91
    },
    "away": {
     "id": null,
-    "name": "Elms"
+    "name": "Elms",
+    "score": 54
    }
   },
   {
    "id": "401926831",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2275",
@@ -611,7 +642,7 @@
    "id": "401928839",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "222",
@@ -626,22 +657,24 @@
    "id": "401928844",
    "start": "2026-12-30T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "193",
-    "name": "Miami (Ohio)"
+    "name": "Miami (Ohio)",
+    "score": 102
    },
    "away": {
     "id": null,
-    "name": "Union Commonwealth (KY)"
+    "name": "Union Commonwealth (KY)",
+    "score": 61
    }
   },
   {
    "id": "401911479",
    "start": "2026-12-30T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "23",
@@ -653,10 +686,25 @@
    }
   },
   {
+   "id": "401921196",
+   "start": "2026-12-30T00:30Z",
+   "time_valid": true,
+   "status": "in_progress",
+   "neutral": false,
+   "home": {
+    "id": "2771",
+    "name": "Merrimack"
+   },
+   "away": {
+    "id": "314",
+    "name": "Iona"
+   }
+  },
+  {
    "id": "401925082",
    "start": "2026-12-30T00:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2617",
@@ -671,7 +719,7 @@
    "id": "401906875",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "251",
@@ -686,7 +734,7 @@
    "id": "401909770",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "38",
@@ -701,7 +749,7 @@
    "id": "401909782",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "66",
@@ -716,7 +764,7 @@
    "id": "401909795",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2305",
@@ -731,7 +779,7 @@
    "id": "401909806",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2306",
@@ -746,7 +794,7 @@
    "id": "401911355",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2253",
@@ -761,7 +809,7 @@
    "id": "401916312",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "135",
@@ -776,7 +824,7 @@
    "id": "401917593",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2541",
@@ -791,7 +839,7 @@
    "id": "401918094",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2390",
@@ -806,7 +854,7 @@
    "id": "401919055",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2628",
@@ -821,7 +869,7 @@
    "id": "401919743",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "77",
@@ -836,7 +884,7 @@
    "id": "401920815",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "245",
@@ -851,7 +899,7 @@
    "id": "401921190",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "127",
@@ -866,7 +914,7 @@
    "id": "401921830",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "238",
@@ -881,7 +929,7 @@
    "id": "401922522",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "339",
@@ -896,7 +944,7 @@
    "id": "401922523",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "93",
@@ -911,7 +959,7 @@
    "id": "401925111",
    "start": "2026-12-30T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "8",
@@ -926,7 +974,7 @@
    "id": "401920731",
    "start": "2026-12-30T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2294",
@@ -941,7 +989,7 @@
    "id": "401920805",
    "start": "2026-12-30T01:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2",
