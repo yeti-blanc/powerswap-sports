@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-30T03:41:29-05:00",
+ "generated_at": "2026-12-30T17:28:27-05:00",
  "today": "2026-12-30",
  "current_week": "week9",
  "weeks": {
@@ -675,10 +675,12 @@
      "id": "401925736",
      "start": "2026-12-30T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Toledo",
-     "opponent_id": "2649"
+     "opponent_id": "2649",
+     "score": 86,
+     "opponent_score": 61
     },
     {
      "id": "401921895",
@@ -1596,7 +1598,7 @@
      "id": "401918096",
      "start": "2026-12-30T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "California",
      "opponent_id": "25"
@@ -2072,10 +2074,12 @@
      "id": "401926066",
      "start": "2026-12-30T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "New Haven",
-     "opponent_id": "2441"
+     "opponent_id": "2441",
+     "score": 93,
+     "opponent_score": 53
     },
     {
      "id": "401921896",
@@ -6438,7 +6442,7 @@
      "id": "401920580",
      "start": "2026-12-30T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "DePaul",
      "opponent_id": "305"

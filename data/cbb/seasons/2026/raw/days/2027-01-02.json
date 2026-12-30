@@ -2,21 +2,6 @@
  "date": "2027-01-02",
  "games": [
   {
-   "id": "401925845",
-   "start": "2027-01-02T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2415",
-    "name": "Morgan State"
-   },
-   "away": {
-    "id": "2379",
-    "name": "Maryland Eastern Shore"
-   }
-  },
-  {
    "id": "401905219",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
@@ -1215,6 +1200,21 @@
    "away": {
     "id": "254",
     "name": "Utah"
+   }
+  },
+  {
+   "id": "401925845",
+   "start": "2027-01-02T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2415",
+    "name": "Morgan State"
+   },
+   "away": {
+    "id": "2379",
+    "name": "Maryland Eastern Shore"
    }
   },
   {

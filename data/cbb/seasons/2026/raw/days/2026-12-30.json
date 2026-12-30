@@ -5,127 +5,143 @@
    "id": "401925736",
    "start": "2026-12-30T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "130",
-    "name": "Michigan"
+    "name": "Michigan",
+    "score": 86
    },
    "away": {
     "id": "2649",
-    "name": "Toledo"
+    "name": "Toledo",
+    "score": 61
    }
   },
   {
    "id": "401911837",
    "start": "2026-12-30T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2717",
-    "name": "Western Carolina"
+    "name": "Western Carolina",
+    "score": 73
    },
    "away": {
     "id": "236",
-    "name": "Chattanooga"
+    "name": "Chattanooga",
+    "score": 72
    }
   },
   {
    "id": "401918097",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "87",
-    "name": "Notre Dame"
+    "name": "Notre Dame",
+    "score": 60
    },
    "away": {
     "id": "24",
-    "name": "Stanford"
+    "name": "Stanford",
+    "score": 49
    }
   },
   {
    "id": "401921271",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2352",
-    "name": "Loyola Maryland"
+    "name": "Loyola Maryland",
+    "score": 70
    },
    "away": {
     "id": "104",
-    "name": "Boston University"
+    "name": "Boston University",
+    "score": 77
    }
   },
   {
    "id": "401921291",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "107",
-    "name": "Holy Cross"
+    "name": "Holy Cross",
+    "score": 56
    },
    "away": {
     "id": "349",
-    "name": "Army"
+    "name": "Army",
+    "score": 75
    }
   },
   {
    "id": "401926066",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "158",
-    "name": "Nebraska"
+    "name": "Nebraska",
+    "score": 93
    },
    "away": {
     "id": "2441",
-    "name": "New Haven"
+    "name": "New Haven",
+    "score": 53
    }
   },
   {
    "id": "401927750",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "242",
-    "name": "Rice"
+    "name": "Rice",
+    "score": 60
    },
    "away": {
     "id": "218",
-    "name": "Temple"
+    "name": "Temple",
+    "score": 59
    }
   },
   {
    "id": "401929052",
    "start": "2026-12-30T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2710",
-    "name": "Western Illinois"
+    "name": "Western Illinois",
+    "score": 104
    },
    "away": {
     "id": "510",
-    "name": "Culver-Stockton"
+    "name": "Culver-Stockton",
+    "score": 76
    }
   },
   {
    "id": "401918096",
    "start": "2026-12-30T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "153",
@@ -140,7 +156,7 @@
    "id": "401920580",
    "start": "2026-12-30T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "305",
@@ -155,7 +171,7 @@
    "id": "401921248",
    "start": "2026-12-30T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2426",
@@ -170,7 +186,7 @@
    "id": "401921891",
    "start": "2026-12-30T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "194",
@@ -185,7 +201,7 @@
    "id": "401924926",
    "start": "2026-12-30T21:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2329",
