@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-28T07:53:28-05:00",
+ "generated_at": "2026-12-30T21:55:39-05:00",
  "current_week": "week9",
  "weeks": {
   "week1": {
@@ -5194,7 +5194,7 @@
     },
     {
      "rank": 5,
-     "team": "St. John's",
+     "team": "Providence",
      "lineage": [
       {
        "team": "Arizona",
@@ -5247,11 +5247,17 @@
       {
        "team": "St. John's",
        "held_from": "week8",
-       "held_until": null,
+       "held_until": "week9",
        "team_id": "2599"
+      },
+      {
+       "team": "Providence",
+       "held_from": "week9",
+       "held_until": null,
+       "team_id": "2507"
       }
      ],
-     "team_id": "2599"
+     "team_id": "2507"
     },
     {
      "rank": 6,
@@ -5759,7 +5765,7 @@
     },
     {
      "rank": 24,
-     "team": "USC",
+     "team": "Purdue",
      "lineage": [
       {
        "team": "Vanderbilt",
@@ -5788,11 +5794,17 @@
       {
        "team": "USC",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week9",
        "team_id": "30"
+      },
+      {
+       "team": "Purdue",
+       "held_from": "week9",
+       "held_until": null,
+       "team_id": "2509"
       }
      ],
-     "team_id": "30"
+     "team_id": "2509"
     },
     {
      "rank": 25,
@@ -6751,6 +6763,40 @@
    "winner_home_away": "away",
    "winner_id": "2599",
    "loser_id": "2550"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week9",
+   "winner": "Providence",
+   "loser": "St. John's",
+   "winner_old_rank": null,
+   "loser_old_rank": 5,
+   "winner_new_rank": 5,
+   "loser_new_rank": null,
+   "at": "2026-12-30T23:00Z",
+   "game_id": "401920581",
+   "winner_score": 79,
+   "loser_score": 58,
+   "winner_home_away": "home",
+   "winner_id": "2507",
+   "loser_id": "2599"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week9",
+   "winner": "Purdue",
+   "loser": "USC",
+   "winner_old_rank": null,
+   "loser_old_rank": 24,
+   "winner_new_rank": 24,
+   "loser_new_rank": null,
+   "at": "2026-12-30T23:00Z",
+   "game_id": "401921892",
+   "winner_score": 81,
+   "loser_score": 76,
+   "winner_home_away": "home",
+   "winner_id": "2509",
+   "loser_id": "30"
   }
  ],
  "team_histories": {
@@ -8027,6 +8073,44 @@
     "loser_id": "197"
    }
   ],
+  "Providence": [
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Providence",
+    "loser": "St. John's",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-30T23:00Z",
+    "game_id": "401920581",
+    "winner_score": 79,
+    "loser_score": 58,
+    "winner_home_away": "home",
+    "winner_id": "2507",
+    "loser_id": "2599"
+   }
+  ],
+  "Purdue": [
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Purdue",
+    "loser": "USC",
+    "winner_old_rank": null,
+    "loser_old_rank": 24,
+    "winner_new_rank": 24,
+    "loser_new_rank": null,
+    "at": "2026-12-30T23:00Z",
+    "game_id": "401921892",
+    "winner_score": 81,
+    "loser_score": 76,
+    "winner_home_away": "home",
+    "winner_id": "2509",
+    "loser_id": "30"
+   }
+  ],
   "Rutgers": [
    {
     "kind": "dethrone",
@@ -8222,6 +8306,23 @@
     "winner_home_away": "away",
     "winner_id": "2599",
     "loser_id": "2550"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Providence",
+    "loser": "St. John's",
+    "winner_old_rank": null,
+    "loser_old_rank": 5,
+    "winner_new_rank": 5,
+    "loser_new_rank": null,
+    "at": "2026-12-30T23:00Z",
+    "game_id": "401920581",
+    "winner_score": 79,
+    "loser_score": 58,
+    "winner_home_away": "home",
+    "winner_id": "2507",
+    "loser_id": "2599"
    }
   ],
   "TCU": [
@@ -8527,6 +8628,23 @@
     "winner_home_away": "neutral",
     "winner_id": "30",
     "loser_id": "2641"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Purdue",
+    "loser": "USC",
+    "winner_old_rank": null,
+    "loser_old_rank": 24,
+    "winner_new_rank": 24,
+    "loser_new_rank": null,
+    "at": "2026-12-30T23:00Z",
+    "game_id": "401921892",
+    "winner_score": 81,
+    "loser_score": 76,
+    "winner_home_away": "home",
+    "winner_id": "2509",
+    "loser_id": "30"
    }
   ],
   "Utah State": [
@@ -8763,6 +8881,8 @@
   "North Carolina": "153",
   "Oklahoma": "201",
   "Oklahoma State": "197",
+  "Providence": "2507",
+  "Purdue": "2509",
   "Rutgers": "164",
   "SMU": "2567",
   "Saint Mary's": "2608",
