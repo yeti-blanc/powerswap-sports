@@ -632,21 +632,6 @@
    }
   },
   {
-   "id": "401913427",
-   "start": "2027-01-01T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "70",
-    "name": "Idaho"
-   },
-   "away": {
-    "id": "3101",
-    "name": "Utah Tech"
-   }
-  },
-  {
    "id": "401924727",
    "start": "2027-01-01T01:00Z",
    "time_valid": true,
@@ -689,6 +674,21 @@
    "away": {
     "id": "2634",
     "name": "Tennessee State"
+   }
+  },
+  {
+   "id": "401913427",
+   "start": "2027-01-01T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "70",
+    "name": "Idaho"
+   },
+   "away": {
+    "id": "3101",
+    "name": "Utah Tech"
    }
   },
   {
