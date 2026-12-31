@@ -5,322 +5,364 @@
    "id": "401905212",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2619",
-    "name": "Stony Brook"
+    "name": "Stony Brook",
+    "score": 56
    },
    "away": {
     "id": "2405",
-    "name": "Monmouth"
+    "name": "Monmouth",
+    "score": 54
    }
   },
   {
    "id": "401911957",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2026",
-    "name": "Appalachian State"
+    "name": "Appalachian State",
+    "score": 75
    },
    "away": {
     "id": "2653",
-    "name": "Troy"
+    "name": "Troy",
+    "score": 85
    }
   },
   {
    "id": "401911960",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2247",
-    "name": "Georgia State"
+    "name": "Georgia State",
+    "score": 82
    },
    "away": {
     "id": "2572",
-    "name": "Southern Miss"
+    "name": "Southern Miss",
+    "score": 64
    }
   },
   {
    "id": "401924709",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "171",
-    "name": "Columbia"
+    "name": "Columbia",
+    "score": 112
    },
    "away": {
     "id": "108862",
-    "name": "Sarah Lawrence"
+    "name": "Sarah Lawrence",
+    "score": 52
    }
   },
   {
    "id": "401926829",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2261",
-    "name": "Hampton"
+    "name": "Hampton",
+    "score": 88
    },
    "away": {
     "id": "111926",
-    "name": "Regent"
+    "name": "Regent",
+    "score": 73
    }
   },
   {
    "id": "401932056",
    "start": "2026-12-31T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "47",
-    "name": "Howard"
+    "name": "Howard",
+    "score": 100
    },
    "away": {
     "id": "2075",
-    "name": "Bowie State"
+    "name": "Bowie State",
+    "score": 69
    }
   },
   {
    "id": "401905213",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2729",
-    "name": "William & Mary"
+    "name": "William & Mary",
+    "score": 90
    },
    "away": {
     "id": "2182",
-    "name": "Drexel"
+    "name": "Drexel",
+    "score": 76
    }
   },
   {
    "id": "401905214",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2210",
-    "name": "Elon"
+    "name": "Elon",
+    "score": 65
    },
    "away": {
     "id": "2448",
-    "name": "North Carolina A&T"
+    "name": "North Carolina A&T",
+    "score": 74
    }
   },
   {
    "id": "401905215",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "350",
-    "name": "UNC Wilmington"
+    "name": "UNC Wilmington",
+    "score": 85
    },
    "away": {
     "id": "2097",
-    "name": "Campbell"
+    "name": "Campbell",
+    "score": 78
    }
   },
   {
    "id": "401911961",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "256",
-    "name": "James Madison"
+    "name": "James Madison",
+    "score": 96
    },
    "away": {
     "id": "2032",
-    "name": "Arkansas State"
+    "name": "Arkansas State",
+    "score": 93
    }
   },
   {
    "id": "401911963",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "295",
-    "name": "Old Dominion"
+    "name": "Old Dominion",
+    "score": 68
    },
    "away": {
     "id": "2433",
-    "name": "UL Monroe"
+    "name": "UL Monroe",
+    "score": 61
    }
   },
   {
    "id": "401917947",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2110",
-    "name": "Central Arkansas"
+    "name": "Central Arkansas",
+    "score": 64
    },
    "away": {
     "id": "526",
-    "name": "Florida Gulf Coast"
+    "name": "Florida Gulf Coast",
+    "score": 67
    }
   },
   {
    "id": "401917960",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2511",
-    "name": "Queens University"
+    "name": "Queens University",
+    "score": 86
    },
    "away": {
     "id": "2046",
-    "name": "Austin Peay"
+    "name": "Austin Peay",
+    "score": 70
    }
   },
   {
    "id": "401921113",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "91",
-    "name": "Bellarmine"
+    "name": "Bellarmine",
+    "score": 63
    },
    "away": {
     "id": "2453",
-    "name": "North Alabama"
+    "name": "North Alabama",
+    "score": 73
    }
   },
   {
    "id": "401929393",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2449",
-    "name": "North Dakota State"
+    "name": "North Dakota State",
+    "score": 83
    },
    "away": {
     "id": null,
-    "name": "Concordia (NE)"
+    "name": "Concordia (NE)",
+    "score": 65
    }
   },
   {
    "id": "401929398",
    "start": "2026-12-31T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2437",
-    "name": "Omaha"
+    "name": "Omaha",
+    "score": 93
    },
    "away": {
     "id": "123350",
-    "name": "Park University Gilbert"
+    "name": "Park University Gilbert",
+    "score": 73
    }
   },
   {
    "id": "401911958",
    "start": "2026-12-31T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "324",
-    "name": "Coastal Carolina"
+    "name": "Coastal Carolina",
+    "score": 68
    },
    "away": {
     "id": "2348",
-    "name": "Louisiana Tech"
+    "name": "Louisiana Tech",
+    "score": 86
    }
   },
   {
    "id": "401911959",
    "start": "2026-12-31T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "290",
-    "name": "Georgia Southern"
+    "name": "Georgia Southern",
+    "score": 77
    },
    "away": {
     "id": "309",
-    "name": "Louisiana"
+    "name": "Louisiana",
+    "score": 74
    }
   },
   {
    "id": "401917911",
    "start": "2026-12-31T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "288",
-    "name": "Lipscomb"
+    "name": "Lipscomb",
+    "score": 83
    },
    "away": {
     "id": "2698",
-    "name": "West Georgia"
+    "name": "West Georgia",
+    "score": 74
    }
   },
   {
    "id": "401920885",
    "start": "2026-12-31T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "250",
-    "name": "UT Arlington"
+    "name": "UT Arlington",
+    "score": 65
    },
    "away": {
     "id": "294",
-    "name": "Jacksonville"
+    "name": "Jacksonville",
+    "score": 76
    }
   },
   {
    "id": "401905606",
    "start": "2026-12-31T20:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2534",
-    "name": "Sam Houston State"
+    "name": "Sam Houston State",
+    "score": 70
    },
    "away": {
     "id": "2623",
-    "name": "Missouri State"
+    "name": "Missouri State",
+    "score": 76
    }
   },
   {
    "id": "401905211",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "232",
@@ -335,7 +377,7 @@
    "id": "401905603",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "166",
@@ -350,7 +392,7 @@
    "id": "401911962",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "276",
@@ -365,7 +407,7 @@
    "id": "401913429",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "147",
@@ -380,37 +422,41 @@
    "id": "401913430",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2692",
-    "name": "Weber State"
+    "name": "Weber State",
+    "score": 67
    },
    "away": {
     "id": "2464",
-    "name": "Northern Arizona"
+    "name": "Northern Arizona",
+    "score": 81
    }
   },
   {
    "id": "401917390",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "3084",
-    "name": "Utah Valley"
+    "name": "Utah Valley",
+    "score": 77
    },
    "away": {
     "id": "2934",
-    "name": "Cal State Bakersfield"
+    "name": "Cal State Bakersfield",
+    "score": 64
    }
   },
   {
    "id": "401917391",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "16",
@@ -425,7 +471,7 @@
    "id": "401917975",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2000",
@@ -437,25 +483,10 @@
    }
   },
   {
-   "id": "401922259",
-   "start": "2026-12-31T21:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2697",
-    "name": "West Florida"
-   },
-   "away": {
-    "id": "2198",
-    "name": "Eastern Kentucky"
-   }
-  },
-  {
    "id": "401911547",
    "start": "2026-12-31T21:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2197",
@@ -470,7 +501,7 @@
    "id": "401905604",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "55",
@@ -485,7 +516,7 @@
    "id": "401913426",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "331",
@@ -500,7 +531,7 @@
    "id": "401917386",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "27",
@@ -515,7 +546,7 @@
    "id": "401917387",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2239",
@@ -530,7 +561,7 @@
    "id": "401920582",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "156",
@@ -542,10 +573,25 @@
    }
   },
   {
+   "id": "401922259",
+   "start": "2026-12-31T22:00Z",
+   "time_valid": true,
+   "status": "in_progress",
+   "neutral": false,
+   "home": {
+    "id": "2697",
+    "name": "West Florida"
+   },
+   "away": {
+    "id": "2198",
+    "name": "Eastern Kentucky"
+   }
+  },
+  {
    "id": "401929147",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "21",
