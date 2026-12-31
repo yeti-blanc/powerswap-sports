@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-30T21:55:39-05:00",
+ "generated_at": "2026-12-31T05:00:27-05:00",
  "current_week": "week9",
  "weeks": {
   "week1": {
@@ -5560,7 +5560,7 @@
     },
     {
      "rank": 17,
-     "team": "Xavier",
+     "team": "Georgetown",
      "lineage": [
       {
        "team": "Kansas",
@@ -5583,11 +5583,17 @@
       {
        "team": "Xavier",
        "held_from": "week8",
-       "held_until": null,
+       "held_until": "week9",
        "team_id": "2752"
+      },
+      {
+       "team": "Georgetown",
+       "held_from": "week9",
+       "held_until": null,
+       "team_id": "46"
       }
      ],
-     "team_id": "2752"
+     "team_id": "46"
     },
     {
      "rank": 18,
@@ -6797,6 +6803,23 @@
    "winner_home_away": "home",
    "winner_id": "2509",
    "loser_id": "30"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week9",
+   "winner": "Georgetown",
+   "loser": "Xavier",
+   "winner_old_rank": null,
+   "loser_old_rank": 17,
+   "winner_new_rank": 17,
+   "loser_new_rank": null,
+   "at": "2026-12-31T01:00Z",
+   "game_id": "401920579",
+   "winner_score": 85,
+   "loser_score": 83,
+   "winner_home_away": "home",
+   "winner_id": "46",
+   "loser_id": "2752"
   }
  ],
  "team_histories": {
@@ -7262,6 +7285,25 @@
     "winner_home_away": "neutral",
     "winner_id": "245",
     "loser_id": "52"
+   }
+  ],
+  "Georgetown": [
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Georgetown",
+    "loser": "Xavier",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-31T01:00Z",
+    "game_id": "401920579",
+    "winner_score": 85,
+    "loser_score": 83,
+    "winner_home_away": "home",
+    "winner_id": "46",
+    "loser_id": "2752"
    }
   ],
   "Gonzaga": [
@@ -8844,6 +8886,23 @@
     "winner_home_away": "home",
     "winner_id": "2752",
     "loser_id": "156"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Georgetown",
+    "loser": "Xavier",
+    "winner_old_rank": null,
+    "loser_old_rank": 17,
+    "winner_new_rank": 17,
+    "loser_new_rank": null,
+    "at": "2026-12-31T01:00Z",
+    "game_id": "401920579",
+    "winner_score": 85,
+    "loser_score": 83,
+    "winner_home_away": "home",
+    "winner_id": "46",
+    "loser_id": "2752"
    }
   ]
  },
@@ -8859,6 +8918,7 @@
   "Duke": "150",
   "Florida": "57",
   "Florida State": "52",
+  "Georgetown": "46",
   "Gonzaga": "2250",
   "Houston": "248",
   "Illinois": "356",

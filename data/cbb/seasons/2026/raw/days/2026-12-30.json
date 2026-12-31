@@ -635,150 +635,170 @@
    "id": "401918099",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "259",
-    "name": "Virginia Tech"
+    "name": "Virginia Tech",
+    "score": 80
    },
    "away": {
     "id": "97",
-    "name": "Louisville"
+    "name": "Louisville",
+    "score": 84
    }
   },
   {
    "id": "401920579",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "46",
-    "name": "Georgetown"
+    "name": "Georgetown",
+    "score": 85
    },
    "away": {
     "id": "2752",
-    "name": "Xavier"
+    "name": "Xavier",
+    "score": 83
    }
   },
   {
    "id": "401920899",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "275",
-    "name": "Wisconsin"
+    "name": "Wisconsin",
+    "score": 69
    },
    "away": {
     "id": "36",
-    "name": "Colorado State"
+    "name": "Colorado State",
+    "score": 61
    }
   },
   {
    "id": "401922245",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2031",
-    "name": "Little Rock"
+    "name": "Little Rock",
+    "score": 90
    },
    "away": {
     "id": "56",
-    "name": "Stetson"
+    "name": "Stetson",
+    "score": 88
    }
   },
   {
    "id": "401925644",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2010",
-    "name": "Alabama A&M"
+    "name": "Alabama A&M",
+    "score": 75
    },
    "away": {
     "id": "2730",
-    "name": "William Carey"
+    "name": "William Carey",
+    "score": 78
    }
   },
   {
    "id": "401927335",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2350",
-    "name": "Loyola Chicago"
+    "name": "Loyola Chicago",
+    "score": 93
    },
    "away": {
     "id": "45",
-    "name": "George Washington"
+    "name": "George Washington",
+    "score": 98
    }
   },
   {
    "id": "401927340",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "179",
-    "name": "St. Bonaventure"
+    "name": "St. Bonaventure",
+    "score": 78
    },
    "away": {
     "id": "2670",
-    "name": "VCU"
+    "name": "VCU",
+    "score": 64
    }
   },
   {
    "id": "401927751",
    "start": "2026-12-31T01:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "202",
-    "name": "Tulsa"
+    "name": "Tulsa",
+    "score": 87
    },
    "away": {
     "id": "58",
-    "name": "South Florida"
+    "name": "South Florida",
+    "score": 88
    }
   },
   {
    "id": "401921017",
    "start": "2026-12-31T01:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "140",
-    "name": "Kansas City"
+    "name": "Kansas City",
+    "score": 88
    },
    "away": {
     "id": "2876",
-    "name": "Lincoln (MO)"
+    "name": "Lincoln (MO)",
+    "score": 73
    }
   },
   {
    "id": "401911563",
    "start": "2026-12-31T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2565",
-    "name": "SIU Edwardsville"
+    "name": "SIU Edwardsville",
+    "score": 74
    },
    "away": {
     "id": "2815",
-    "name": "Lindenwood"
+    "name": "Lindenwood",
+    "score": 62
    },
    "note": "Holiday Hoops Classic"
   },
@@ -786,60 +806,68 @@
    "id": "401911577",
    "start": "2026-12-31T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2630",
-    "name": "UT Martin"
+    "name": "UT Martin",
+    "score": 84
    },
    "away": {
     "id": "2413",
-    "name": "Morehead State"
+    "name": "Morehead State",
+    "score": 67
    }
   },
   {
    "id": "401929414",
    "start": "2026-12-31T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "155",
-    "name": "North Dakota"
+    "name": "North Dakota",
+    "score": 129
    },
    "away": {
     "id": "2399",
-    "name": "Minnesota Morris"
+    "name": "Minnesota Morris",
+    "score": 68
    }
   },
   {
    "id": "401927749",
    "start": "2026-12-31T02:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "235",
-    "name": "Memphis"
+    "name": "Memphis",
+    "score": 89
    },
    "away": {
     "id": "151",
-    "name": "East Carolina"
+    "name": "East Carolina",
+    "score": 73
    }
   },
   {
    "id": "401929195",
    "start": "2026-12-31T03:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "204",
-    "name": "Oregon State"
+    "name": "Oregon State",
+    "score": 109
    },
    "away": {
     "id": "2848",
-    "name": "Western Oregon"
+    "name": "Western Oregon",
+    "score": 50
    }
   }
  ]
