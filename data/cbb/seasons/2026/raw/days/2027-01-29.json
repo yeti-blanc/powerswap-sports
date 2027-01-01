@@ -1,0 +1,215 @@
+{
+ "date": "2027-01-29",
+ "games": [
+  {
+   "id": "401927265",
+   "start": "2027-01-29T23:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2168",
+    "name": "Dayton"
+   },
+   "away": {
+    "id": "139",
+    "name": "Saint Louis"
+   }
+  },
+  {
+   "id": "401911122",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "195",
+    "name": "Ohio"
+   },
+   "away": {
+    "id": "193",
+    "name": "Miami (Ohio)"
+   }
+  },
+  {
+   "id": "401911324",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "159",
+    "name": "Dartmouth"
+   },
+   "away": {
+    "id": "225",
+    "name": "Brown"
+   }
+  },
+  {
+   "id": "401911414",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "219",
+    "name": "Pennsylvania"
+   },
+   "away": {
+    "id": "172",
+    "name": "Cornell"
+   }
+  },
+  {
+   "id": "401920365",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "108",
+    "name": "Harvard"
+   },
+   "away": {
+    "id": "43",
+    "name": "Yale"
+   }
+  },
+  {
+   "id": "401920392",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2612",
+    "name": "Saint Peter's"
+   },
+   "away": {
+    "id": "2099",
+    "name": "Canisius"
+   }
+  },
+  {
+   "id": "401920938",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "116",
+    "name": "Mount St. Mary's"
+   },
+   "away": {
+    "id": "2771",
+    "name": "Merrimack"
+   }
+  },
+  {
+   "id": "401921203",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2368",
+    "name": "Marist"
+   },
+   "away": {
+    "id": "314",
+    "name": "Iona"
+   }
+  },
+  {
+   "id": "401924713",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "163",
+    "name": "Princeton"
+   },
+   "away": {
+    "id": "171",
+    "name": "Columbia"
+   }
+  },
+  {
+   "id": "401924790",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2363",
+    "name": "Manhattan"
+   },
+   "away": {
+    "id": "315",
+    "name": "Niagara"
+   }
+  },
+  {
+   "id": "401924867",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2561",
+    "name": "Siena"
+   },
+   "away": {
+    "id": "2514",
+    "name": "Quinnipiac"
+   }
+  },
+  {
+   "id": "401924873",
+   "start": "2027-01-30T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2520",
+    "name": "Rider"
+   },
+   "away": {
+    "id": "2529",
+    "name": "Sacred Heart"
+   }
+  },
+  {
+   "id": "401920624",
+   "start": "2027-01-30T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2599",
+    "name": "St. John's"
+   },
+   "away": {
+    "id": "41",
+    "name": "Connecticut"
+   }
+  },
+  {
+   "id": "401905721",
+   "start": "2027-01-30T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "155",
+    "name": "North Dakota"
+   },
+   "away": {
+    "id": "2449",
+    "name": "North Dakota State"
+   }
+  }
+ ]
+}

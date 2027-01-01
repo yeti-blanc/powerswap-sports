@@ -2,51 +2,6 @@
  "date": "2027-01-04",
  "games": [
   {
-   "id": "401926123",
-   "start": "2027-01-04T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2504",
-    "name": "Prairie View A&M"
-   },
-   "away": {
-    "id": "2582",
-    "name": "Southern"
-   }
-  },
-  {
-   "id": "401928394",
-   "start": "2027-01-04T05:00Z",
-   "time_valid": false,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2640",
-    "name": "Texas Southern"
-   },
-   "away": {
-    "id": "2755",
-    "name": "Grambling"
-   }
-  },
-  {
-   "id": "401919815",
-   "start": "2027-01-04T18:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2441",
-    "name": "New Haven"
-   },
-   "away": {
-    "id": "112358",
-    "name": "Long Island University"
-   }
-  },
-  {
    "id": "401911410",
    "start": "2027-01-04T23:00Z",
    "time_valid": true,
@@ -137,6 +92,21 @@
    }
   },
   {
+   "id": "401919815",
+   "start": "2027-01-05T00:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2441",
+    "name": "New Haven"
+   },
+   "away": {
+    "id": "112358",
+    "name": "Long Island University"
+   }
+  },
+  {
    "id": "401920825",
    "start": "2027-01-05T00:00Z",
    "time_valid": true,
@@ -212,21 +182,6 @@
    }
   },
   {
-   "id": "401925036",
-   "start": "2027-01-05T00:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2377",
-    "name": "McNeese"
-   },
-   "away": {
-    "id": "2617",
-    "name": "Stephen F. Austin"
-   }
-  },
-  {
    "id": "401925071",
    "start": "2027-01-05T00:30Z",
    "time_valid": true,
@@ -242,8 +197,38 @@
    }
   },
   {
+   "id": "401924960",
+   "start": "2027-01-05T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "357",
+    "name": "Texas A&M-Corpus Christi"
+   },
+   "away": {
+    "id": "2277",
+    "name": "Houston Christian"
+   }
+  },
+  {
+   "id": "401926123",
+   "start": "2027-01-05T01:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2504",
+    "name": "Prairie View A&M"
+   },
+   "away": {
+    "id": "2582",
+    "name": "Southern"
+   }
+  },
+  {
    "id": "401925646",
-   "start": "2027-01-05T00:30Z",
+   "start": "2027-01-05T01:30Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
@@ -257,18 +242,33 @@
    }
   },
   {
-   "id": "401924960",
-   "start": "2027-01-05T01:00Z",
+   "id": "401928394",
+   "start": "2027-01-05T01:30Z",
    "time_valid": true,
    "status": "scheduled",
    "neutral": false,
    "home": {
-    "id": "357",
-    "name": "Texas A&M-Corpus Christi"
+    "id": "2640",
+    "name": "Texas Southern"
    },
    "away": {
-    "id": "2277",
-    "name": "Houston Christian"
+    "id": "2755",
+    "name": "Grambling"
+   }
+  },
+  {
+   "id": "401925036",
+   "start": "2027-01-05T02:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2377",
+    "name": "McNeese"
+   },
+   "away": {
+    "id": "2617",
+    "name": "Stephen F. Austin"
    }
   }
  ]

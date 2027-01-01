@@ -753,45 +753,51 @@
    "id": "401911711",
    "start": "2027-01-01T01:45Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "88",
-    "name": "Southern Indiana"
+    "name": "Southern Indiana",
+    "score": 67
    },
    "away": {
     "id": "2634",
-    "name": "Tennessee State"
+    "name": "Tennessee State",
+    "score": 80
    }
   },
   {
    "id": "401913427",
    "start": "2027-01-01T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "70",
-    "name": "Idaho"
+    "name": "Idaho",
+    "score": 94
    },
    "away": {
     "id": "3101",
-    "name": "Utah Tech"
+    "name": "Utah Tech",
+    "score": 76
    }
   },
   {
    "id": "401917389",
    "start": "2027-01-01T02:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2856",
-    "name": "California Baptist"
+    "name": "California Baptist",
+    "score": 57
    },
    "away": {
     "id": "2540",
-    "name": "UC Santa Barbara"
+    "name": "UC Santa Barbara",
+    "score": 64
    }
   }
  ]
