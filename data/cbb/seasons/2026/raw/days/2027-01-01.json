@@ -5,7 +5,7 @@
    "id": "401920284",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2368",
@@ -20,7 +20,7 @@
    "id": "401924032",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2737",
@@ -35,7 +35,7 @@
    "id": "401924034",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2908",
@@ -50,7 +50,7 @@
    "id": "401924783",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2363",
@@ -65,7 +65,7 @@
    "id": "401924849",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2529",
@@ -80,7 +80,7 @@
    "id": "401924865",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2514",
