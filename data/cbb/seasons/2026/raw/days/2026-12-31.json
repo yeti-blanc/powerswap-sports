@@ -362,60 +362,68 @@
    "id": "401905211",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "232",
-    "name": "Charleston"
+    "name": "Charleston",
+    "score": 102
    },
    "away": {
     "id": "111",
-    "name": "Northeastern"
+    "name": "Northeastern",
+    "score": 79
    }
   },
   {
    "id": "401905603",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "166",
-    "name": "New Mexico State"
+    "name": "New Mexico State",
+    "score": 71
    },
    "away": {
     "id": "2229",
-    "name": "Florida International"
+    "name": "Florida International",
+    "score": 82
    }
   },
   {
    "id": "401911962",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "276",
-    "name": "Marshall"
+    "name": "Marshall",
+    "score": 70
    },
    "away": {
     "id": "6",
-    "name": "South Alabama"
+    "name": "South Alabama",
+    "score": 73
    }
   },
   {
    "id": "401913429",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "147",
-    "name": "Montana State"
+    "name": "Montana State",
+    "score": 79
    },
    "away": {
     "id": "2502",
-    "name": "Portland State"
+    "name": "Portland State",
+    "score": 74
    }
   },
   {
@@ -456,262 +464,296 @@
    "id": "401917391",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "16",
-    "name": "Sacramento State"
+    "name": "Sacramento State",
+    "score": 66
    },
    "away": {
     "id": "2463",
-    "name": "Cal State Northridge"
+    "name": "Cal State Northridge",
+    "score": 81
    }
   },
   {
    "id": "401917975",
    "start": "2026-12-31T21:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2000",
-    "name": "Abilene Christian"
+    "name": "Abilene Christian",
+    "score": 69
    },
    "away": {
     "id": "2454",
-    "name": "North Florida"
+    "name": "North Florida",
+    "score": 76
    }
   },
   {
    "id": "401911547",
    "start": "2026-12-31T21:30Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2197",
-    "name": "Eastern Illinois"
+    "name": "Eastern Illinois",
+    "score": 64
    },
    "away": {
     "id": "2546",
-    "name": "Southeast Missouri State"
+    "name": "Southeast Missouri State",
+    "score": 88
    }
   },
   {
    "id": "401905604",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "55",
-    "name": "Jacksonville State"
+    "name": "Jacksonville State",
+    "score": 62
    },
    "away": {
     "id": "2393",
-    "name": "Middle Tennessee"
+    "name": "Middle Tennessee",
+    "score": 61
    }
   },
   {
    "id": "401913426",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "331",
-    "name": "Eastern Washington"
+    "name": "Eastern Washington",
+    "score": 93
    },
    "away": {
     "id": "253",
-    "name": "Southern Utah"
+    "name": "Southern Utah",
+    "score": 84
    }
   },
   {
    "id": "401917386",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "27",
-    "name": "UC Riverside"
+    "name": "UC Riverside",
+    "score": 70
    },
    "away": {
     "id": "13",
-    "name": "Cal Poly"
+    "name": "Cal Poly",
+    "score": 73
    }
   },
   {
    "id": "401917387",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2239",
-    "name": "Cal State Fullerton"
+    "name": "Cal State Fullerton",
+    "score": 92
    },
    "away": {
     "id": "28",
-    "name": "UC San Diego"
+    "name": "UC San Diego",
+    "score": 101
    }
   },
   {
    "id": "401920582",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "156",
-    "name": "Creighton"
+    "name": "Creighton",
+    "score": 91
    },
    "away": {
     "id": "269",
-    "name": "Marquette"
+    "name": "Marquette",
+    "score": 81
    }
   },
   {
    "id": "401922259",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2697",
-    "name": "West Florida"
+    "name": "West Florida",
+    "score": 69
    },
    "away": {
     "id": "2198",
-    "name": "Eastern Kentucky"
+    "name": "Eastern Kentucky",
+    "score": 70
    }
   },
   {
    "id": "401929147",
    "start": "2026-12-31T22:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "21",
-    "name": "San Diego State"
+    "name": "San Diego State",
+    "score": 99
    },
    "away": {
     "id": "109670",
-    "name": "Life Pacific"
+    "name": "Life Pacific",
+    "score": 67
    }
   },
   {
    "id": "401905605",
    "start": "2026-12-31T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "338",
-    "name": "Kennesaw State"
+    "name": "Kennesaw State",
+    "score": 61
    },
    "away": {
     "id": "98",
-    "name": "Western Kentucky"
+    "name": "Western Kentucky",
+    "score": 65
    }
   },
   {
    "id": "401913428",
    "start": "2026-12-31T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "149",
-    "name": "Montana"
+    "name": "Montana",
+    "score": 80
    },
    "away": {
     "id": "2458",
-    "name": "Northern Colorado"
+    "name": "Northern Colorado",
+    "score": 71
    }
   },
   {
    "id": "401917388",
    "start": "2026-12-31T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "299",
-    "name": "Long Beach State"
+    "name": "Long Beach State",
+    "score": 51
    },
    "away": {
     "id": "300",
-    "name": "UC Irvine"
+    "name": "UC Irvine",
+    "score": 59
    }
   },
   {
    "id": "401927752",
    "start": "2026-12-31T23:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2226",
-    "name": "Florida Atlantic"
+    "name": "Florida Atlantic",
+    "score": 82
    },
    "away": {
     "id": "2429",
-    "name": "Charlotte"
+    "name": "Charlotte",
+    "score": 77
    }
   },
   {
    "id": "401920583",
    "start": "2027-01-01T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2086",
-    "name": "Butler"
+    "name": "Butler",
+    "score": 60
    },
    "away": {
     "id": "41",
-    "name": "Connecticut"
+    "name": "Connecticut",
+    "score": 72
    }
   },
   {
    "id": "401924727",
    "start": "2027-01-01T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2250",
-    "name": "Gonzaga"
+    "name": "Gonzaga",
+    "score": 112
    },
    "away": {
     "id": "172",
-    "name": "Cornell"
+    "name": "Cornell",
+    "score": 66
    }
   },
   {
    "id": "401927753",
    "start": "2027-01-01T01:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2724",
-    "name": "Wichita State"
+    "name": "Wichita State",
+    "score": 80
    },
    "away": {
     "id": "249",
-    "name": "North Texas"
+    "name": "North Texas",
+    "score": 78
    }
   },
   {
    "id": "401911711",
-   "start": "2027-01-01T01:30Z",
+   "start": "2027-01-01T01:45Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "88",
@@ -726,7 +768,7 @@
    "id": "401913427",
    "start": "2027-01-01T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "70",
@@ -741,7 +783,7 @@
    "id": "401917389",
    "start": "2027-01-01T02:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2856",

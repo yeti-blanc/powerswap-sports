@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2026-12-31T17:58:57-05:00",
+ "generated_at": "2026-12-31T22:34:39-05:00",
  "today": "2026-12-31",
  "current_week": "week9",
  "weeks": {
@@ -1855,10 +1855,12 @@
      "id": "401920582",
      "start": "2026-12-31T22:00Z",
      "time_valid": true,
-     "status": "in_progress",
+     "status": "final",
      "home_away": "home",
      "opponent": "Marquette",
-     "opponent_id": "269"
+     "opponent_id": "269",
+     "score": 91,
+     "opponent_score": 81
     },
     {
      "id": "401920586",
@@ -3680,10 +3682,12 @@
      "id": "401924727",
      "start": "2027-01-01T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Cornell",
-     "opponent_id": "172"
+     "opponent_id": "172",
+     "score": 112,
+     "opponent_score": 66
     },
     {
      "id": "401927758",
@@ -9024,10 +9028,12 @@
      "id": "401927753",
      "start": "2027-01-01T01:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "North Texas",
-     "opponent_id": "249"
+     "opponent_id": "249",
+     "score": 80,
+     "opponent_score": 78
     },
     {
      "id": "401927639",
@@ -9729,10 +9735,12 @@
      "id": "401917388",
      "start": "2026-12-31T23:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Long Beach State",
-     "opponent_id": "299"
+     "opponent_id": "299",
+     "score": 59,
+     "opponent_score": 51
     },
     {
      "id": "401917394",
@@ -10645,10 +10653,12 @@
      "id": "401920583",
      "start": "2027-01-01T00:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Butler",
-     "opponent_id": "2086"
+     "opponent_id": "2086",
+     "score": 72,
+     "opponent_score": 60
     },
     {
      "id": "401920586",
