@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2027-01-02T02:23:41-05:00",
+ "generated_at": "2027-01-02T14:40:45-05:00",
  "today": "2027-01-02",
  "current_week": "week9",
  "weeks": {
@@ -54,7 +54,7 @@
   "150",
   "245",
   "84",
-  "12",
+  "66",
   "158",
   "248",
   "258",
@@ -64,7 +64,7 @@
   "26",
   "300",
   "2305",
-  "2306",
+  "239",
   "2509",
   "145"
  ],
@@ -236,10 +236,12 @@
      "id": "401922769",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Iowa State",
-     "opponent_id": "66"
+     "opponent_id": "66",
+     "score": 70,
+     "opponent_score": 84
     },
     {
      "id": "401922782",
@@ -704,7 +706,7 @@
      "id": "401921895",
      "start": "2027-01-02T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Washington",
      "opponent_id": "264"
@@ -948,7 +950,7 @@
      "id": "401902308",
      "start": "2027-01-02T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Georgia",
      "opponent_id": "61"
@@ -1183,7 +1185,7 @@
      "id": "401918100",
      "start": "2027-01-02T19:15Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "California",
      "opponent_id": "25"
@@ -1430,7 +1432,7 @@
      "id": "401918104",
      "start": "2027-01-02T18:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "Clemson",
      "opponent_id": "228"
@@ -2397,10 +2399,12 @@
      "id": "401921898",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Purdue",
-     "opponent_id": "2509"
+     "opponent_id": "2509",
+     "score": 72,
+     "opponent_score": 88
     },
     {
      "id": "401921904",
@@ -3359,7 +3363,7 @@
      "id": "401927216",
      "start": "2027-01-02T19:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Davidson",
      "opponent_id": "2166"
@@ -4053,10 +4057,12 @@
      "id": "401921893",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Ohio State",
-     "opponent_id": "194"
+     "opponent_id": "194",
+     "score": 71,
+     "opponent_score": 67
     },
     {
      "id": "401921837",
@@ -4289,7 +4295,7 @@
      "id": "401922776",
      "start": "2027-01-02T18:30Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "West Virginia",
      "opponent_id": "277"
@@ -4525,10 +4531,12 @@
      "id": "401922772",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Baylor",
-     "opponent_id": "239"
+     "opponent_id": "239",
+     "score": 59,
+     "opponent_score": 67
     },
     {
      "id": "401922778",
@@ -5225,10 +5233,12 @@
      "id": "401922772",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Kansas State",
-     "opponent_id": "2306"
+     "opponent_id": "2306",
+     "score": 67,
+     "opponent_score": 59
     },
     {
      "id": "401922781",
@@ -5482,7 +5492,7 @@
      "id": "401918103",
      "start": "2027-01-02T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Pittsburgh",
      "opponent_id": "221"
@@ -6211,7 +6221,7 @@
      "id": "401920584",
      "start": "2027-01-02T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "DePaul",
      "opponent_id": "305"
@@ -6457,10 +6467,12 @@
      "id": "401921898",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Rutgers",
-     "opponent_id": "164"
+     "opponent_id": "164",
+     "score": 88,
+     "opponent_score": 72
     },
     {
      "id": "401921900",
@@ -7202,10 +7214,12 @@
      "id": "401920585",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Xavier",
-     "opponent_id": "2752"
+     "opponent_id": "2752",
+     "score": 85,
+     "opponent_score": 90
     },
     {
      "id": "401920590",
@@ -9111,10 +9125,12 @@
      "id": "401922774",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "away",
      "opponent": "Cincinnati",
-     "opponent_id": "2132"
+     "opponent_id": "2132",
+     "score": 85,
+     "opponent_score": 54
     },
     {
      "id": "401922781",
@@ -9601,10 +9617,12 @@
      "id": "401920585",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Seton Hall",
-     "opponent_id": "2550"
+     "opponent_id": "2550",
+     "score": 90,
+     "opponent_score": 85
     },
     {
      "id": "401920593",
@@ -9856,7 +9874,7 @@
      "id": "401921782",
      "start": "2027-01-02T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "away",
      "opponent": "Indiana",
      "opponent_id": "84"
@@ -12019,10 +12037,12 @@
      "id": "401922769",
      "start": "2027-01-02T17:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Arizona",
-     "opponent_id": "12"
+     "opponent_id": "12",
+     "score": 84,
+     "opponent_score": 70
     },
     {
      "id": "401922779",
@@ -12498,7 +12518,7 @@
      "id": "401921782",
      "start": "2027-01-02T19:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "in_progress",
      "home_away": "home",
      "opponent": "USC",
      "opponent_id": "30"

@@ -2,7 +2,7 @@
  "sport": "cbb",
  "season": 2026,
  "standings_model": "per_game",
- "generated_at": "2026-12-31T05:00:27-05:00",
+ "generated_at": "2027-01-02T14:40:45-05:00",
  "current_week": "week9",
  "weeks": {
   "week1": {
@@ -5448,7 +5448,7 @@
     },
     {
      "rank": 13,
-     "team": "Arizona",
+     "team": "Iowa State",
      "lineage": [
       {
        "team": "St. John's",
@@ -5459,11 +5459,17 @@
       {
        "team": "Arizona",
        "held_from": "week5",
-       "held_until": null,
+       "held_until": "week9",
        "team_id": "12"
+      },
+      {
+       "team": "Iowa State",
+       "held_from": "week9",
+       "held_until": null,
+       "team_id": "66"
       }
      ],
-     "team_id": "12"
+     "team_id": "66"
     },
     {
      "rank": 14,
@@ -5746,7 +5752,7 @@
     },
     {
      "rank": 23,
-     "team": "Kansas State",
+     "team": "Baylor",
      "lineage": [
       {
        "team": "Kentucky",
@@ -5763,11 +5769,17 @@
       {
        "team": "Kansas State",
        "held_from": "week6",
-       "held_until": null,
+       "held_until": "week9",
        "team_id": "2306"
+      },
+      {
+       "team": "Baylor",
+       "held_from": "week9",
+       "held_until": null,
+       "team_id": "239"
       }
      ],
-     "team_id": "2306"
+     "team_id": "239"
     },
     {
      "rank": 24,
@@ -6820,6 +6832,40 @@
    "winner_home_away": "home",
    "winner_id": "46",
    "loser_id": "2752"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week9",
+   "winner": "Iowa State",
+   "loser": "Arizona",
+   "winner_old_rank": null,
+   "loser_old_rank": 13,
+   "winner_new_rank": 13,
+   "loser_new_rank": null,
+   "at": "2027-01-02T17:00Z",
+   "game_id": "401922769",
+   "winner_score": 84,
+   "loser_score": 70,
+   "winner_home_away": "home",
+   "winner_id": "66",
+   "loser_id": "12"
+  },
+  {
+   "kind": "dethrone",
+   "week": "week9",
+   "winner": "Baylor",
+   "loser": "Kansas State",
+   "winner_old_rank": null,
+   "loser_old_rank": 23,
+   "winner_new_rank": 23,
+   "loser_new_rank": null,
+   "at": "2027-01-02T17:00Z",
+   "game_id": "401922772",
+   "winner_score": 67,
+   "loser_score": 59,
+   "winner_home_away": "home",
+   "winner_id": "239",
+   "loser_id": "2306"
   }
  ],
  "team_histories": {
@@ -6927,6 +6973,23 @@
     "winner_home_away": "home",
     "winner_id": "2599",
     "loser_id": "12"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Iowa State",
+    "loser": "Arizona",
+    "winner_old_rank": null,
+    "loser_old_rank": 13,
+    "winner_new_rank": 13,
+    "loser_new_rank": null,
+    "at": "2027-01-02T17:00Z",
+    "game_id": "401922769",
+    "winner_score": 84,
+    "loser_score": 70,
+    "winner_home_away": "home",
+    "winner_id": "66",
+    "loser_id": "12"
    }
   ],
   "Arkansas": [
@@ -7001,6 +7064,23 @@
     "winner_home_away": "neutral",
     "winner_id": "2250",
     "loser_id": "239"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Baylor",
+    "loser": "Kansas State",
+    "winner_old_rank": null,
+    "loser_old_rank": 23,
+    "winner_new_rank": 23,
+    "loser_new_rank": null,
+    "at": "2027-01-02T17:00Z",
+    "game_id": "401922772",
+    "winner_score": 67,
+    "loser_score": 59,
+    "winner_home_away": "home",
+    "winner_id": "239",
+    "loser_id": "2306"
    }
   ],
   "Connecticut": [
@@ -7486,6 +7566,23 @@
     "winner_home_away": "neutral",
     "winner_id": "235",
     "loser_id": "66"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Iowa State",
+    "loser": "Arizona",
+    "winner_old_rank": null,
+    "loser_old_rank": 13,
+    "winner_new_rank": 13,
+    "loser_new_rank": null,
+    "at": "2027-01-02T17:00Z",
+    "game_id": "401922769",
+    "winner_score": 84,
+    "loser_score": 70,
+    "winner_home_away": "home",
+    "winner_id": "66",
+    "loser_id": "12"
    }
   ],
   "Kansas": [
@@ -7541,6 +7638,23 @@
     "winner_home_away": "neutral",
     "winner_id": "2306",
     "loser_id": "2724"
+   },
+   {
+    "kind": "dethrone",
+    "week": "week9",
+    "winner": "Baylor",
+    "loser": "Kansas State",
+    "winner_old_rank": null,
+    "loser_old_rank": 23,
+    "winner_new_rank": 23,
+    "loser_new_rank": null,
+    "at": "2027-01-02T17:00Z",
+    "game_id": "401922772",
+    "winner_score": 67,
+    "loser_score": 59,
+    "winner_home_away": "home",
+    "winner_id": "239",
+    "loser_id": "2306"
    }
   ],
   "Kentucky": [

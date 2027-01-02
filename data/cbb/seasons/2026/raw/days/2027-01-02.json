@@ -5,30 +5,34 @@
    "id": "401905219",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2097",
-    "name": "Campbell"
+    "name": "Campbell",
+    "score": 73
    },
    "away": {
     "id": "119",
-    "name": "Towson"
+    "name": "Towson",
+    "score": 69
    }
   },
   {
    "id": "401913273",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2349",
-    "name": "UMass Lowell"
+    "name": "UMass Lowell",
+    "score": 73
    },
    "away": {
     "id": "160",
-    "name": "New Hampshire"
+    "name": "New Hampshire",
+    "score": 67
    },
    "note": "Holiday Hoops Classic"
   },
@@ -36,127 +40,143 @@
    "id": "401918105",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "183",
-    "name": "Syracuse"
+    "name": "Syracuse",
+    "score": 69
    },
    "away": {
     "id": "59",
-    "name": "Georgia Tech"
+    "name": "Georgia Tech",
+    "score": 61
    }
   },
   {
    "id": "401920585",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2752",
-    "name": "Xavier"
+    "name": "Xavier",
+    "score": 90
    },
    "away": {
     "id": "2550",
-    "name": "Seton Hall"
+    "name": "Seton Hall",
+    "score": 85
    }
   },
   {
    "id": "401921893",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2294",
-    "name": "Iowa"
+    "name": "Iowa",
+    "score": 71
    },
    "away": {
     "id": "194",
-    "name": "Ohio State"
+    "name": "Ohio State",
+    "score": 67
    }
   },
   {
    "id": "401921898",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2509",
-    "name": "Purdue"
+    "name": "Purdue",
+    "score": 88
    },
    "away": {
     "id": "164",
-    "name": "Rutgers"
+    "name": "Rutgers",
+    "score": 72
    }
   },
   {
    "id": "401922769",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "66",
-    "name": "Iowa State"
+    "name": "Iowa State",
+    "score": 84
    },
    "away": {
     "id": "12",
-    "name": "Arizona"
+    "name": "Arizona",
+    "score": 70
    }
   },
   {
    "id": "401922772",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "239",
-    "name": "Baylor"
+    "name": "Baylor",
+    "score": 67
    },
    "away": {
     "id": "2306",
-    "name": "Kansas State"
+    "name": "Kansas State",
+    "score": 59
    }
   },
   {
    "id": "401922774",
    "start": "2027-01-02T17:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2132",
-    "name": "Cincinnati"
+    "name": "Cincinnati",
+    "score": 54
    },
    "away": {
     "id": "2641",
-    "name": "Texas Tech"
+    "name": "Texas Tech",
+    "score": 85
    }
   },
   {
    "id": "401927217",
    "start": "2027-01-02T17:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2670",
-    "name": "VCU"
+    "name": "VCU",
+    "score": 74
    },
    "away": {
     "id": "2184",
-    "name": "Duquesne"
+    "name": "Duquesne",
+    "score": 50
    }
   },
   {
    "id": "401902308",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "145",
@@ -171,7 +191,7 @@
    "id": "401911839",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2643",
@@ -186,7 +206,7 @@
    "id": "401911843",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2717",
@@ -201,7 +221,7 @@
    "id": "401911964",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2026",
@@ -216,7 +236,7 @@
    "id": "401911965",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "324",
@@ -231,7 +251,7 @@
    "id": "401911967",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2247",
@@ -246,7 +266,7 @@
    "id": "401913274",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2378",
@@ -261,7 +281,7 @@
    "id": "401918104",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "152",
@@ -276,7 +296,7 @@
    "id": "401919793",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "112358",
@@ -291,7 +311,7 @@
    "id": "401919835",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2441",
@@ -306,7 +326,7 @@
    "id": "401920781",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "322",
@@ -321,7 +341,7 @@
    "id": "401922776",
    "start": "2027-01-02T18:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2305",
@@ -336,7 +356,7 @@
    "id": "401905217",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2275",
@@ -351,7 +371,7 @@
    "id": "401905218",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2261",
@@ -366,7 +386,7 @@
    "id": "401905221",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2729",
@@ -381,7 +401,7 @@
    "id": "401905610",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "338",
@@ -396,7 +416,7 @@
    "id": "401911069",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "113",
@@ -411,7 +431,7 @@
    "id": "401911070",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2309",
@@ -426,7 +446,7 @@
    "id": "401911071",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "193",
@@ -441,7 +461,7 @@
    "id": "401911072",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2006",
@@ -456,7 +476,7 @@
    "id": "401911073",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "189",
@@ -471,7 +491,7 @@
    "id": "401911842",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2430",
@@ -486,7 +506,7 @@
    "id": "401911968",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "256",
@@ -501,7 +521,7 @@
    "id": "401911970",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "295",
@@ -516,7 +536,7 @@
    "id": "401913272",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2066",
@@ -531,7 +551,7 @@
    "id": "401917912",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "91",
@@ -546,7 +566,7 @@
    "id": "401917961",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2697",
@@ -561,7 +581,7 @@
    "id": "401918103",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "221",
@@ -576,7 +596,7 @@
    "id": "401919596",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2130",
@@ -591,7 +611,7 @@
    "id": "401919856",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "284",
@@ -606,7 +626,7 @@
    "id": "401920584",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "305",
@@ -621,7 +641,7 @@
    "id": "401921249",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2426",
@@ -636,7 +656,7 @@
    "id": "401921292",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "44",
@@ -651,7 +671,7 @@
    "id": "401921782",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "84",
@@ -666,7 +686,7 @@
    "id": "401921895",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "130",
@@ -681,7 +701,7 @@
    "id": "401921897",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "213",
@@ -696,7 +716,7 @@
    "id": "401922238",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2511",
@@ -711,7 +731,7 @@
    "id": "401922246",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "56",
@@ -726,7 +746,7 @@
    "id": "401922528",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2460",
@@ -741,7 +761,7 @@
    "id": "401923405",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2329",
@@ -756,7 +776,7 @@
    "id": "401925904",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2450",
@@ -771,7 +791,7 @@
    "id": "401927637",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "5",
@@ -786,7 +806,7 @@
    "id": "401927638",
    "start": "2027-01-02T19:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "218",
@@ -801,7 +821,7 @@
    "id": "401918100",
    "start": "2027-01-02T19:15Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "150",
@@ -816,7 +836,7 @@
    "id": "401927216",
    "start": "2027-01-02T19:30Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2166",
