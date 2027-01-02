@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated_at": "2027-01-01T06:50:24-05:00",
+ "generated_at": "2027-01-01T19:51:00-05:00",
  "today": "2027-01-01",
  "current_week": "week9",
  "weeks": {
@@ -9999,10 +9999,12 @@
      "id": "401929294",
      "start": "2027-01-01T21:00Z",
      "time_valid": true,
-     "status": "scheduled",
+     "status": "final",
      "home_away": "home",
      "opponent": "Westminster (UT)",
-     "opponent_id": "224"
+     "opponent_id": "224",
+     "score": 87,
+     "opponent_score": 57
     },
     {
      "id": "401927755",

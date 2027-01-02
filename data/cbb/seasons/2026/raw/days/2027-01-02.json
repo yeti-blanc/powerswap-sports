@@ -273,6 +273,21 @@
    }
   },
   {
+   "id": "401919793",
+   "start": "2027-01-02T18:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "112358",
+    "name": "Long Island University"
+   },
+   "away": {
+    "id": "2330",
+    "name": "Le Moyne"
+   }
+  },
+  {
    "id": "401919835",
    "start": "2027-01-02T18:00Z",
    "time_valid": true,
@@ -570,21 +585,6 @@
    "away": {
     "id": "2115",
     "name": "Central Connecticut"
-   }
-  },
-  {
-   "id": "401919793",
-   "start": "2027-01-02T19:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "112358",
-    "name": "Long Island University"
-   },
-   "away": {
-    "id": "2330",
-    "name": "Le Moyne"
    }
   },
   {
@@ -903,21 +903,6 @@
    }
   },
   {
-   "id": "401925668",
-   "start": "2027-01-02T20:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2011",
-    "name": "Alabama State"
-   },
-   "away": {
-    "id": "2400",
-    "name": "Mississippi Valley State"
-   }
-  },
-  {
    "id": "401902304",
    "start": "2027-01-02T20:30Z",
    "time_valid": true,
@@ -1203,6 +1188,21 @@
    }
   },
   {
+   "id": "401925668",
+   "start": "2027-01-02T21:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2011",
+    "name": "Alabama State"
+   },
+   "away": {
+    "id": "2400",
+    "name": "Mississippi Valley State"
+   }
+  },
+  {
    "id": "401925845",
    "start": "2027-01-02T21:00Z",
    "time_valid": true,
@@ -1350,6 +1350,21 @@
    "away": {
     "id": "2443",
     "name": "LSU New Orleans"
+   }
+  },
+  {
+   "id": "401925636",
+   "start": "2027-01-02T21:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "2154",
+    "name": "Coppin State"
+   },
+   "away": {
+    "id": "2169",
+    "name": "Delaware State"
    }
   },
   {
@@ -1515,21 +1530,6 @@
    "away": {
     "id": "282",
     "name": "Indiana State"
-   }
-  },
-  {
-   "id": "401925636",
-   "start": "2027-01-02T22:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "2154",
-    "name": "Coppin State"
-   },
-   "away": {
-    "id": "2169",
-    "name": "Delaware State"
    }
   },
   {

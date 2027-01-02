@@ -5,187 +5,211 @@
    "id": "401920284",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2368",
-    "name": "Marist"
+    "name": "Marist",
+    "score": 82
    },
    "away": {
     "id": "2099",
-    "name": "Canisius"
+    "name": "Canisius",
+    "score": 54
    }
   },
   {
    "id": "401924032",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2737",
-    "name": "Winthrop"
+    "name": "Winthrop",
+    "score": 90
    },
    "away": {
     "id": "2241",
-    "name": "Gardner-Webb"
+    "name": "Gardner-Webb",
+    "score": 72
    }
   },
   {
    "id": "401924034",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2908",
-    "name": "South Carolina Upstate"
+    "name": "South Carolina Upstate",
+    "score": 76
    },
    "away": {
     "id": "2427",
-    "name": "UNC Asheville"
+    "name": "UNC Asheville",
+    "score": 68
    }
   },
   {
    "id": "401924783",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2363",
-    "name": "Manhattan"
+    "name": "Manhattan",
+    "score": 68
    },
    "away": {
     "id": "2771",
-    "name": "Merrimack"
+    "name": "Merrimack",
+    "score": 72
    }
   },
   {
    "id": "401924849",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2529",
-    "name": "Sacred Heart"
+    "name": "Sacred Heart",
+    "score": 89
    },
    "away": {
     "id": "315",
-    "name": "Niagara"
+    "name": "Niagara",
+    "score": 72
    }
   },
   {
    "id": "401924865",
    "start": "2027-01-01T19:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2514",
-    "name": "Quinnipiac"
+    "name": "Quinnipiac",
+    "score": 61
    },
    "away": {
     "id": "2612",
-    "name": "Saint Peter's"
+    "name": "Saint Peter's",
+    "score": 60
    }
   },
   {
    "id": "401921197",
    "start": "2027-01-01T20:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2561",
-    "name": "Siena"
+    "name": "Siena",
+    "score": 84
    },
    "away": {
     "id": "314",
-    "name": "Iona"
+    "name": "Iona",
+    "score": 71
    }
   },
   {
    "id": "401922526",
    "start": "2027-01-01T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "93",
-    "name": "Murray State"
+    "name": "Murray State",
+    "score": 88
    },
    "away": {
     "id": "2181",
-    "name": "Drake"
+    "name": "Drake",
+    "score": 67
    }
   },
   {
    "id": "401924033",
    "start": "2027-01-01T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2515",
-    "name": "Radford"
+    "name": "Radford",
+    "score": 77
    },
    "away": {
     "id": "2506",
-    "name": "Presbyterian"
+    "name": "Presbyterian",
+    "score": 69
    }
   },
   {
    "id": "401929294",
    "start": "2027-01-01T21:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "328",
-    "name": "Utah State"
+    "name": "Utah State",
+    "score": 87
    },
    "away": {
     "id": "224",
-    "name": "Westminster (UT)"
+    "name": "Westminster (UT)",
+    "score": 57
    }
   },
   {
    "id": "401922527",
    "start": "2027-01-01T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2057",
-    "name": "Belmont"
+    "name": "Belmont",
+    "score": 78
    },
    "away": {
     "id": "82",
-    "name": "UIC"
+    "name": "UIC",
+    "score": 66
    }
   },
   {
    "id": "401924031",
    "start": "2027-01-01T22:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2344",
-    "name": "Longwood"
+    "name": "Longwood",
+    "score": 71
    },
    "away": {
     "id": "2127",
-    "name": "Charleston Southern"
+    "name": "Charleston Southern",
+    "score": 75
    }
   },
   {
    "id": "401924768",
    "start": "2027-01-02T00:00Z",
    "time_valid": true,
-   "status": "scheduled",
+   "status": "in_progress",
    "neutral": false,
    "home": {
     "id": "2520",
