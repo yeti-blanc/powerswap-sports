@@ -933,21 +933,6 @@
    }
   },
   {
-   "id": "401918106",
-   "start": "2027-01-02T20:30Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "154",
-    "name": "Wake Forest"
-   },
-   "away": {
-    "id": "259",
-    "name": "Virginia Tech"
-   }
-  },
-  {
    "id": "401920971",
    "start": "2027-01-02T20:30Z",
    "time_valid": true,
@@ -2085,6 +2070,21 @@
    "away": {
     "id": "2",
     "name": "Auburn"
+   }
+  },
+  {
+   "id": "401918106",
+   "start": "2027-01-03T01:30Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "154",
+    "name": "Wake Forest"
+   },
+   "away": {
+    "id": "259",
+    "name": "Virginia Tech"
    }
   },
   {

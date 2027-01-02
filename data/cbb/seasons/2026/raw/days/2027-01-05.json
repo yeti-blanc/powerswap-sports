@@ -362,21 +362,6 @@
    }
   },
   {
-   "id": "401922535",
-   "start": "2027-01-06T01:00Z",
-   "time_valid": true,
-   "status": "scheduled",
-   "neutral": false,
-   "home": {
-    "id": "339",
-    "name": "Evansville"
-   },
-   "away": {
-    "id": "282",
-    "name": "Indiana State"
-   }
-  },
-  {
    "id": "401922777",
    "start": "2027-01-06T01:00Z",
    "time_valid": true,
@@ -524,6 +509,21 @@
    "away": {
     "id": "2509",
     "name": "Purdue"
+   }
+  },
+  {
+   "id": "401922535",
+   "start": "2027-01-06T02:00Z",
+   "time_valid": true,
+   "status": "scheduled",
+   "neutral": false,
+   "home": {
+    "id": "339",
+    "name": "Evansville"
+   },
+   "away": {
+    "id": "282",
+    "name": "Indiana State"
    }
   },
   {

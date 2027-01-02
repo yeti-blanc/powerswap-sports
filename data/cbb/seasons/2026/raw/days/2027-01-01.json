@@ -209,15 +209,17 @@
    "id": "401924768",
    "start": "2027-01-02T00:00Z",
    "time_valid": true,
-   "status": "in_progress",
+   "status": "final",
    "neutral": false,
    "home": {
     "id": "2520",
-    "name": "Rider"
+    "name": "Rider",
+    "score": 67
    },
    "away": {
     "id": "2217",
-    "name": "Fairfield"
+    "name": "Fairfield",
+    "score": 87
    }
   }
  ]
